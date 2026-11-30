@@ -158,6 +158,19 @@ blocks:
       > paper, it's now all simple."
   - type: markdown
     content: |
+      ## Andrew Lindfield
+
+      [Google review](https://maps.app.goo.gl/sZmxqVCGUWUW49qa6) from Andrew,
+      who uses Chobble Tickets to sell tickets for a parents association.
+
+      > "We've using Chobble Tickets for our parents association and it has
+      > been very easy and quick to set up and for parents to buy tickets. We
+      > even customised the appearance with the help of AI. It saves us per
+      > ticket sale costs compared to the alternatives so there is more money
+      > for us to donate. Stef has even implemented an improvement at our
+      > request and responds to our emails instantly."
+  - type: markdown
+    content: |
       ## Chalkie's Dogs
 
       [Chalkie's Dogs](https://www.chalkiesdogs.co.uk) runs dog training
