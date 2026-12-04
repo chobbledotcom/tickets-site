@@ -1,7 +1,7 @@
 ---
 competitor_key: humanitix
 title: Humanitix Alternative
-meta_title: Open Source & Cheaper Humanitix Alternative | Chobble Tickets
+meta_title: "Humanitix Alternative: Flat £50/yr Hosting | Chobble"
 meta_description: Compare Chobble Tickets and Humanitix on per-ticket fees, charity structure, event discovery, ticketing features, attendee data and source licensing.
 permalink: /compared-to/humanitix/
 eleventyNavigation:

@@ -1,7 +1,7 @@
 ---
 competitor_key: ticketted
 title: Ticketted Alternative
-meta_title: Open Source & Flat Fee Ticketted Alternative | Chobble Tickets
+meta_title: "Ticketted Alternative: Flat £50/yr Fee | Chobble"
 meta_description: Compare Chobble Tickets and Ticketted on per-ticket fees, charity rates, event discovery, attendee data, source licensing and countries served.
 permalink: /compared-to/ticketted/
 eleventyNavigation:

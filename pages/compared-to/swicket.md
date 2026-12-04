@@ -1,6 +1,6 @@
 ---
 title: Swicket Alternative
-meta_title: UK Made & Flat Fee Swicket Alternative | Chobble Tickets
+meta_title: "Swicket & alf.io Alternative (£50/yr) | Chobble"
 meta_description: Compare Chobble Tickets with Swicket and alf.io on managed and self-hosted pricing, enterprise features, deployment, source licences and attendee data.
 permalink: /compared-to/swicket/
 eleventyNavigation:

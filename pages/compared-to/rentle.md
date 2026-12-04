@@ -1,6 +1,6 @@
 ---
 title: TWICE Commerce Alternative
-meta_title: Open Source & Low Cost TWICE (Rentle) Alternative | Chobble Tickets
+meta_title: "TWICE Commerce (Rentle) Alternative | Chobble Tickets"
 meta_description: Compare Chobble Tickets and TWICE Commerce, formerly Rentle, on rental pricing, serialised stock, security deposits, hosting and source code.
 permalink: /compared-to/rentle/
 eleventyNavigation:

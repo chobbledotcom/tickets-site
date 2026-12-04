@@ -2,7 +2,7 @@
 name: Ticketing and Hire Guides
 subtitle: Compare ticketing and hire software by fees, ownership, hosting and stock model
 meta_title: Ticketing and Hire Guides | Chobble Tickets
-meta_description: Nineteen guides comparing ticketing and hire software on fees, payments, company structure, branding, custom domains and stock models, drawn from reviews of 58 platforms.
+meta_description: Twenty guides comparing ticketing and hire software on fees, payments, ownership, branding, domains and stock models, from reviews of 58 platforms.
 permalink: /guide/
 blocks:
   - type: markdown
@@ -38,6 +38,7 @@ blocks:
       | Can I remove the provider's name from my ticket pages? | [Which ticket apps let you remove branding](/guide/choosing-a-ticket-platform/remove-ticket-platform-branding/) |
       | Which providers publish their source code? | [Open source ticketing platforms](/guide/choosing-a-ticket-platform/open-source-ticketing-platforms/) |
       | Which systems could a coding agent deploy and maintain? | [Event ticketing systems a coding agent can deploy](/guide/choosing-a-ticket-platform/event-ticketing-systems-a-coding-agent-can-deploy/) |
+      | How can you tell engineered ticketing software from prompted code? | [Non vibe coded ticket sales systems](/guide/choosing-a-ticket-platform/non-vibe-coded-ticket-sales-systems/) |
       | What does a box office need on the night? | [Box office software](/guide/choosing-a-ticket-platform/box-office-software/) |
       | What should registration software collect and protect? | [Event registration software](/guide/choosing-a-ticket-platform/event-registration-software/) |
       | What does hire software cost over three years? | [Rental booking software costs](/guide/choosing-hire-software/rental-booking-software-costs/) |

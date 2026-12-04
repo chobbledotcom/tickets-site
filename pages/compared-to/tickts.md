@@ -1,7 +1,7 @@
 ---
 competitor_key: tickts_starter
 title: tickts Alternative
-meta_title: Open Source & Flat Fee tickts Alternative | Chobble Tickets
+meta_title: "tickts Alternative (No Feature Tiers) | Chobble"
 meta_description: "Chobble Tickets vs tickts: open source code, encrypted attendee data, and every feature in the £50/year plan with no tier upgrades."
 permalink: /compared-to/tickts/
 eleventyNavigation:

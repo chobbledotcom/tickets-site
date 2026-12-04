@@ -1,7 +1,7 @@
 ---
 competitor_key: fatsoma
 title: Fatsoma Alternative
-meta_title: Open Source & Cheaper Fatsoma Alternative | Chobble Tickets
+meta_title: "Fatsoma Alternative (No 10% Ticket Fee) | Chobble"
 meta_description: Compare Fatsoma and Chobble Tickets on buyer fees, event discovery, follower marketing, payouts, ticketing features and self-hosting.
 permalink: /compared-to/fatsoma/
 eleventyNavigation:

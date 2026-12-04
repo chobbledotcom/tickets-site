@@ -1,7 +1,7 @@
 ---
 competitor_key: qrticket
 title: QRTicket Alternative
-meta_title: Open Source & Flat Fee QRTicket Alternative | Chobble Tickets
+meta_title: "QRTicket Alternative (No €0.90 Ticket Fee) | Chobble"
 meta_description: Compare Chobble Tickets and QRTicket on per-ticket fees and who pays them, payment methods, seating plans, attendee data and source licensing.
 permalink: /compared-to/qrticket/
 eleventyNavigation:

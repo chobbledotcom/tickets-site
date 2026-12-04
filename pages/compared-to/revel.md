@@ -3,7 +3,7 @@ competitor_key: revel
 selfhosted_chobble_key: chobble_selfhosted
 selfhosted_competitor_key: revel_selfhosted
 title: Revel Alternative
-meta_title: Flat Fee & Encrypted Revel Alternative | Chobble Tickets
+meta_title: "Revel Alternative (Hosted & Encrypted) | Chobble"
 meta_description: Compare Chobble Tickets and Revel (letsrevel.io) on pricing, licences, self-hosting, attendee vetting, private guest lists and community data.
 permalink: /compared-to/revel/
 eleventyNavigation:

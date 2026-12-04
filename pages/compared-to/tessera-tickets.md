@@ -1,7 +1,7 @@
 ---
 competitor_key: tessera_tickets
 title: Tessera Tickets Alternative
-meta_title: Open Source & Cheaper Tessera Tickets Alternative | Chobble Tickets
+meta_title: "Tessera Tickets Alternative (Flat Fee) | Chobble"
 meta_description: "Chobble Tickets vs Tessera Tickets: flat pricing with no ticket-volume tiers, encrypted attendee data, and open source code."
 permalink: /compared-to/tessera-tickets/
 eleventyNavigation:

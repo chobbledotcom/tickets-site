@@ -1,7 +1,7 @@
 ---
 competitor_key: classbento
 title: ClassBento Alternative
-meta_title: Open Source & No Commission ClassBento Alternative | Chobble Tickets
+meta_title: "ClassBento Alternative (0% Commission) | Chobble"
 meta_description: Compare ClassBento and Chobble Tickets on commission and marketplace rates, payouts, gift cards, reviews, waitlists, attendee data and self-hosting.
 permalink: /compared-to/classbento/
 eleventyNavigation:

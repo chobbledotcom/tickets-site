@@ -1,6 +1,6 @@
 ---
 title: Fleetbase Alternative
-meta_title: Open Source & Low Cost Fleetbase Alternative | Chobble Tickets
+meta_title: "Fleetbase Alternative for Small Operators | Chobble"
 meta_description: Compare Chobble Tickets and Fleetbase on driver run sheets, route optimisation, pricing, modules, deployment and source licences.
 permalink: /compared-to/fleetbase/
 eleventyNavigation:

@@ -1,7 +1,7 @@
 ---
 competitor_key: ticketsource
 title: TicketSource Alternative
-meta_title: Open Source & Flat Fee TicketSource Alternative | Chobble Tickets
+meta_title: "TicketSource Alternative (0% Booking Fee) | Chobble"
 meta_description: Compare Chobble Tickets and TicketSource on booking fees, payouts, seating plans, event listings, attendee data and source licensing.
 permalink: /compared-to/ticketsource/
 eleventyNavigation:

@@ -1,6 +1,6 @@
 ---
 title: Daily Events - Chobble Tickets
-meta_title: Daily Events - Chobble Tickets
+meta_title: Daily & Recurring Event Capacity Calendar | Chobble Tickets
 meta_description: Per-date capacity with a calendar picker and configurable holiday and blackout dates for classes and recurring bookings.
 permalink: /features/daily-events/
 eleventyNavigation:

@@ -1,6 +1,6 @@
 ---
 title: DigiTickets Alternative
-meta_title: Open Source & Flat Fee DigiTickets Alternative | Chobble Tickets
+meta_title: "DigiTickets Alternative (Published £50/yr) | Chobble"
 meta_description: Compare Chobble Tickets with DigiTickets on quoted per-sale pricing, setup time, tills and kiosks, payment providers, attendee data and source code.
 permalink: /compared-to/digitickets/
 eleventyNavigation:

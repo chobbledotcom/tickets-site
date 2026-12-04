@@ -1,7 +1,7 @@
 ---
 competitor_key: dice
 title: DICE Alternative
-meta_title: Open Source & Flat Fee DICE Alternative | Chobble Tickets
+meta_title: "DICE Alternative (No App Required, £50/yr) | Chobble"
 meta_description: Compare Chobble Tickets and DICE on published fees, buyer pricing, app-based tickets, event discovery, wait-list resale, attendee data and features.
 permalink: /compared-to/dice/
 eleventyNavigation:

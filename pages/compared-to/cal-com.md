@@ -1,6 +1,6 @@
 ---
 title: Cal.com Alternative
-meta_title: Open Source & Flat Fee Cal.com Alternative | Chobble Tickets
+meta_title: "Cal.com Alternative (AGPL Open Source) | Chobble"
 meta_description: Cal.com is a scheduling platform that took its production code closed source in April 2026. See how Chobble Tickets compares for paid bookings.
 permalink: /compared-to/cal-com/
 eleventyNavigation:

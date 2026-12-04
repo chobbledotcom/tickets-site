@@ -1,6 +1,6 @@
 ---
 title: EventMS Pro Alternative
-meta_title: Open Source & Flat-Fee EventMS Pro Alternative | Chobble Tickets
+meta_title: "EventMS Pro Alternative (Open Source) | Chobble"
 meta_description: Compare Chobble Tickets and EventMS Pro on pricing, licensing, source code, self-hosting, payment providers, features and running costs.
 permalink: /compared-to/eventms-pro/
 eleventyNavigation:

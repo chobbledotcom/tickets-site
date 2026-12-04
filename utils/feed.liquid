@@ -1,0 +1,48 @@
+---js
+{
+  eleventyExcludeFromCollections: true,
+  permalink: "/feed.xml",
+  layout: false,
+  metadata: {
+    language: "en-GB"
+  }
+}
+---
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet href="/assets/pretty-atom-feed.xsl" type="text/xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ metadata.language }}">
+  <title>{{ site.name | escape }}</title>
+  <subtitle>{{ site.description | escape }}</subtitle>
+  <link href="{{ site.url | escape }}/feed.xml" rel="self" />
+  <link href="{{ site.url | escape }}/" />
+  <updated>{{ collections.all | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
+  <id>{{ site.url | escape }}/</id>
+  <author>
+    <name>Chobble CIC</name>
+  </author>
+  {%- for post in collections.all %}
+  {%- if post.data["guide-category"] %}
+  {%- assign absolutePostUrl = post.url | htmlBaseUrl: site.url %}
+  {%- assign postDates = post.inputPath | gitDates %}
+  <entry>
+    <title>{{ post.data.name | escape }}</title>
+    <link href="{{ absolutePostUrl | escape }}" />
+    <updated>{% if postDates %}{{ postDates.updated }}{% else %}{{ post.date | dateToRfc3339 }}{% endif %}</updated>
+    <id>{{ absolutePostUrl | escape }}</id>
+    <summary>{{ post.data.meta_description | default: post.data.subtitle | escape }}</summary>
+  </entry>
+  {%- endif %}
+  {%- endfor %}
+  {%- for item in collections.all %}
+  {%- if item.data.provider_facts %}
+  {%- assign absoluteItemUrl = item.url | htmlBaseUrl: site.url %}
+  <entry>
+    <title>Chobble Tickets vs {{ item.data.provider_facts.name | escape }}</title>
+    <link href="{{ absoluteItemUrl | escape }}" />
+    <updated>{{ item.data.provider_facts.last_reviewed }}T00:00:00Z</updated>
+    <id>{{ absoluteItemUrl | escape }}</id>
+    <summary>{{ item.data.provider_facts.summary | escape }}</summary>
+  </entry>
+  {%- endif %}
+  {%- endfor %}
+</feed>

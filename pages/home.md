@@ -137,7 +137,7 @@ blocks:
     intro_content: |
       ## Compare the cost and trade-offs
 
-      Chobble Tickets has no discovery marketplace, reserved seating plan or organiser mobile app. The comparison pages explain when another platform may suit an event better.
+      Chobble Tickets has no discovery marketplace, reserved seating plan or organiser mobile app. The comparison pages explain when another platform may suit an event better, and the [FAQ](/faq/) answers common questions on fees, security and self-hosting.
     items:
       - icon: hugeicons:chart-bar-line
         description: Enter ticket volume and price to compare estimated annual costs across more than 20 platforms.

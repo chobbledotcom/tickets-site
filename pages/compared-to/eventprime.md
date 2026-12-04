@@ -1,7 +1,7 @@
 ---
 competitor_key: eventprime_professional
 title: EventPrime Alternative
-meta_title: Open Source & Standalone EventPrime Alternative | Chobble Tickets
+meta_title: "EventPrime Alternative (No WordPress) | Chobble"
 meta_description: "Chobble Tickets vs EventPrime: compare plugin licence prices, extension tiers, WordPress requirements, features and attendee data handling."
 permalink: /compared-to/eventprime/
 eleventyNavigation:

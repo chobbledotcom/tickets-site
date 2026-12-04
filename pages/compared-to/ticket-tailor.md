@@ -1,7 +1,7 @@
 ---
 competitor_key: ticket_tailor
 title: Ticket Tailor Alternative
-meta_title: Open Source & Cheaper Ticket Tailor Alternative | Chobble Tickets
+meta_title: "Ticket Tailor Alternative: £50/yr Flat Fee | Chobble"
 meta_description: Compare Chobble Tickets and Ticket Tailor on organiser fees, payment options, event discovery, ticketing features, attendee data and source licensing.
 permalink: /compared-to/ticket-tailor/
 eleventyNavigation:

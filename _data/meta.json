@@ -1,6 +1,7 @@
 {
 	"language": "en-GB",
 	"organization": {
+		"name": "Chobble CIC",
 		"description": "Open source event ticketing with flat-price managed hosting, no per-ticket platform fee, self-hosting, and attendee personal data encrypted at rest.",
 		"legalName": "Chobble CIC",
 		"foundingDate": "2026-02-24",
@@ -23,10 +24,18 @@
 			"addressCountry": "GB"
 		},
 		"identifier": "17050113",
+		"sameAs": [
+			"https://www.chobble.com/",
+			"https://github.com/chobbledotcom/tickets",
+			"https://alternativeto.net/software/chobble-tickets/",
+			"https://find-and-update.company-information.service.gov.uk/company/17050113",
+			"https://ico.org.uk/ESDWebPages/Entry/ZC097497",
+			"https://www.facebook.com/ChobbleDotCom",
+			"https://maps.app.goo.gl/kNqgHRNaMgPDp7Mo8"
+		],
 		"contactPoint": [
 			{
 				"contactType": "customer service",
-				"areaServed": "GB",
 				"availableLanguage": ["English"]
 			}
 		]

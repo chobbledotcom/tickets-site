@@ -1,6 +1,6 @@
 ---
 title: Refunds - Chobble Tickets
-meta_title: Refunds - Chobble Tickets
+meta_title: Event Ticket Refunds via Stripe, Square & SumUp | Chobble
 meta_description: Issue a full refund for one booking or full refunds in bulk through Stripe, Square or SumUp. Partial refunds use the provider dashboard.
 permalink: /features/refunds/
 ticket_evidence_capture: refunded-booking

@@ -1,6 +1,6 @@
 ---
 title: Hidden Pages - Chobble Tickets
-meta_title: Hidden Pages - Chobble Tickets
+meta_title: Unlisted & Private Event Pages | Chobble Tickets
 meta_description: Tick Hidden in the page editor and the menus stop offering a page while it stays at its address. Anyone with the link can still read it.
 permalink: /features/hidden-pages/
 eleventyNavigation:

@@ -1,7 +1,7 @@
 ---
 competitor_key: fixr
 title: FIXR Alternative
-meta_title: Open Source & No Booking Fee FIXR Alternative | Chobble Tickets
+meta_title: "FIXR Alternative (No Buyer Booking Fees) | Chobble"
 meta_description: Compare FIXR and Chobble Tickets on buyer fees, organiser costs, event discovery, attendee marketing, payouts and ticketing features.
 permalink: /compared-to/fixr/
 eleventyNavigation:

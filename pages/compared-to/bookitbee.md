@@ -1,7 +1,7 @@
 ---
 competitor_key: bookitbee
 title: BookitBee Alternative
-meta_title: Open Source & Cheaper BookitBee Alternative | Chobble Tickets
+meta_title: "BookitBee Alternative: £50/yr Flat Fee | Chobble"
 meta_description: Compare BookitBee and Chobble Tickets on organiser and buyer fees, payment providers, ticketing features, attendee data and self-hosting.
 permalink: /compared-to/bookitbee/
 eleventyNavigation:

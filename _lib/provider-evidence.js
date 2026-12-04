@@ -16,7 +16,13 @@ import competitorsData from "../_data/competitors.json" with {
 import chobbleFacts from "../_data/chobble_provider_facts.json" with {
   type: "json",
 };
-
+import {
+  AUTHOR_REF,
+  DEFAULT_IMAGE_URL,
+  PUBLISHER_REF,
+  SITE_URL,
+  SOFTWARE_REF,
+} from "./seo-schema.js";
 const DEFAULT_TICKETS = 200;
 const DEFAULT_PRICE = 10;
 const QA_LIMIT = 6;
@@ -234,15 +240,8 @@ const rowsFor = (facts) =>
   })).filter((row) => row.provider !== null || row.chobble !== null);
 
 /** FAQPage and Article JSON-LD describing the same facts the page shows. */
-const schemaFor = (facts, qa, { title, url }) => {
-  const about = [
-    { "@type": "Organization", name: facts.name },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://tickets.chobble.com/#software",
-      name: chobbleFacts.name,
-    },
-  ];
+const schemaFor = (facts, qa, { title, description, url }) => {
+  const about = [{ "@type": "Organization", name: facts.name }, SOFTWARE_REF];
   return JSON.stringify({
     "@context": "https://schema.org",
     "@graph": [
@@ -259,7 +258,13 @@ const schemaFor = (facts, qa, { title, url }) => {
         "@type": "Article",
         "@id": `${url}#article`,
         headline: title,
+        description,
         url,
+        mainEntityOfPage: { "@type": "WebPage", "@id": url },
+        inLanguage: "en-GB",
+        image: DEFAULT_IMAGE_URL,
+        author: AUTHOR_REF,
+        publisher: PUBLISHER_REF,
         dateModified: facts.last_reviewed || undefined,
         about,
       },
@@ -286,8 +291,9 @@ export const providerEvidence = (facts, data) => {
     rows: rowsFor(facts),
     qa,
     schema_json: schemaFor(facts, qa, {
-      title: data.title,
-      url: `https://tickets.chobble.com${data.page?.url ?? ""}`,
+      title: data.meta_title || data.title,
+      description: data.meta_description,
+      url: `${SITE_URL}${data.page?.url ?? ""}`,
     }),
   };
 };

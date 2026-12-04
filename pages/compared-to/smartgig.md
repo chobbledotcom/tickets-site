@@ -1,7 +1,7 @@
 ---
 competitor_key: smartgig
 title: SmartGig Alternative
-meta_title: Open Source & Cheaper SmartGig Alternative | Chobble Tickets
+meta_title: "SmartGig Alternative (All Features £50/yr) | Chobble"
 meta_description: Compare Chobble Tickets and SmartGig on module pricing, allocated seating, payment providers, attendee data and running your own copy.
 permalink: /compared-to/smartgig/
 eleventyNavigation:

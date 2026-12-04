@@ -1,6 +1,6 @@
 ---
 title: SMS Messages - Chobble Tickets
-meta_title: SMS Messages - Chobble Tickets
+meta_title: SMS Notifications for Event Attendees | Chobble Tickets
 meta_description: Text attendees from your own Android phone and number using the free SMS Gateway for Android app. Messages are encrypted and replies are recorded.
 permalink: /features/sms-messages/
 eleventyNavigation:

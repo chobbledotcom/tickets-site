@@ -1,7 +1,7 @@
 ---
 competitor_key: eventim_light
 title: EVENTIM.Light Alternative
-meta_title: Open Source & Cheaper EVENTIM.Light Alternative | Chobble Tickets
+meta_title: "EVENTIM.Light Alternative (No 8% Fee) | Chobble"
 meta_description: Compare EVENTIM.Light and Chobble Tickets on organiser and buyer fees, payments, event discovery, attendee data, ticketing features and self-hosting.
 permalink: /compared-to/eventim-light/
 eleventyNavigation:

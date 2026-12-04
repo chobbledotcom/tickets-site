@@ -1,6 +1,6 @@
 ---
 title: Bulk Email - Chobble Tickets
-meta_title: Bulk Email - Chobble Tickets
+meta_title: Bulk Email to Event Attendees | Chobble Tickets
 meta_description: Send email campaigns to attendee segments through your own email provider, with a preview step, saved templates, and a public unsubscribe page.
 permalink: /features/bulk-email/
 eleventyNavigation:

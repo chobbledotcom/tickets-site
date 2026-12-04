@@ -1,7 +1,7 @@
 ---
 competitor_key: fooevents
 title: FooEvents Alternative
-meta_title: Open Source & Standalone FooEvents Alternative | Chobble Tickets
+meta_title: "FooEvents Alternative (No WooCommerce) | Chobble"
 meta_description: Compare Chobble Tickets and FooEvents on pricing, WordPress and WooCommerce requirements, check-in, payment providers, features and self-hosting.
 permalink: /compared-to/fooevents/
 eleventyNavigation:

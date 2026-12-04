@@ -1,7 +1,7 @@
 ---
 competitor_key: cheddar_up
 title: Cheddar Up Alternative
-meta_title: Open Source & Cheaper Cheddar Up Alternative | Chobble Tickets
+meta_title: "Cheddar Up Alternative (Flat £50/yr) | Chobble"
 meta_description: Compare Cheddar Up and Chobble Tickets on subscription and transaction fees, payment collection, QR ticketing, integrations and attendee data.
 permalink: /compared-to/cheddar-up/
 eleventyNavigation:

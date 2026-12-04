@@ -1,0 +1,31 @@
+---
+layout: ""
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {%- for item in collections.all -%}
+    {%- if item.data.no_index != true and item.url -%}
+      {%- unless item.url contains "." -%}
+        {%- assign dates = item.inputPath | gitDates -%}
+        {%- assign item_translation = item.data.translation -%}
+        <url>
+          <loc>{{ item.url | canonicalUrl | escape }}</loc>
+          {%- if dates %}<lastmod>{{ dates.updated | isoDate }}</lastmod>{% endif -%}
+          {%- if item_translation -%}
+            {%- for alternate in languages -%}
+              {%- assign alternate_url = item_translation[alternate.code] -%}
+              {%- if alternate_url -%}
+                <xhtml:link rel="alternate" hreflang="{{ alternate.hreflang }}" href="{{ alternate_url | canonicalUrl | escape }}" />
+                {%- if alternate.is_default -%}
+                  <xhtml:link rel="alternate" hreflang="x-default" href="{{ alternate_url | canonicalUrl | escape }}" />
+                {%- endif -%}
+              {%- endif -%}
+            {%- endfor -%}
+          {%- endif -%}
+        </url>
+      {%- endunless -%}
+    {%- endif -%}
+  {%- endfor -%}
+</urlset>

@@ -1,6 +1,6 @@
 ---
 title: EZRentOut Alternative
-meta_title: Open Source & Low Cost EZRentOut Alternative | Chobble Tickets
+meta_title: "EZRentOut Alternative (£50/yr Hire) | Chobble"
 meta_description: Compare Chobble Tickets and EZRentOut on rental pricing, serialised asset tracking, maintenance, work orders, hosting and source code.
 permalink: /compared-to/ezrentout/
 eleventyNavigation:

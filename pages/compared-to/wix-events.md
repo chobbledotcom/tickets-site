@@ -1,7 +1,7 @@
 ---
 competitor_key: wix_events
 title: Wix Events Alternative
-meta_title: Open Source & Cheaper Wix Events Alternative | Chobble Tickets
+meta_title: "Wix Events Alternative (No 2.5% Fee) | Chobble"
 meta_description: Compare Wix Events and Chobble Tickets on subscriptions, ticket fees, website integration, branding, attendee data and self-hosting.
 permalink: /compared-to/wix-events/
 eleventyNavigation:

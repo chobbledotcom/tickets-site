@@ -1,6 +1,6 @@
 ---
 title: libreevent Alternative
-meta_title: Maintained & Hosted libreevent Alternative | Chobble Tickets
+meta_title: "libreevent Alternative (Maintained & Hosted) | Chobble"
 meta_description: Compare Chobble Tickets and libreevent on hosting, cost, seat plans, server needs, Stripe and Payrexx support and the archived libreevent code.
 permalink: /compared-to/libreevent/
 eleventyNavigation:

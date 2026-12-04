@@ -1,6 +1,6 @@
 ---
 title: Eventee Alternative
-meta_title: Open Source Eventee Alternative for Paid Ticketing | Chobble Tickets
+meta_title: "Eventee Alternative for Paid Ticketing | Chobble"
 meta_description: Eventee is a conference and event app with RSVP registration. Compare it with Chobble Tickets on paid ticket sales, pricing, attendee data and branding.
 permalink: /compared-to/eventee/
 eleventyNavigation:

@@ -3,7 +3,7 @@ competitor_key: hi_events
 selfhosted_chobble_key: chobble_selfhosted
 selfhosted_competitor_key: hi_events_selfhosted
 title: Hi.Events Alternative
-meta_title: UK Made & Flat Fee Hi.Events Alternative | Chobble Tickets
+meta_title: "Hi.Events Alternative (No Licence Fee) | Chobble"
 meta_description: Compare Chobble Tickets and Hi.Events on cloud and self-hosted pricing, licences, server requirements, branding rules and event features.
 permalink: /compared-to/hi-events/
 eleventyNavigation:

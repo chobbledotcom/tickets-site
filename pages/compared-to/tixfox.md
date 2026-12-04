@@ -1,7 +1,7 @@
 ---
 competitor_key: tixfox
 title: TixFox Alternative
-meta_title: Open Source & Cheaper TixFox Alternative | Chobble Tickets
+meta_title: "TixFox Alternative (No Per-Ticket Fee) | Chobble"
 meta_description: Compare Chobble Tickets and TixFox on per-ticket fees, payment providers, ticketing features, attendee data and source licensing.
 permalink: /compared-to/tixfox/
 eleventyNavigation:

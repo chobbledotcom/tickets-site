@@ -1,7 +1,7 @@
 ---
 competitor_key: zeffy
 title: Zeffy Alternative
-meta_title: Open Source & Self-Hosted Zeffy Alternative | Chobble Tickets
+meta_title: "Zeffy Alternative (No Buyer Tip Prompts) | Chobble"
 meta_description: Compare Zeffy and Chobble Tickets on donor tips, payouts, payment processing, ticketing features, eligibility, integrations and attendee data.
 permalink: /compared-to/zeffy/
 eleventyNavigation:

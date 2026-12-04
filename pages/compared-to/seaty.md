@@ -1,7 +1,7 @@
 ---
 competitor_key: seaty
 title: Seaty Alternative
-meta_title: Open Source & Flat Fee Seaty Alternative | Chobble Tickets
+meta_title: "Seaty Alternative (No 7.2% Card Fee) | Chobble"
 meta_description: Compare Chobble Tickets and Seaty on card fees, payouts, seating plans, member tools, attendee data, hosting region and source licensing.
 permalink: /compared-to/seaty/
 eleventyNavigation:

@@ -1,6 +1,6 @@
 ---
 title: Booqable Alternative
-meta_title: Open Source & Low Cost Booqable Alternative | Chobble Tickets
+meta_title: "Booqable Alternative (£50/yr Flat Fee) | Chobble"
 meta_description: Compare Chobble Tickets and Booqable on rental pricing, serialised inventory, security deposits, hosting, source code and attendee data.
 permalink: /compared-to/booqable/
 eleventyNavigation:

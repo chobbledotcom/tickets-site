@@ -10,7 +10,7 @@
       "name": "{{ item.question }}",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "{{ item.answer | replace: "</p><p>", " " | strip_html }}"
+        "text": "{{ item.answer | replace: "</p><p>", " " | replace: "</p><ul><li>", " " | replace: "</li><li>", " " | replace: "</li></ul>", " " | replace: "</p>", " " | strip_html | strip | replace: "  ", " " | replace: '"', '\"' }}"
       }
     }{% unless forloop.last %},{% endunless %}
     {% endfor %}

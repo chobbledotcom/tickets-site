@@ -1,7 +1,7 @@
 ---
 competitor_key: ticket_generator
 title: Ticket Generator Alternative
-meta_title: Flat-Fee Ticket Generator Alternative | Chobble Tickets
+meta_title: "Ticket Generator Alternative (Flat £50/yr) | Chobble"
 meta_description: Compare Chobble Tickets and Ticket Generator on per-ticket credit pricing, features, attendee data and source licensing.
 permalink: /compared-to/ticket-generator/
 eleventyNavigation:

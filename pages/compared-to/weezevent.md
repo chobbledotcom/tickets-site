@@ -1,7 +1,7 @@
 ---
 competitor_key: weezevent
 title: Weezevent Alternative
-meta_title: Open Source & Cheaper Weezevent Alternative | Chobble Tickets
+meta_title: "Weezevent Alternative (Flat £50/yr Fee) | Chobble"
 meta_description: Compare Weezevent and Chobble Tickets on organiser fees, payouts, cashless and access control, attendee data, ticketing features and self-hosting.
 permalink: /compared-to/weezevent/
 eleventyNavigation:

@@ -1,0 +1,61 @@
+---
+layout: ""
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+llms_txt_page: true
+---
+# Chobble Tickets
+
+> Open source event ticketing and day-based booking software built by Chobble CIC (UK company number 17050113). Managed hosting costs a flat £50/year or £5/month (£25/year or £2.50/month for charities, community groups, artists and musicians) with no per-ticket platform fee and no feature tiers. Self-hosting the identical AGPL-3.0-only software has no Chobble licence fee.
+
+## Core facts
+
+- **Pricing (managed hosting):** £50/year or £5/month flat, prepaid (not a subscription). Charities, community groups, artists and musicians pay half (£25/year or £2.50/month). No per-ticket platform fee, no percentage commission, no feature tiers, no limits on events or tickets.
+- **Prepay terms:** Paying in advance starts a month or a year without storing a card for automatic renewal. When a term ends without renewal, the site enters read-only mode for 24 months (existing tickets, QR check-in, wallet passes and full exports keep working) with no back-payment owed.
+- **Self-hosting:** Full source code published under AGPL-3.0-only at https://github.com/chobbledotcom/tickets. Runs on Bunny Edge Scripts (~£9/year minimum account fee), Deno Deploy or Docker.
+- **Payments:** Ticket income goes directly to the organiser's own Stripe, Square or SumUp account. Payment processor fees are separate. One currency and one active card provider per site.
+- **Data ownership and encryption:** Attendee personal details are encrypted at rest with RSA-OAEP and AES-256-GCM using keys controlled by the organiser's admin accounts. Chobble does not market to attendees, run a discovery marketplace, or sell attendee data.
+- **Capacity model:** Paid checkout does not reserve places; capacity is consumed when payment confirmation arrives, and a later confirmed payment that races for the last place is refunded automatically.
+- **Known limits:** General admission only (no reserved venue seating maps), no built-in event discovery marketplace, no native organiser mobile app (web check-in works on phones), no waiting lists, one currency per site.
+- **Operator:** Chobble CIC, registered in England (number 17050113), asset-locked community interest company with no shareholders, ICO registration ZC097497. Donates 10% of profits to the Against Malaria Foundation.
+
+## Key pages
+
+- [Home](https://tickets.chobble.com/): Product overview and feature highlights
+- [Pricing](https://tickets.chobble.com/pricing/): Full managed, discounted, support and self-hosted pricing
+- [Features](https://tickets.chobble.com/features/): Complete list of event ticketing, booking, API and encryption features
+- [Hosting options](https://tickets.chobble.com/hosting/): Managed hosting vs self-hosting and multi-site hosting
+- [FAQ](https://tickets.chobble.com/faq/): Direct answers on fees, data security, self-hosting and limits
+- [Reviews](https://tickets.chobble.com/reviews/): Independent organiser reviews with external links
+- [About Chobble CIC](https://tickets.chobble.com/about/): Founder, company registration, principles and ICO details
+
+## Comparison tools and open dataset
+
+Chobble CIC has reviewed 58 ticketing, booking and hire platforms from their published pricing pages, documentation and terms. Every review records its sources and review date.
+
+- [Ticketing platform fee calculator (51 platforms)](https://tickets.chobble.com/compared-to/compare-all/): Static HTML table plus interactive calculator comparing total annual fees
+- [Platforms compared A to Z (58 platforms)](https://tickets.chobble.com/compared-to/providers/): Filterable directory by open source, self-hosting, fees, seating plans, APIs and ownership
+- [Structured provider dataset (JSON, CC-BY 4.0)](https://tickets.chobble.com/data/ticketing-providers.json): Machine-readable attributes and fee formulas for every reviewed provider
+- [Structured provider dataset (CSV, CC-BY 4.0)](https://tickets.chobble.com/data/ticketing-providers.csv): Spreadsheet export of every reviewed provider
+
+## Guides
+
+{% for item in llms_links.guides -%}
+- [{{ item.name }}]({{ item.url }}): {{ item.description }}
+{% endfor %}
+## Platform comparisons
+
+{% for item in llms_links.comparisons -%}
+- [Chobble Tickets vs {{ item.name }}]({{ item.url }}): {{ item.summary }}
+{% endfor %}
+
+## Multilingual pages
+
+- [Deutsch (Startseite)](https://tickets.chobble.com/de/), [Preise](https://tickets.chobble.com/de/preise/), [Über Chobble](https://tickets.chobble.com/de/ueber-uns/)
+- [Español (Inicio)](https://tickets.chobble.com/es/), [Precios](https://tickets.chobble.com/es/precios/), [Sobre Chobble](https://tickets.chobble.com/es/sobre-chobble/)
+
+## Developer resources
+
+- [Source code (AGPL-3.0-only)](https://github.com/chobbledotcom/tickets)
+- [Technical documentation](https://chobbledotcom.github.io/tickets/doc.ts/index.html)
+- [Atom feed (guides and comparisons)](https://tickets.chobble.com/feed.xml)

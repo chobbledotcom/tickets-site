@@ -1,5 +1,8 @@
 {
 	"path": "/images/screenshots/examples-play-centre-home.png",
+	"width": 1280,
+	"height": 800,
+	"type": "image/png",
 	"alt": {
 		"en": "The home page of the Chobble Play Centre demo booking website",
 		"de": "Die Startseite der Demo-Buchungswebsite Chobble Play Centre",

@@ -1,6 +1,6 @@
 ---
 title: Yo!Rent Alternative
-meta_title: Open Source & Low Cost Yo!Rent Alternative | Chobble Tickets
+meta_title: "Yo!Rent Alternative for Single Operators | Chobble"
 meta_description: Compare Chobble Tickets and Yo!Rent on single-operator hire bookings, multi-vendor marketplaces, pricing, logistics, deployment and source licences.
 permalink: /compared-to/yo-rent/
 eleventyNavigation:

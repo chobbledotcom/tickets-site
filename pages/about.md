@@ -1,6 +1,6 @@
 ---
 title: About Chobble Tickets
-meta_title: About Chobble Tickets
+meta_title: "About Chobble CIC & Chobble Tickets | Open Source Ticketing"
 meta_description: Chobble began as Stefan Burke's freelance business in Manchester in 2024. Chobble CIC was incorporated in 2026 and operates Chobble Tickets.
 permalink: /about/
 eleventyNavigation:

@@ -1,6 +1,6 @@
 ---
 title: Paper Ticket Alternative
-meta_title: Digital & Low Cost Alternative to Paper Tickets | Chobble Tickets
+meta_title: "Digital Alternative to Paper Tickets | Chobble Tickets"
 meta_description: Chobble Tickets is a digital alternative to pen-and-paper ticketing, with payments, capacity management, QR code check-in, and encrypted attendee data.
 permalink: /compared-to/pen-and-paper/
 eleventyNavigation:

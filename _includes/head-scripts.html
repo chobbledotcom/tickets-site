@@ -1,51 +1,20 @@
 <link rel="icon" type="image/png" href="/favicon.png">
+<link rel="alternate" type="application/atom+xml" title="Chobble Tickets guides and comparisons" href="/feed.xml">
 {% include "faq-schema.html" %}
-{%- if page.url == "/" or page.url == "/pricing/" or page.url == "/features/" -%}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "@id": "https://tickets.chobble.com/#software",
-  "name": "Chobble Tickets",
-  "applicationCategory": "BusinessApplication",
-  "applicationSubCategory": "Event ticketing software",
-  "operatingSystem": "Web",
-  "url": "https://tickets.chobble.com/",
-  "image": "https://tickets.chobble.com/images/screenshots/examples-play-centre-home.png",
-  "description": "Open source event ticketing software with managed hosting, no per-ticket platform fees, payments, QR check-in, refunds and reporting.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Chobble CIC",
-    "url": "https://www.chobble.com/"
-  },
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Annual managed hosting",
-      "price": "50.00",
-      "priceCurrency": "GBP",
-      "url": "https://tickets.chobble.com/pricing/"
-    },
-    {
-      "@type": "Offer",
-      "name": "Monthly managed hosting",
-      "price": "5.00",
-      "priceCurrency": "GBP",
-      "url": "https://tix.chobble.com/listings?q_17=1"
-    },
-    {
-      "@type": "Offer",
-      "name": "Self-hosted software",
-      "price": "0",
-      "priceCurrency": "GBP",
-      "url": "https://github.com/chobbledotcom/tickets"
-    }
-  ]
-}
-</script>
+{%- if software_schema_json -%}
+<script type="application/ld+json">{{ software_schema_json }}</script>
 {%- endif -%}
 {%- if provider_evidence -%}
 <script type="application/ld+json">{{ provider_evidence.schema_json }}</script>
+{%- endif -%}
+{%- if guide_article_schema_json -%}
+<script type="application/ld+json">{{ guide_article_schema_json }}</script>
+{%- endif -%}
+{%- if dataset_schema_json -%}
+<script type="application/ld+json">{{ dataset_schema_json }}</script>
+{%- endif -%}
+{%- if reviews_schema_json -%}
+<script type="application/ld+json">{{ reviews_schema_json }}</script>
 {%- endif -%}
 <script
   data-goatcounter="https://tix-analytics.chobble.com/count"

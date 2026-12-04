@@ -1,7 +1,7 @@
 ---
 competitor_key: ticketpass_essentials
 title: Ticketpass Alternative
-meta_title: Open Source & Flat Fee Ticketpass Alternative | Chobble Tickets
+meta_title: "Ticketpass Alternative (0% Booking Fee) | Chobble"
 meta_description: "Chobble Tickets vs Ticketpass: compare the booking fee, the separate service fee, the Give Back 50 donation, features and attendee data handling."
 permalink: /compared-to/ticketpass/
 eleventyNavigation:

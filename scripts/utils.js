@@ -144,9 +144,11 @@ export const mergeTemplateAndSource = (template, source, dest, opts = {}) => {
 // Bun commands
 export const bun = {
   install: (cwd) => run(["bun", "install"], { cwd }),
-  run: (script, cwd) => run(["bun", "run", script], { cwd }),
+  run: (script, cwd, opts = {}) =>
+    run(["bun", "run", script], { cwd, ...opts }),
   test: (cwd) => run(["bun", "test"], { cwd }),
-  spawn: (script, cwd) => spawn(["bun", "run", script], { cwd, shell: true }),
+  spawn: (script, cwd, opts = {}) =>
+    spawn(["bun", "run", script], { cwd, shell: true, ...opts }),
 };
 
 // Find commands

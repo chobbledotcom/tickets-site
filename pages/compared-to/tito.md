@@ -1,7 +1,7 @@
 ---
 competitor_key: tito
 title: Tito Alternative
-meta_title: Open Source & Cheaper Tito Alternative | Chobble Tickets
+meta_title: "Tito Alternative (No 3% Ticket Fee) | Chobble"
 meta_description: Compare Chobble Tickets and Tito on ticket fees, payment providers, event features, attendee data, integrations and source licensing.
 permalink: /compared-to/tito/
 eleventyNavigation:

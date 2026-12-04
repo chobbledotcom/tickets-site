@@ -2396,12 +2396,17 @@ const permalinksOf = (fm) => [
   ...(Array.isArray(fm.redirect_from) ? fm.redirect_from : []),
 ];
 
+const BUILT_DATA_FILE = /\.(json|csv|xml|txt)$/;
+
 const builtSiteUrls = (dir, prefix = "/") => {
   if (!existsSync(dir)) return [];
   return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
     if (entry.isDirectory())
       return builtSiteUrls(join(dir, entry.name), `${prefix}${entry.name}/`);
-    return entry.name === "index.html" ? [prefix] : [];
+    if (entry.name === "index.html") return [prefix];
+    return BUILT_DATA_FILE.test(entry.name)
+      ? [normaliseUrl(`${prefix}${entry.name}`)]
+      : [];
   });
 };
 

@@ -1,7 +1,7 @@
 ---
 competitor_key: dandelion
 title: Dandelion Alternative
-meta_title: White Label & Flat Fee Dandelion Alternative | Chobble Tickets
+meta_title: "Dandelion Alternative (White-Label £50/yr) | Chobble"
 meta_description: Compare Chobble Tickets and Dandelion on fees, community tools, deposits, logistics, accounting, data handling, source licences, and self-hosting.
 permalink: /compared-to/dandelion/
 eleventyNavigation:

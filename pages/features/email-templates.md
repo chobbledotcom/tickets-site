@@ -1,6 +1,6 @@
 ---
 title: Email Templates - Chobble Tickets
-meta_title: Email Templates - Chobble Tickets
+meta_title: Custom Ticket Confirmation Email Templates | Chobble Tickets
 meta_description: Rewrite the confirmation and notification emails Chobble Tickets sends, with placeholders for attendee details, tickets, amounts and question answers.
 permalink: /features/email-templates/
 eleventyNavigation:

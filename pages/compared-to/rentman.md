@@ -1,6 +1,6 @@
 ---
 title: Rentman Alternative
-meta_title: Open Source & Low Cost Rentman Alternative | Chobble Tickets
+meta_title: "Rentman Alternative for Simple Hire | Chobble"
 meta_description: Compare Chobble Tickets and Rentman on rental pricing, inventory planning, crew scheduling, quoting, hosting and source code.
 permalink: /compared-to/rentman/
 eleventyNavigation:

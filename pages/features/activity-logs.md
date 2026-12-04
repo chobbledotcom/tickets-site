@@ -1,6 +1,6 @@
 ---
 title: Activity Logs - Chobble Tickets
-meta_title: Activity Logs - Chobble Tickets
+meta_title: Event Ticketing Audit Trail & Activity Logs | Chobble Tickets
 meta_description: Track all admin actions and booking activity with a built-in audit trail.
 permalink: /features/activity-logs/
 ticket_evidence_capture: checked-in-on-the-day

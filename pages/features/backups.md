@@ -1,6 +1,6 @@
 ---
 title: Backups & Restore - Chobble Tickets
-meta_title: Backups & Restore - Chobble Tickets
+meta_title: Ticketing Database Backups & Restore | Chobble Tickets
 meta_description: Download your whole database as a single zip, restore it with one command, and know that updates refuse to run without a backup from the last hour.
 permalink: /features/backups/
 ticket_evidence_capture: backup-restore

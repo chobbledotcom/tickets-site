@@ -1,7 +1,7 @@
 ---
 competitor_key: eventbrite
 title: Eventbrite Alternative
-meta_title: Open Source & Cheaper Eventbrite Alternative | Chobble Tickets
+meta_title: "Eventbrite Alternative (No Per-Ticket Fees) | Chobble"
 meta_description: Compare Chobble Tickets and Eventbrite on organiser and buyer fees, event discovery, attendee marketing, payments and ticketing features.
 permalink: /compared-to/eventbrite/
 eleventyNavigation:

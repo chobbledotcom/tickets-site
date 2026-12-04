@@ -50,7 +50,12 @@ blocks:
       Chobble Tickets is highlighted in purple. Chobble runs Chobble Tickets
       and also built this calculator.
 
-      Click **Compare** on any platform to see a detailed side-by-side breakdown.
+      Click **Compare** on any platform to see a detailed side-by-side breakdown,
+      or filter all 58 reviewed platforms in the
+      [A to Z provider directory](/compared-to/providers/). The underlying fee
+      and attribute data is also available as
+      [JSON](/data/ticketing-providers.json) and
+      [CSV](/data/ticketing-providers.csv).
 
       You can also find Chobble Tickets on
       [AlternativeTo](https://alternativeto.net/software/chobble-tickets/)

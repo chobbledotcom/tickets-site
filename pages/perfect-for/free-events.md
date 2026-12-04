@@ -1,7 +1,7 @@
 ---
 title: Free Events - Chobble Tickets
 meta_title: Free Event Sign-up & Registration | Chobble Tickets
-meta_description: Create a free event sign-up form that still caps numbers. Free listings need no payment provider and keep capacity, questions, emails, check-in and encrypted records.
+meta_description: Create a free event sign-up form that caps numbers. Free listings need no payment provider and include capacity, questions, emails, check-in and encryption.
 permalink: /perfect-for/free-events/
 ticket_evidence_capture: free-headcount-no-money
 eleventyNavigation:

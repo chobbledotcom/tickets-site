@@ -1,6 +1,6 @@
 ---
 title: Embeddable Widget - Chobble Tickets
-meta_title: Embeddable Widget - Chobble Tickets
+meta_title: Embeddable Event Ticket Widget for Websites | Chobble Tickets
 meta_description: Drop an iframe snippet into your website to show events inline, with configurable CSP.
 permalink: /features/embeddable-widget/
 eleventyNavigation:

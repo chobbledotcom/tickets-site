@@ -1,6 +1,6 @@
 ---
 title: Admin API - Chobble Tickets
-meta_title: Admin API - Chobble Tickets
+meta_title: Event Ticketing REST Admin API | Chobble Tickets
 meta_description: Manage events and bookings programmatically with a RESTful JSON admin API. Create, update, delete, and list listings, groups, pages and bookings.
 permalink: /features/admin-api/
 eleventyNavigation:

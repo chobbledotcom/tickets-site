@@ -1,7 +1,7 @@
 ---
 competitor_key: resova
 title: Resova Alternative
-meta_title: Open Source & Cheaper Resova Alternative | Chobble Tickets
+meta_title: "Resova Alternative (Unlimited Bookings) | Chobble"
 meta_description: Chobble Tickets is an alternative to Resova, with flat pricing, no monthly booking limits, encrypted attendee data, and open source code.
 permalink: /compared-to/resova/
 eleventyNavigation:

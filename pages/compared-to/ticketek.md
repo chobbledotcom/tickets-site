@@ -1,7 +1,7 @@
 ---
 competitor_key: ticketek
 title: Ticketek Alternative
-meta_title: Independent & Open Source Ticketek Alternative | Chobble Tickets
+meta_title: "Ticketek Alternative for Indie Events | Chobble"
 meta_description: Compare Chobble Tickets and Ticketek on buyer and organiser fees, reserved seating, event discovery, attendee data and ticketing features.
 permalink: /compared-to/ticketek/
 eleventyNavigation:

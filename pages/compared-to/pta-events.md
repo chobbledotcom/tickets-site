@@ -1,7 +1,7 @@
 ---
 competitor_key: pta_events
 title: PTA Events Alternative
-meta_title: Open Source & Cheaper PTA Events Alternative | Chobble Tickets
+meta_title: "PTA Events Alternative (£25/yr Schools) | Chobble"
 meta_description: Compare PTA Events and Chobble Tickets on school event fees, QR entry, volunteer sign-ups, fundraising tools, attendee data and annual pricing.
 permalink: /compared-to/pta-events/
 eleventyNavigation:

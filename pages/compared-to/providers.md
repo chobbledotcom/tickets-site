@@ -64,6 +64,14 @@ blocks:
       all of them. [Pen and paper](/compared-to/pen-and-paper/) has a
       comparison page but no provider record, so it does not appear in the
       list.
+
+      ## Download the dataset
+
+      The full table of 58 reviewed platforms and Chobble Tickets is published
+      under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) as
+      [JSON](/data/ticketing-providers.json) and
+      [CSV](/data/ticketing-providers.csv), including every recorded attribute,
+      review date and fee formula.
   - type: cta
     button:
       text: Sign Up

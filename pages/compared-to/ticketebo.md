@@ -1,7 +1,7 @@
 ---
 competitor_key: ticketebo
 title: Ticketebo Alternative
-meta_title: Open Source & Flat Fee Ticketebo Alternative | Chobble Tickets
+meta_title: "Ticketebo Alternative (No Booking Fees) | Chobble"
 meta_description: Compare Chobble Tickets and Ticketebo on booking fees, payouts, seating plans, managed setup, attendee data and source licensing.
 permalink: /compared-to/ticketebo/
 eleventyNavigation:

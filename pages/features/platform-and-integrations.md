@@ -15,6 +15,8 @@ blocks:
 
       Open source event ticketing with encrypted data, retention controls, APIs, webhooks, wallet passes, feeds and configurable service providers.
   - type: features
+    intro_content: |
+      ## Platform capabilities and integrations
     items:
       - icon: hugeicons:source-code
         description: Published under AGPL-3.0-only with every product feature included and no proprietary feature tier.

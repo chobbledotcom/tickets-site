@@ -1,7 +1,7 @@
 ---
 title: Deposits & Balance Payments - Chobble Tickets
 meta_title: Deposits, Reservations & Balance Payments - Chobble Tickets
-meta_description: Take a deposit at booking time and collect the balance later through a secure payment link, a two-step payment plan with statuses, ledger tracking and offline payments.
+meta_description: Take a deposit at booking and collect the remaining balance through a payment link, with booking statuses, ledger tracking and offline payment records.
 permalink: /features/deposits-and-balance-payments/
 ticket_evidence_capture: balance-payment-link
 eleventyNavigation:

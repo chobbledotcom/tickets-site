@@ -1,7 +1,7 @@
 ---
 competitor_key: promotix
 title: PromoTix Alternative
-meta_title: Open Source & Flat Fee PromoTix Alternative | Chobble Tickets
+meta_title: "PromoTix Alternative (0% Buyer Fees) | Chobble"
 meta_description: "Chobble Tickets vs PromoTix: a flat £50/year against 3.5% + £1.19 a ticket, with open source code, encrypted attendee data and no event marketplace."
 permalink: /compared-to/promotix/
 eleventyNavigation:

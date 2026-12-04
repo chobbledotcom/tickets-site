@@ -1,6 +1,6 @@
 ---
 title: Webhooks - Chobble Tickets
-meta_title: Webhooks - Chobble Tickets
+meta_title: Event Booking Webhooks (JSON) | Chobble Tickets
 meta_description: Chobble Tickets sends a JSON message to your chosen address each time someone books, with the buyer's details, amount paid and tickets booked.
 permalink: /features/webhooks/
 eleventyNavigation:

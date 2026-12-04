@@ -12,7 +12,9 @@ prep();
 console.log("Building site...");
 
 fs.rm(output);
-const result = bun.run("build", dev);
+const result = bun.run("build", dev, {
+  env: { ...process.env, GIT_DATES_REPO: root },
+});
 
 if (result.exitCode !== 0) {
   console.error(`\n${"=".repeat(60)}`);

@@ -1,6 +1,6 @@
 ---
 title: Custom Questions - Chobble Tickets
-meta_title: Custom Questions - Chobble Tickets
+meta_title: Custom Registration Form Questions | Chobble Tickets
 meta_description: Add multiple-choice or free-text questions to your events and collect answers at checkout, with answers shown throughout the admin interface.
 permalink: /features/custom-questions/
 eleventyNavigation:

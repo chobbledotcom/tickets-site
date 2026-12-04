@@ -1,6 +1,6 @@
 ---
 title: Bookwhen Alternative
-meta_title: Open Source & Flat Fee Bookwhen Alternative | Chobble Tickets
+meta_title: "Bookwhen Alternative (Unlimited Bookings) | Chobble"
 meta_description: Compare Bookwhen and Chobble Tickets on booking limits, prices including VAT, class passes, memberships, attendee data, custom domains and self-hosting.
 permalink: /compared-to/bookwhen/
 eleventyNavigation:

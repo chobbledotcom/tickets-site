@@ -1,7 +1,7 @@
 ---
 competitor_key: ticketmaster
 title: Ticketmaster Alternative
-meta_title: Independent & Open Source Ticketmaster Alternative | Chobble Tickets
+meta_title: "Ticketmaster Alternative for Indie Events | Chobble"
 meta_description: Compare Chobble Tickets and Ticketmaster on buyer and organiser fees, reserved seating, event discovery, attendee data and ticketing features.
 permalink: /compared-to/ticketmaster/
 eleventyNavigation:

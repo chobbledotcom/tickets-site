@@ -1,7 +1,7 @@
 ---
 competitor_key: ticketmonkey
 title: Ticket Monkey Alternative
-meta_title: Open Source & Flat-Rate Ticket Monkey Alternative | Chobble Tickets
+meta_title: "Ticket Monkey Alternative (Flat £50/yr) | Chobble"
 meta_description: Compare Chobble Tickets and Ticket Monkey on organiser fees, free events, payment options, ticketing features, attendee data and source licensing.
 permalink: /compared-to/ticketmonkey/
 eleventyNavigation:

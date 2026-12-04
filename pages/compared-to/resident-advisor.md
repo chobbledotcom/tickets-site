@@ -1,7 +1,7 @@
 ---
 competitor_key: resident_advisor
 title: Resident Advisor Alternative
-meta_title: No Booking Fee Resident Advisor Alternative | Chobble Tickets
+meta_title: "Resident Advisor Alternative (0% Fees) | Chobble"
 meta_description: Compare Chobble Tickets and Resident Advisor on ticket fees, payout timing, attendee data, event discovery, resale, features and self-hosting.
 permalink: /compared-to/resident-advisor/
 eleventyNavigation:

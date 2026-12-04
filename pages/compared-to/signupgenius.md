@@ -1,7 +1,7 @@
 ---
 competitor_key: signupgenius
 title: SignUpGenius Alternative
-meta_title: Ad Free & Open Source SignUpGenius Alternative | Chobble Tickets
+meta_title: "SignUpGenius Alternative (Ad-Free, £50/yr) | Chobble"
 meta_description: Chobble Tickets is a ticketing alternative to SignUpGenius, with purpose-built event ticketing, flat pricing, encryption, and no ads on your event pages.
 permalink: /compared-to/signupgenius/
 eleventyNavigation:

@@ -1,7 +1,7 @@
 ---
 competitor_key: whizzly_starter
 title: Whizzly Alternative
-meta_title: Open Source & Flat Fee Whizzly Alternative | Chobble Tickets
+meta_title: "Whizzly Alternative (Open Source £50/yr) | Chobble"
 meta_description: Compare Whizzly and Chobble Tickets on subscriptions, booking deposits, WhatsApp reminders, attendee data, custom domains and self-hosting.
 permalink: /compared-to/whizzly/
 eleventyNavigation:

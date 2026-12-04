@@ -1,6 +1,6 @@
 ---
 title: Goodshuffle Pro Alternative
-meta_title: Open Source & Low Cost Goodshuffle Pro Alternative | Chobble Tickets
+meta_title: "Goodshuffle Pro Alternative (£50/yr) | Chobble"
 meta_description: Compare Chobble Tickets and Goodshuffle Pro on rental pricing, event inventory, dispatch, contracts, marketplace access and source code.
 permalink: /compared-to/goodshuffle-pro/
 eleventyNavigation:

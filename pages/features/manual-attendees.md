@@ -1,6 +1,6 @@
 ---
 title: Manual Attendees - Chobble Tickets
-meta_title: Manual Attendees - Chobble Tickets
+meta_title: Box Office Walk-In & Offline Ticket Sales | Chobble Tickets
 meta_description: Add walk-ins and comp tickets, agree a price for each place, record payments taken outside checkout, edit bookings and merge duplicate records.
 permalink: /features/manual-attendees/
 ticket_evidence_capture: contact-record

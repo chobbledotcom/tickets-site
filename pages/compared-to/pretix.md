@@ -3,7 +3,7 @@ competitor_key: pretix_hosted
 selfhosted_chobble_key: chobble_selfhosted
 selfhosted_competitor_key: pretix_selfhosted
 title: Pretix Alternative
-meta_title: UK Made & Flat Fee Pretix Alternative | Chobble Tickets
+meta_title: "Pretix Alternative (Hosted & Self-Hosted) | Chobble"
 meta_description: Comparing two open source ticketing platforms, Chobble Tickets and Pretix. See how hosted and self-hosted costs compare for your event.
 permalink: /compared-to/pretix/
 eleventyNavigation:
