@@ -577,14 +577,6 @@
       "why": "Feature description shared between the features index and its pages."
     },
     {
-      "text": "Managed sites are set up through an emailed link.",
-      "why": "Feature description shared between the features index and its pages."
-    },
-    {
-      "text": "Self-hosted deployments follow five documented steps, and the database migrates itself on the first request.",
-      "why": "Feature description shared between the features index and its pages."
-    },
-    {
       "text": "Chobble uses prepay hosting, not subscription billing.",
       "why": "Prepay hosting facts stated consistently."
     },

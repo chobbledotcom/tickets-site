@@ -100,7 +100,7 @@ feature_table:
         detail: "get a host-provided subdomain, or point your own domain"
       - feature: "**[Public-facing website and CMS](/features/your-public-website/)**"
         detail: "a homepage, content pages, news posts and a contact form with spam protection, edited from the admin panel in Markdown with [custom CSS](/features/customising-your-site/)"
-      - feature: "**[Self-hosting option](/features/deployment/)**"
+      - feature: "**[Self-hosting option](/install/)**"
         detail: "run the same product on your own infrastructure without a Chobble software licence fee"
       - feature: "**[Open source](/features/open-source/)**"
         detail: "inspect, modify and contribute to the code under AGPL-3.0-only"

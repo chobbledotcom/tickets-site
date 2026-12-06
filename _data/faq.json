@@ -87,12 +87,12 @@
 	{
 		"section": "Open source and self-hosting",
 		"question": "Can I self-host Chobble Tickets?",
-		"answer": "Yes. Chobble charges no software licence fee for self-hosting, while the operator pays for infrastructure and configured services. Supported approaches include Bunny Edge, Deno Deploy and Docker-capable hosts. The recommended Bunny approach uses a fork of the <a href=\"https://github.com/chobbledotcom/tickets/fork\">GitHub repository</a> and deploys through GitHub Actions. Read more on the <a href=\"/hosting/\">hosting page</a>."
+		"answer": "Yes. Chobble charges no software licence fee for self-hosting, while the operator pays for infrastructure and configured services. Supported approaches include Bunny Edge, Deno Deploy and Docker-capable hosts. The recommended Bunny approach uses a fork of the <a href=\"https://github.com/chobbledotcom/tickets/fork\">GitHub repository</a> and deploys through GitHub Actions. Follow the <a href=\"/install/\">install guide</a> for step-by-step instructions, or compare options on the <a href=\"/hosting/\">hosting page</a>."
 	},
 	{
 		"section": "Open source and self-hosting",
 		"question": "Is self-hosting difficult?",
-		"answer": "It needs some technical confidence but no programming. The recommended route has five documented steps: fork the GitHub repository, create a Bunny database, create a Bunny edge script linked to the fork, add its secrets in the Bunny dashboard, and add two secrets to the GitHub repository so updates deploy automatically. Docker and other Deno hosts also work, but the operator then keeps the server and database running.</p><p>Once the site is live, the operator is responsible for updates, backups and fixing problems. The repository publishes the instructions a <a href=\"/features/coding-agents/\">coding agent</a> needs, so an agent can carry out the deployment. <a href=\"/pricing/\">Managed hosting</a> is there for organisers who would rather not do any of this."
+		"answer": "It needs some technical confidence but no programming. The recommended Bunny Edge setup uses a Bunny.net account, a libSQL database, a standalone edge script, a fork of the GitHub repository, and GitHub Actions environment secrets, all covered step by step in the <a href=\"/install/\">install guide</a>. Docker and other Deno hosts also work, but the operator then keeps the server and database running.</p><p>Once the site is live, the operator is responsible for updates, backups and fixing problems. The repository publishes the instructions a <a href=\"/features/coding-agents/\">coding agent</a> needs, so an agent can carry out the deployment. <a href=\"/pricing/\">Managed hosting</a> is there for organisers who would rather not do any of this."
 	},
 	{
 		"section": "Open source and self-hosting",

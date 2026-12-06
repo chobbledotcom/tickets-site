@@ -212,7 +212,7 @@ blocks:
 
       - **[Open source](/features/open-source/)** - the complete product
         is published under AGPL-3.0-only. ClassBento is proprietary
-      - **[Self-hosting](/features/deployment/)** - run the same product
+      - **[Self-hosting](/install/)** - run the same product
         on your own infrastructure with no Chobble software fee
       - **[Flat pricing with no commission](/features/no-per-ticket-fees/)** -
         £50/year or £5/month whatever you sell, with £25/year for

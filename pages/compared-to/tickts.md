@@ -318,6 +318,11 @@ blocks:
       as UK-based and UK-focused, with an additional Ireland presence at
       tickts.ie for EUR payments.
 
+      Tickts Ltd also publishes
+      [ticketingfees.co.uk](https://ticketingfees.co.uk/about/), a UK
+      ticketing fee comparison that includes tickts in its tables and
+      names Tickts Ltd as its operator.
+
       The contrast on this side is a company of one. Chobble Tickets is a
       [Community Interest Company](https://www.gov.uk/government/publications/community-interest-companies-introduction)
       (CIC), registered as Chobble CIC, company

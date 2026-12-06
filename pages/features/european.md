@@ -35,8 +35,7 @@ blocks:
       That row describes managed hosting. A self-hosted site can use a Bunny
       database, Turso or another libSQL service as its ticketing database, and
       each brings its own region choice.
-      [Deploying an event ticketing site](/features/deployment/) covers the
-      options.
+      The [install guide](/install/) covers the options.
 
       Chobble is a [community interest company](https://www.gov.uk/government/publications/community-interest-companies-introduction)
       registered in England as a company limited by guarantee without share

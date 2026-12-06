@@ -86,11 +86,18 @@ blocks:
     content: |
       ## Host one site
 
-      A single instance can run through Docker or on services documented in the project README. The Bunny deployment path uses a fork of the GitHub repository, a database, an edge script and repository secrets.
+      A single instance can run on Bunny Edge Scripting through a fork of the
+      GitHub repository, a libSQL database, a standalone edge script and GitHub
+      Actions, or via Docker on any container host.
 
-      The database sets itself up on the first request. The organiser then opens the site and creates the first owner password.
+      The database sets itself up on the first request to `/setup/`. The
+      organiser then creates the first owner password and chooses the site's
+      country.
 
-      Because the organiser controls the deployment, no update reaches the site until its maintainer deploys it. [The GitHub README](https://github.com/chobbledotcom/tickets) contains the current deployment instructions.
+      Because the organiser controls the fork and deployment, no update reaches
+      the site until its maintainer deploys it. The
+      [install guide](/install/) gives step-by-step setup instructions for
+      Bunny.net, GitHub secrets and launching the site.
   - type: markdown
     content: |
       ## Run hosting for several organisers

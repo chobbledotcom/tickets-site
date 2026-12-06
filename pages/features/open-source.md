@@ -73,8 +73,8 @@ blocks:
       Run Chobble Tickets on Bunny Edge, Deno Deploy or a Docker-capable host.
       Chobble charges no software licence fee for self-hosting, but the
       operator pays for any infrastructure and services it uses. Follow the
-      [README](https://github.com/chobbledotcom/tickets) to get started, or
-      browse the
+      [install guide](/install/) for step-by-step Bunny.net and GitHub setup
+      instructions, or browse the
       [technical documentation](https://chobbledotcom.github.io/tickets/doc.ts/index.html)
       for implementation details.
 

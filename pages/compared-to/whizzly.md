@@ -267,7 +267,7 @@ blocks:
         versioned JSON, which another Chobble Tickets host can import one
         item at a time or as a bundle of many
       - **[Open source](/features/open-source/) and
-        [self-hosting](/features/deployment/):** the source is
+        [self-hosting](/install/):** the source is
         published and the same product can be run by the organiser
   - type: markdown
     content: |

@@ -177,8 +177,8 @@ blocks:
     description: The Chobble CIC asset lock, the absence of shareholders and the lack of a proprietary tier leave no route to take the published code closed.
     name: <a href="/features/cannot-go-closed-source/">Cannot go closed source</a>
   - icon: hugeicons:flash
-    description: Managed sites are set up through an emailed link. Self-hosted deployments follow five documented steps, and the database migrates itself on the first request.
-    name: <a href="/features/deployment/">Deployment</a>
+    description: Step-by-step instructions to self-host on Bunny Edge Scripting with a GitHub fork, or run via Docker on another host.
+    name: <a href="/install/">Install</a>
   - icon: hugeicons:wallet-02
     description: Chobble uses prepay hosting, not subscription billing. Pay in advance for a month or a year, and if a term ends the site stays in read-only mode for 24 months with no back-payment owed.
     name: <a href="/features/prepay-hosting/">Prepay hosting</a>

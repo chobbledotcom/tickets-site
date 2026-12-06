@@ -143,7 +143,7 @@ blocks:
       so an organisation that takes no money still pays £50 a year, or
       £25 a year if it qualifies for the community rate. An organisation
       that would rather [run the software on its own
-      server](/features/deployment/) pays Chobble nothing for it, and
+      server](/install/) pays Chobble nothing for it, and
       pays whoever hosts that server instead.
 
       Nothing stops a free booking becoming a no-show. Check-in records

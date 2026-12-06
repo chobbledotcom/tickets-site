@@ -96,7 +96,7 @@ blocks:
         a fork, meaning a copy of the project that somebody else continues. Its
         own documented update route is copying the new files onto the server by
         hand.
-      - **An edge script.** [Chobble Tickets](/features/deployment/) compiles
+      - **An edge script.** [Chobble Tickets](/install/) compiles
         to a single JavaScript file that runs on Bunny Edge Scripting, with a
         managed database. There is no operating system to patch and no
         container to rebuild. Its Docker image can run on a managed host such

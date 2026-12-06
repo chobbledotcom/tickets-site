@@ -87,6 +87,8 @@
           "ticketsource_stripe": "/compared-to/ticketsource/",
           "whizzly_starter": "/compared-to/whizzly/",
           "whizzly_pro": "/compared-to/whizzly/",
+          "yourboxoffice_payg": "/compared-to/your-box-office/",
+          "yourboxoffice_growth": "/compared-to/your-box-office/",
           "chobble": ""
         };
         var link = r.key in linkMap

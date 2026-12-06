@@ -88,7 +88,7 @@ blocks:
       install or maintain.
 
       A technical provider can host many organisers too. Chobble Tickets
-      includes a [site builder](/features/deployment/) that provisions a
+      includes a [site builder](/install/) that provisions a
       separate site for each organiser on Bunny Edge or Deno Deploy, each with
       its own database and its own encryption key. This is the same system
       Chobble CIC uses to run its managed hosting.
@@ -300,7 +300,7 @@ blocks:
       - You want managed hosting with no server to run and maintain
       - You want to host many organisers as separate sites, each with its own
         database and encryption key, using the included
-        [site builder](/features/deployment/) rather than one shared install
+        [site builder](/install/) rather than one shared install
       - You prefer a small recurring fee that includes updates and support,
         rather than a large one-time payment
       - You want the full source code under an open licence

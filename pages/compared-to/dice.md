@@ -93,7 +93,7 @@ feature_table:
       - feature: "**[White-label site and checkout](/features/white-labelling/)**"
         provider: "DICE branding"
         detail: "Booking pages, tickets and emails carry the organiser's name, domain and email address, with no Chobble branding on the public site."
-      - feature: "**[Self-hosting](/features/deployment/)**"
+      - feature: "**[Self-hosting](/install/)**"
         provider: "Not offered"
         detail: "Run the same product on your own infrastructure with no Chobble software fee."
       - feature: "**[Public website and CMS](/features/your-public-website/)**"

@@ -186,7 +186,7 @@ blocks:
       using the software if the original maker stops. Chobble Tickets pairs its
       published code with
       [encryption of attendees' personal data](/features/encrypted/) and a
-      [site builder](/features/deployment/) for running separate sites for
+      [site builder](/install/) for running separate sites for
       several organisers.
 
       Related guides group the same providers by other concerns:

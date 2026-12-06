@@ -79,7 +79,7 @@ const datasetSchemaFor = (data) => {
     return datasetSchema(url, {
       name: "Ticketing and Hire Platforms Compared A to Z",
       description:
-        "Structured comparison of 58 ticketing, booking and hire platforms plus Chobble Tickets, covering fees, open source status, self-hosting, white-labelling, APIs and company structure.",
+        "Structured comparison of 59 ticketing, booking and hire platforms plus Chobble Tickets, covering fees, open source status, self-hosting, white-labelling, APIs and company structure.",
       dateModified: dataset.latest_review_date,
     });
   }
@@ -88,7 +88,7 @@ const datasetSchemaFor = (data) => {
     return datasetSchema(url, {
       name: "Event Ticketing Platform Fee Comparison Dataset",
       description:
-        "Published annual subscription fees, per-ticket fees and card processing rates across 51 ticketing platforms compared against Chobble Tickets.",
+        "Published annual subscription fees, per-ticket fees and card processing rates across 53 ticketing platforms compared against Chobble Tickets.",
       dateModified: dataset.latest_review_date,
     });
   }

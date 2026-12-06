@@ -75,7 +75,7 @@ blocks:
         AGPL-3.0 licence, so the software costs nothing. A
         self-hosted operator pays instead for a server, an email provider
         and payment processing. The [hosting page](/hosting/) and the
-        [deployment guide](/features/deployment/) set out the options.
+        [install guide](/install/) set out the options.
       - **Read-only after a term.** If a prepaid term ends without
         renewal, the site stays online in read-only mode for 24 months,
         with exports and migration available and nothing owed for the

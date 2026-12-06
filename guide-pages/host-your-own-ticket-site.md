@@ -65,7 +65,7 @@ blocks:
       delivery, domain settings and availability.
 
       A technical provider hosting several organisers can use Chobble's
-      [site builder](/features/deployment/), which provisions a separate site
+      [site builder](/install/), which provisions a separate site
       for each organiser with its own database and key. The
       [open source ticketing platforms guide](/guide/choosing-a-ticket-platform/open-source-ticketing-platforms/)
       compares the licences of the open source options above.

@@ -488,5 +488,25 @@
     "payment_processing_percent": 1.5,
     "payment_processing_fixed": 0.2,
     "fee_note": "Whizzly Pro: £24.99/month, or £239.88/year on annual billing, with 0% platform commission and all 30+ powerups included, among them booking deposit protection, two-way calendar sync, client intake forms, loyalty stamp cards and the in-person POS, plus 1,000 monthly AI tokens and 1,000 WhatsApp message credits. Extra store locations cost £9.99/month each. Card processing runs through the merchant's own Stripe account and is charged by Stripe at 1.5% + 20p for standard UK cards. Chobble Tickets: £50/year or £5/month flat + Stripe processing (1.5% + 20p). Source: whizzly.co.uk/pricing and whizzly.co.uk/terms (checked 24 October 2026)."
+  },
+  "yourboxoffice_payg": {
+    "name": "Your Box Office (Pay As You Go)",
+    "annual_cost": 0,
+    "per_ticket_fee_percent": 4.5,
+    "per_ticket_fee_fixed": 0.2,
+    "payment_processing_percent": 0,
+    "payment_processing_fixed": 0,
+    "fee_vat": "inclusive",
+    "fee_note": "Your Box Office Pay As You Go charges 4.5% + 20p per booking, with card processing included and no annual fee. Prices are quoted all-in. The fee is charged per booking, so a multi-ticket booking is charged once and the real cost of one order can be lower than this per-ticket estimate. Chobble Tickets: £50/year or £5/month flat + Stripe processing (1.5% + 20p). Source: yourboxoffice.co.uk/sell-tickets (checked 6 December 2026)."
+  },
+  "yourboxoffice_growth": {
+    "name": "Your Box Office (Growth)",
+    "annual_cost": 180,
+    "per_ticket_fee_percent": 2.7,
+    "per_ticket_fee_fixed": 0.2,
+    "payment_processing_percent": 0,
+    "payment_processing_fixed": 0,
+    "fee_vat": "exclusive",
+    "fee_note": "Your Box Office Growth costs £180 + VAT a year for up to four events with unlimited performances, plus card processing at 2.7% + 20p per booking. The processing rate is higher than Stripe's published 1.5% + 20p for standard UK cards. Processing is charged per booking, so a multi-ticket booking is charged once and the real cost of one order can be lower than this per-ticket estimate. Chobble Tickets: £50/year or £5/month flat + Stripe processing (1.5% + 20p). Source: yourboxoffice.co.uk/sell-tickets (checked 6 December 2026)."
   }
 }

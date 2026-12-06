@@ -2,7 +2,7 @@
 name: Ticketing and Hire Guides
 subtitle: Compare ticketing and hire software by fees, ownership, hosting and stock model
 meta_title: Ticketing and Hire Guides | Chobble Tickets
-meta_description: Twenty guides comparing ticketing and hire software on fees, payments, ownership, branding, domains and stock models, from reviews of 58 platforms.
+meta_description: Twenty guides comparing ticketing and hire software on fees, payments, ownership, branding, domains and stock models, from reviews of 59 platforms.
 permalink: /guide/
 blocks:
   - type: markdown
@@ -11,7 +11,7 @@ blocks:
 
       These guides compare ticketing and hire software on one question at a
       time, such as what a year of ticket sales costs or how a hire business
-      should handle a damage deposit. They draw on Chobble's [reviews of 58
+      should handle a damage deposit. They draw on Chobble's [reviews of 59
       platforms](/compared-to/providers/), and every review lists its sources
       and the date its facts were checked.
 

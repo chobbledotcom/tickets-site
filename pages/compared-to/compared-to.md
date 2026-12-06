@@ -228,6 +228,9 @@ blocks:
       - icon: hugeicons:ticket-01
         description: The ticketing add-on inside Wix's website builder. Compare fees, website integration and data handling.
         name: <a href="/compared-to/wix-events/">Wix Events alternative</a>
+      - icon: hugeicons:ticket-01
+        description: A UK box office for schools, theatre groups and comedy promoters, with reserved seating, ParentPay and per-event plans. Compare seating, school payments, fees and data handling.
+        name: <a href="/compared-to/your-box-office/">Your Box Office alternative</a>
       - icon: hugeicons:package
         description: Self-hosted software for building rental marketplaces. Compare a multi-vendor rental platform with hire bookings for a single operator.
         name: <a href="/compared-to/yo-rent/">Yo!Rent alternative</a>

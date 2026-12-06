@@ -50,7 +50,7 @@ blocks:
       ([backups](/features/backups/)), export your event setup as versioned
       JSON ([catalogue import and export](/features/catalogue-import-export/)),
       and move the whole thing to another Chobble Tickets host or
-      [self-host](/features/deployment/) it with no licence fee
+      [self-host](/install/) it with no licence fee
       ([open source](/features/open-source/)).
 
       A subscription site builder hosts your pages on its own platform.

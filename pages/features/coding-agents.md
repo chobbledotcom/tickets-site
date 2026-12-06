@@ -200,7 +200,7 @@ blocks:
       job that usually takes longest to explain. There is no virtual private
       server to provision, no reverse proxy, no TLS renewal and no SSH, so the
       work runs through a Bunny dashboard and a GitHub Actions workflow.
-      [Deploying an event ticketing site](/features/deployment/) lists the steps.
+      The [install guide](/install/) lists the steps.
 
       Docker deployments are also supported, against local SQLite or a remote
       libSQL database. Those do leave a host to maintain, for as long as the
@@ -272,7 +272,7 @@ blocks:
       - [Technical documentation](https://chobbledotcom.github.io/tickets/doc.ts/index.html) - generated module and configuration reference
       - [Deno](https://deno.com/) - the runtime the product is built on
       - [Bunny Edge Scripting](https://bunny.net/blog/introducing-bunny-edge-scripting-a-better-way-to-build-and-deploy-applications-at-the-edge/) - the serverless platform used for the recommended deployment
-      - [Deploying an event ticketing site](/features/deployment/) - what setting a site up involves
+      - [Install Chobble Tickets](/install/) - step-by-step self-hosting instructions
   - type: cta
     button:
       text: View the source code
