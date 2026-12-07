@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 15
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Bulk email
 

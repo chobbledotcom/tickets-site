@@ -6,11 +6,10 @@ permalink: /es/
 blocks:
   - type: hero
     class: product-hero
-    badge: Software de entradas de código abierto
     content: |-
       # Software de entradas sin comisión por entrada
 
-      Aloje su propia web de reservas con Chobble por £50 al año o £5 al mes. El dinero de las entradas llega directamente a su cuenta de Stripe, Square o SumUp.
+      Aloje su propia web de reservas de código abierto con Chobble por £50 al año o £5 al mes. El dinero de las entradas llega directamente a su cuenta de Stripe, Square o SumUp.
     buttons:
       - text: Empezar por £5
         href: https://tix.chobble.com/listings
@@ -33,7 +32,6 @@ blocks:
       - value: Todas
         label: Funciones incluidas
   - type: split-image
-    subtitle: Un sistema desde la venta hasta la entrada
     content: |
       ## Gestionar todo el proceso de reserva
 
@@ -78,9 +76,7 @@ blocks:
         name: Ajustes de privacidad
         description: Los datos personales se guardan cifrados en la base de datos. Las reglas de conservación borran los registros antiguos sin dueño, y Chobble no usa los datos de los asistentes para publicidad.
   - type: split-icon-links
-    subtitle: Alojamiento gestionado
     reverse: true
-    reveal_content: right
     content: |
       ## Empezar con una web alojada propia
 
@@ -101,8 +97,6 @@ blocks:
       - icon: hugeicons:source-code
         text: El mismo código abierto que al autoalojar
   - type: split-icon-links
-    subtitle: Reservas en su propia web
-    reveal_content: left
     content: |
       ## Usar la web incluida o la que ya tiene
 
@@ -131,7 +125,6 @@ blocks:
 
       En español, esto quiere decir que Eventbrite se queda con £275 por evento, mientras que el mismo evento cuesta £87.50 con Chobble Tickets. Chobble no cobra nada de esa cantidad por venta y cobra £50 al año, un importe que, según la reseña, se recupera antes de terminar el primer evento. La [reseña independiente completa](https://www.elliottsbouncycastlehire.co.uk/news/2026-02-13/new-ticket-platform-initial-review) está en inglés.
   - type: split-icon-links
-    subtitle: Libre y de código abierto
     content: |
       ## Autoalojar el mismo software
 

@@ -41,7 +41,6 @@ provider_facts:
     public_website: "The service supplies a branded fundraising website with news, custom pages, events, products, volunteer management and committee listings."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs PTA Events
 

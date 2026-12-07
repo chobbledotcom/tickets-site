@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 36
 blocks:
   - type: hero
-    class: gradient
-    badge: For independent vehicle hire
     content: |-
       # Car hire booking software for independent operators
 

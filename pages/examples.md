@@ -8,14 +8,12 @@ eleventyNavigation:
   order: 10
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Examples
 
       Sites built with Chobble Tickets. The first two are real businesses. The
       last three are demos that Chobble set up.
   - type: split-image
-    subtitle: Gardening workshops
     content: |
       ## Tom Butterworth Gardening and Education
 
@@ -31,7 +29,6 @@ blocks:
     figure_caption: Tom Butterworth Gardening and Education at tbgardening.co.uk
   - type: split-image
     reverse: true
-    subtitle: Dog training classes
     content: |
       ## Chalkie's School for Dogs
 

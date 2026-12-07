@@ -6,11 +6,10 @@ permalink: /de/
 blocks:
   - type: hero
     class: product-hero
-    badge: Open-Source-Ticketsoftware
     content: |-
       # Ticketsoftware ohne Gebühr pro Ticket
 
-      Chobble hostet Ihre eigene Buchungswebsite für £50 im Jahr oder £5 im Monat. Die Ticketeinnahmen gehen direkt auf Ihr Konto bei Stripe, Square oder SumUp.
+      Chobble hostet Ihre eigene Open-Source-Buchungswebsite für £50 im Jahr oder £5 im Monat. Die Ticketeinnahmen gehen direkt auf Ihr Konto bei Stripe, Square oder SumUp.
     buttons:
       - text: Für £5 starten
         href: https://tix.chobble.com/listings
@@ -33,7 +32,6 @@ blocks:
       - value: Alle
         label: Funktionen enthalten
   - type: split-image
-    subtitle: Ein System vom Verkauf bis zum Einlass
     content: |
       ## Den ganzen Buchungsablauf abwickeln
 
@@ -78,9 +76,7 @@ blocks:
         name: Datenschutzeinstellungen
         description: Personenbezogene Daten liegen verschlüsselt in der Datenbank. Aufbewahrungsregeln löschen alte verwaiste Datensätze, und Chobble nutzt Gästedaten nicht für Werbung.
   - type: split-icon-links
-    subtitle: Verwaltetes Hosting
     reverse: true
-    reveal_content: right
     content: |
       ## Mit einer eigenen gehosteten Website starten
 
@@ -101,8 +97,6 @@ blocks:
       - icon: hugeicons:source-code
         text: Derselbe Open-Source-Code wie beim Selbsthosten
   - type: split-icon-links
-    subtitle: Buchungen auf Ihrer eigenen Website
-    reveal_content: left
     content: |
       ## Die enthaltene Website nutzen oder Ihre bestehende
 
@@ -131,7 +125,6 @@ blocks:
 
       Auf Deutsch heißt das, dass Eventbrite £275 je Veranstaltung einbehält, während dieselbe Veranstaltung über Chobble Tickets £87.50 kostet. Chobble berechnet davon nichts pro Verkauf und nimmt £50 im Jahr, und dieser Betrag ist laut dem Bericht schon vor dem Ende der ersten Veranstaltung wieder eingespielt. Der [vollständige unabhängige Bericht](https://www.elliottsbouncycastlehire.co.uk/news/2026-02-13/new-ticket-platform-initial-review) ist auf Englisch.
   - type: split-icon-links
-    subtitle: Frei und quelloffen
     content: |
       ## Dieselbe Software selbst hosten
 

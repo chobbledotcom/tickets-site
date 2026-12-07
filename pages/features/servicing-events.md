@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 14
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Servicing events
 

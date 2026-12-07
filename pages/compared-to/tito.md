@@ -48,7 +48,6 @@ provider_facts:
     attendee_cross_marketing: "Tito's trust centre says of ticket-buyer data: 'we don't share it, we don't sell it, and we don't try to claim it as our own', and describes Tito as a data processor for attendee data. No cross-marketing of other events to ticket buyers is described."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Tito
 

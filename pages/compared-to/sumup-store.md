@@ -46,7 +46,6 @@ provider_facts:
     attendee_cross_marketing: "Whether SumUp markets to shoppers after a purchase was not established in the sources reviewed. Checked 1 August 2026."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs SumUp Online Store
 

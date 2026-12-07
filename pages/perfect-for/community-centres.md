@@ -10,8 +10,6 @@ eleventyNavigation:
   order: 30
 blocks:
   - type: hero
-    class: gradient
-    badge: For community centres and village halls
     content: |-
       # Booking software for community centres and village halls
 

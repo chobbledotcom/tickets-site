@@ -45,7 +45,6 @@ provider_facts:
     attendee_cross_marketing: "DigiTickets acts as processor for its clients, who remain data controllers. Its privacy notice allows marketing to people who open a client account, and sharing buyer data with third parties for marketing only with opt-in consent, but it does not say whether DigiTickets markets other clients' events to ticket buyers."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs DigiTickets
 

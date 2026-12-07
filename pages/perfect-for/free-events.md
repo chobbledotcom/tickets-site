@@ -10,8 +10,6 @@ eleventyNavigation:
   order: 32
 blocks:
   - type: hero
-    class: gradient
-    badge: For events with no ticket price
     content: |-
       # Free events that still need a headcount
 

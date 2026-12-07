@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 3
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Email templates
 

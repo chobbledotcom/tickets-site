@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 2
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # No attendee marketing
 

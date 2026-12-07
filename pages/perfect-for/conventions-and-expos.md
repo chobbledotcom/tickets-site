@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 23
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Ticketing for conventions and expos
 

@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 25
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Ticketing for scare attractions
 

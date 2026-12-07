@@ -46,7 +46,6 @@ provider_facts:
     attendee_cross_marketing: "Google's privacy policy says it does not show personalised ads based on content from Drive, Gmail or Photos, and does not share information that personally identifies a user with advertisers without the user asking. Whether Google markets to form respondents was not established in the sources reviewed."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Google Forms
 

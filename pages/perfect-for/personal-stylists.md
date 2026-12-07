@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 18
 blocks:
   - type: hero
-    class: gradient
-    badge: For personal stylists
     content: |-
       # Booking software for personal stylists
 

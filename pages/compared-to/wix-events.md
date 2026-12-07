@@ -43,7 +43,6 @@ provider_facts:
     public_website: "Wix Events runs inside the full Wix website builder."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Wix Events
 

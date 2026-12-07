@@ -45,7 +45,6 @@ provider_facts:
     attendee_cross_marketing: "Yo!Rent does not operate the storefront, so it holds no attendee relationship through which to market."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Yo!Rent
 

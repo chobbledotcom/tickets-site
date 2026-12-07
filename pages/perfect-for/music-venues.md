@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 29
 blocks:
   - type: hero
-    class: gradient
-    badge: For music venues and grassroots rooms
     content: |-
       # Ticketing for a room with a programme
 

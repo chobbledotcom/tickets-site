@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 2.75
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Hosting locations and data
 

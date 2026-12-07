@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 5
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Ticketing for adult parties
 

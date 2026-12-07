@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 8
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Built-in admin guide
 

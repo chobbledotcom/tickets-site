@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 31
 blocks:
   - type: hero
-    class: gradient
-    badge: For musicians, comedians, companies and makers
     content: |-
       # Sell your own dates, on your own site
 

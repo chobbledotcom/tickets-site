@@ -9,13 +9,11 @@ eleventyNavigation:
   order: 13
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Ticketing for sports clubs
 
       Sell match day tickets, collect membership payments and take training session bookings for a flat £50/year, with no Chobble per-ticket platform fee.
   - type: split-image
-    reveal_content: left
     content: |
       ## Tickets, subs, and session bookings
 

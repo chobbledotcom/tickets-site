@@ -49,7 +49,6 @@ provider_facts:
     seating_plans: "Eventee is an event app and registration tool. No seat-map or reserved-seating feature is described. Checked 15 August 2026."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Eventee
 

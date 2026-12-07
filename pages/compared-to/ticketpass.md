@@ -45,7 +45,6 @@ provider_facts:
     attendee_cross_marketing: "The privacy policy says Ticketpass may send marketing about Ticketpass and specially selected parties, in line with the attendee's marketing preferences."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Ticketpass
 

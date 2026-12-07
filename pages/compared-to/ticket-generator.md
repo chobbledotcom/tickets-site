@@ -48,7 +48,6 @@ provider_facts:
     attendee_cross_marketing: "No attendee cross-marketing was documented in the sources reviewed."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Ticket Generator
 

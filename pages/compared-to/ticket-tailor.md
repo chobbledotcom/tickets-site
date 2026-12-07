@@ -44,7 +44,6 @@ provider_facts:
     event_marketplace: "Ticket Tailor operates a public Discover events area."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Ticket Tailor
 

@@ -10,13 +10,10 @@ eleventyNavigation:
   order: 0
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Compare ticketing platform fees
 
-      This calculator estimates a year of ticketing fees on Chobble Tickets and 52 other platforms. Set how many tickets you sell and at what price, and each card shows what you keep after platform fees and payment processing.
-  - type: include
-    file: fee-table-static.html
+      This calculator estimates a year of ticketing fees on Chobble Tickets and 52 other platforms. Set how many tickets you sell and at what price, and each row shows what you keep after platform fees and payment processing.
   - type: include
     file: platform-comparison-grid.html
   - type: markdown
@@ -35,7 +32,7 @@ blocks:
 
       ## How fees are calculated
 
-      Each platform card shows the amount you keep after all fees are deducted
+      Each row shows the amount you keep after all fees are deducted
       from your total ticket sales for a year. Fees include annual subscription
       costs, per-ticket platform fees, and payment processing charges.
 
@@ -43,14 +40,13 @@ blocks:
       several tickets usually incurs a fixed payment-processing charge once,
       so its real cost may be lower. The calculator cannot represent every
       minimum fee, cap, VAT rule, pricing tier, negotiated rate or optional
-      buyer-paid charge. The comparison pages linked from the cards list fee
+      buyer-paid charge. Each platform name links to its comparison page, which lists fee
       sources and review dates where available.
 
-      Platforms are sorted by total cost, with the lowest fees first, and
-      Chobble Tickets is highlighted in purple. Chobble runs Chobble Tickets
+      Platforms are sorted by total cost, with the lowest fees first. Chobble runs Chobble Tickets
       and also built this calculator.
 
-      Click **Compare** on any platform to see a detailed side-by-side breakdown,
+      Select any platform name to see a detailed side-by-side breakdown,
       or filter all 59 reviewed platforms in the
       [A to Z provider directory](/compared-to/providers/). The underlying fee
       and attribute data is also available as

@@ -51,7 +51,6 @@ provider_facts:
     seating_plans: "No seating-plan feature appears on the pricing or features pages checked. The booking tools schedule appointments by time slot. Checked 24 October 2026."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Whizzly
 

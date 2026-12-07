@@ -8,7 +8,6 @@ eleventyNavigation:
   order: 8
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Reviews
 
@@ -192,8 +191,8 @@ blocks:
       variant: secondary
       size: lg
     content: |-
-      ## Try it yourself
+      ## Start a hosted site
 
-      See why event organisers are switching to Chobble Tickets.
+      Managed hosting is £5 for the first month or £50 for a year, with no per-ticket commission.
 name: Reviews
 ---

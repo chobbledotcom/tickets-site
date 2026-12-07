@@ -50,7 +50,6 @@ provider_facts:
     agent_instructions: "The revel-backend repository carries a CLAUDE.md file for AI agents. Checked 10 August 2026."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Revel
 

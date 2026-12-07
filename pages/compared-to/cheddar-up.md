@@ -43,7 +43,6 @@ provider_facts:
     public_website: "The Team plan supplies a branded Group Page rather than a full content website."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Cheddar Up
 

@@ -48,7 +48,6 @@ provider_facts:
     attendee_cross_marketing: "No statement was found on whether QRTicket markets to ticket buyers. Its published privacy policy covers the marketing website (cookies, server logs and Matomo) and the contact form, and does not describe attendee data handling on the ticket platform."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs QRTicket
 

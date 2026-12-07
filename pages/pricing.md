@@ -8,12 +8,10 @@ eleventyNavigation:
   order: 2
 blocks:
   - type: hero
-    class: gradient
-    badge: No per-ticket platform fees
     content: |-
       # Event ticketing software pricing
 
-      Managed hosting costs £50 a year or £5 a month. The price includes every feature and does not change with the number or value of tickets sold.
+      Managed hosting costs £50 a year or £5 a month, with no per-ticket platform fee. The price includes every feature and does not change with the number or value of tickets sold.
     buttons:
       - text: Start for £5
         href: https://tix.chobble.com/listings
@@ -70,7 +68,6 @@ blocks:
         description: Chobble provides paid technical work for setup, integrations, deployment and changes to the open source software.
   - type: split-image
     dark: true
-    subtitle: Included with managed hosting
     reverse: true
     content: |
       ## One price for the full product

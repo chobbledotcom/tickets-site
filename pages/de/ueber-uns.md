@@ -5,7 +5,6 @@ meta_description: Chobble begann 2024 als freiberufliche Tätigkeit von Stefan B
 permalink: /de/ueber-uns/
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Wer Chobble Tickets betreibt
 

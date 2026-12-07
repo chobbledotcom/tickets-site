@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 15
 blocks:
   - type: hero
-    class: gradient
-    badge: For folk music clubs
     content: |-
       # Ticketing and payment records for folk music clubs
 

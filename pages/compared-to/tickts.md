@@ -43,7 +43,6 @@ provider_facts:
     attendee_cross_marketing: "Marketplace and social promotion do not establish use of attendee contact details for other organisers' events."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs tickts
 

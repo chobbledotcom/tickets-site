@@ -42,7 +42,6 @@ provider_facts:
     attendee_cross_marketing: "The privacy notice describes personalised recommendations and says direct marketing requires an explicit attendee opt-in."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Humanitix
 

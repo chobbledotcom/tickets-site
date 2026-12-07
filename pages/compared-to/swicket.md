@@ -43,7 +43,6 @@ provider_facts:
     source_code: "alf.io is GPL-3.0; the page does not establish that all Swicket service additions share that licence."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Swicket
 

@@ -48,7 +48,6 @@ provider_facts:
     attendee_cross_marketing: "SmartGig's privacy policy names the organiser as the usual data controller for event and participant data, says it does not sell personal data, and says it uses no advertising cookies or remarketing pixels. It does not say whether SmartGig markets to attendees after a purchase, so the sources reviewed do not settle this."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs SmartGig
 

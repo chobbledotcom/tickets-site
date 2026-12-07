@@ -8,7 +8,6 @@ eleventyNavigation:
   parent: Compared To
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Pen and Paper
 

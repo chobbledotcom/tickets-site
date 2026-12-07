@@ -5,7 +5,6 @@ meta_description: Chobble Tickets offers a free month of managed hosting on requ
 permalink: /free-trial/
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Free trial
 

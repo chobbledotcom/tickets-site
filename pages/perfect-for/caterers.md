@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 17
 blocks:
   - type: hero
-    class: gradient
-    badge: For caterers
     content: |-
       # Booking software for caterers
 

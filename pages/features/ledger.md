@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 12
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Accounting ledger
 

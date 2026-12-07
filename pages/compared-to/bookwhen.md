@@ -44,7 +44,6 @@ provider_facts:
     public_api: "The published v2 schema documents GET operations for public event data, including tickets, locations and class passes; no write operations are listed."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Bookwhen
 

@@ -50,7 +50,6 @@ provider_facts:
     attendee_cross_marketing: "The privacy notice says buyers receive marketing after purchasing unless they opt out, that ClassBento makes suggestions and recommendations based on past visits, and that data may be shared with group companies, alternative teachers, and advertising and re-targeting providers such as Facebook, Instagram, Pinterest, Criteo and Rakuten. Checked 12 October 2026."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs ClassBento
 

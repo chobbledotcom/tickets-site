@@ -8,7 +8,6 @@ eleventyNavigation:
   order: 6
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Frequently asked questions
 

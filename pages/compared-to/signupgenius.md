@@ -48,7 +48,6 @@ provider_facts:
     attendee_cross_marketing: "The privacy policy says contact information is used to provide information about products and services that might interest the user, and the service shows advertising on sign-up pages from direct partners and ad networks such as Google's DoubleClick Ad Exchange and AdSense, with ad removal available only on paid plans."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs SignUpGenius
 

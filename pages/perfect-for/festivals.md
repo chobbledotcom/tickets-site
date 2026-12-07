@@ -9,13 +9,11 @@ eleventyNavigation:
   order: 14
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Ticketing for festivals
 
       Sell multi-day festival tickets with tiered ticket types, camping add-ons, and QR code check-ins, for a flat £50/year with no commission on sales.
   - type: split-icon-links
-    reveal_content: left
     content: |
       ## No commission at any volume
 

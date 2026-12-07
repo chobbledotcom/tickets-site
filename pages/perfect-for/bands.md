@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 35
 blocks:
   - type: hero
-    class: gradient
-    badge: For bands and solo musicians
     content: |-
       # Sell gig tickets and merch from one site
 

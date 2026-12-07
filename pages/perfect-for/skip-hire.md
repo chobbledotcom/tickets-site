@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 16
 blocks:
   - type: hero
-    class: gradient
-    badge: For skip hire companies
     content: |-
       # Booking software for skip hire companies
 

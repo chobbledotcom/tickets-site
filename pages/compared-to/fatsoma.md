@@ -123,7 +123,6 @@ feature_table:
 
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Fatsoma
 

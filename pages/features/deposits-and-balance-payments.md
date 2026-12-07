@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 11
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Deposits and balance payments
 

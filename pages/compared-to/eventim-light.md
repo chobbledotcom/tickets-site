@@ -45,7 +45,6 @@ provider_facts:
     attendee_cross_marketing: "The UK terms permit personalised mailings about identical or similar events."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs EVENTIM.Light
 

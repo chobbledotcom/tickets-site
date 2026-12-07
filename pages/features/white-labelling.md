@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 0.5
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # White labelling
 

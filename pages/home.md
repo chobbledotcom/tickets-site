@@ -9,11 +9,10 @@ eleventyNavigation:
 blocks:
   - type: hero
     class: product-hero
-    badge: Open source event ticketing
     content: |-
       # Sell tickets with no per-ticket platform fee
 
-      Host your own booking site with Chobble for £50 a year or £5 a month. Ticket payments go straight to your Stripe, Square or SumUp account.
+      Host your own open source booking site with Chobble for £50 a year or £5 a month. Ticket payments go straight to your Stripe, Square or SumUp account.
     buttons:
       - text: Start for £5
         href: https://tix.chobble.com/listings
@@ -36,7 +35,6 @@ blocks:
       - value: All
         label: Features included
   - type: split-image
-    subtitle: One system from sale to check-in
     content: |
       ## Run the whole booking process
 
@@ -85,9 +83,7 @@ blocks:
         description: Personal data is encrypted in the database. Retention controls remove old orphaned records, and Chobble does not use attendee data for advertising.
         name: <a href="/features/privacy-controls/">Privacy controls</a>
   - type: split-icon-links
-    subtitle: Managed hosting
     reverse: true
-    reveal_content: right
     content: |
       ## Start with a separate hosted site
 
@@ -112,8 +108,6 @@ blocks:
         text: Same open source code as self-hosting
         url: /features/open-source/
   - type: split-icon-links
-    subtitle: Bookings on your own website
-    reveal_content: left
     content: |
       ## Use the included site or your existing one
 
@@ -159,7 +153,6 @@ blocks:
 
       [Read the full independent review](https://www.elliottsbouncycastlehire.co.uk/news/2026-02-13/new-ticket-platform-initial-review) or [see more organiser reviews](/reviews/).
   - type: split-icon-links
-    subtitle: Free and open source
     content: |
       ## Self-host the same software
 

@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 0.75
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Enshittification-resistant ticket sales
 

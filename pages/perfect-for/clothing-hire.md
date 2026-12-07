@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 37
 blocks:
   - type: hero
-    class: gradient
-    badge: For dress, suit and costume hire
     content: |-
       # Clothing and costume hire booking software
 

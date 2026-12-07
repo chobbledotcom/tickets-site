@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 10
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Packages
 

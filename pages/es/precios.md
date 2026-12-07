@@ -5,12 +5,10 @@ meta_description: La venta de entradas gestionada cuesta £50 al año o £5 al m
 permalink: /es/precios/
 blocks:
   - type: hero
-    class: gradient
-    badge: Sin comisiones por entrada
     content: |-
       # Precios del software de entradas
 
-      El alojamiento gestionado cuesta £50 al año o £5 al mes. El precio incluye todas las funciones y no cambia con el número ni con el importe de las entradas vendidas.
+      El alojamiento gestionado cuesta £50 al año o £5 al mes, sin comisión por entrada. El precio incluye todas las funciones y no cambia con el número ni con el importe de las entradas vendidas.
     buttons:
       - text: Empezar por £5
         href: https://tix.chobble.com/listings
@@ -58,7 +56,6 @@ blocks:
         description: Chobble hace trabajo técnico remunerado de instalación, integraciones, despliegue y cambios en el software de código abierto.
   - type: split-image
     dark: true
-    subtitle: Incluido en el alojamiento gestionado
     reverse: true
     content: |
       ## Un precio para el producto entero

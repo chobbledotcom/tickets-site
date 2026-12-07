@@ -43,7 +43,6 @@ provider_facts:
     public_website: "A separately priced WordPress site or an organiser-built API client supplies the public website."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Tessera Tickets
 

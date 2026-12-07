@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 2.25
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Honest advertising
 

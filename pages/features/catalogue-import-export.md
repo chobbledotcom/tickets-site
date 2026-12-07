@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 7
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Catalogue import and export
 

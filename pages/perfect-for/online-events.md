@@ -10,8 +10,6 @@ eleventyNavigation:
   order: 33
 blocks:
   - type: hero
-    class: gradient
-    badge: For webinars, online classes and hybrid events
     content: |-
       # Registration for online and hybrid events
 

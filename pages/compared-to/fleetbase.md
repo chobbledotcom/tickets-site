@@ -48,7 +48,6 @@ provider_facts:
     seating_plans: "Fleetbase is logistics and fleet management software and does not include reserved-seating or venue seat maps."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Fleetbase
 

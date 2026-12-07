@@ -44,7 +44,6 @@ provider_facts:
     attendee_cross_marketing: "The reviewed privacy policy describes the organiser as the data owner but does not set out whether Weezevent markets to attendees."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Weezevent
 

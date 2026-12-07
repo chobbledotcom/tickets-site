@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 6
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Bulk event management and listing defaults
 

@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 26
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Ticketing for class reunions
 

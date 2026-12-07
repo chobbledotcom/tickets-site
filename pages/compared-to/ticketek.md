@@ -48,7 +48,6 @@ provider_facts:
     attendee_cross_marketing: "The TEG privacy policy says TEG may send marketing communications about events, offers or rewards from TEG or trusted third parties where the individual has opted in, uses activity and preferences to recommend events or offers, and may show personalised ads across websites and social platforms. Ticketek's own privacy policy also lists Event Partners such as the venue, promoter and performer among those it shares data with."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Ticketek
 

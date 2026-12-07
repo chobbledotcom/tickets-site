@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 24
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Booking software for guided tours
 

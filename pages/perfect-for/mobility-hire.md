@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 40
 blocks:
   - type: hero
-    class: gradient
-    badge: For mobility equipment hire
     content: |-
       # Mobility equipment hire booking software
 

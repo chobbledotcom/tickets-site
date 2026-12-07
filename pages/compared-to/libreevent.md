@@ -47,7 +47,6 @@ provider_facts:
     local_dev_reload: "The two Vue frontends have a Vite dev script that hot-reloads. The Express server has no watch task, so it is restarted after an edit."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs libreevent
 

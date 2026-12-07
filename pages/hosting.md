@@ -8,7 +8,6 @@ eleventyNavigation:
   order: 5
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Managed and self-hosted event ticketing
 
@@ -23,7 +22,6 @@ blocks:
         variant: secondary
         size: lg
   - type: split-image
-    subtitle: Managed hosting
     content: |
       ## Chobble runs the site
 

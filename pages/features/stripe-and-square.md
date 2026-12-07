@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 0
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Stripe, Square & SumUp payments
 

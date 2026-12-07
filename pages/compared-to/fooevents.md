@@ -43,7 +43,6 @@ provider_facts:
     public_website: "Public pages come from the organiser's WordPress and WooCommerce site."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs FooEvents
 

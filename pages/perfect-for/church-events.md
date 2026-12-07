@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 34
 blocks:
   - type: hero
-    class: gradient
-    badge: For churches and faith groups
     content: |-
       # Ticketing for church events
 

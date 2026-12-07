@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 38
 blocks:
   - type: hero
-    class: gradient
-    badge: For hot tub and spa hire
     content: |-
       # Hot tub hire booking software
 

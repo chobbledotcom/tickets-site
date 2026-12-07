@@ -48,7 +48,6 @@ provider_facts:
     ethical_basis: "Zeffy is a certified B Corporation, announced on its blog and stated on its about page."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Zeffy
 

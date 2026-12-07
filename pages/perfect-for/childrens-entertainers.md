@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 19
 blocks:
   - type: hero
-    class: gradient
-    badge: For children's entertainers
     content: |-
       # Booking software for clowns, mascots and children's entertainers
 

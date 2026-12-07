@@ -47,7 +47,6 @@ provider_facts:
     attendee_cross_marketing: "The customer privacy policy states that TicketSource does not use ticket-buyer data for marketing and does not sell buyer contact details."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs TicketSource
 

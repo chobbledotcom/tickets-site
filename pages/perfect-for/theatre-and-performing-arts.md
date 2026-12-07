@@ -9,13 +9,11 @@ eleventyNavigation:
   order: 15
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Ticketing for theatre and performing arts
 
       Sell tickets for amateur dramatics, community theatre and dance shows for £50/year with no Chobble per-ticket platform fee.
   - type: split-icon-links
-    reveal_content: left
     content: |
       ## No Chobble fee added per ticket
 

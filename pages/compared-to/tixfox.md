@@ -45,7 +45,6 @@ provider_facts:
     attendee_cross_marketing: "TixFox's GDPR statement describes the organiser as the data controller of attendee data and TixFox as a processor, and says it will never use attendee data for marketing purposes or share it with third parties."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs TixFox
 

@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 4
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Public & Admin API
 

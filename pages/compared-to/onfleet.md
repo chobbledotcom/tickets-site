@@ -47,7 +47,6 @@ provider_facts:
     established: "The company about page says companies have trusted Onfleet to make deliveries since 2015. Checked 15 August 2026."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Onfleet
 

@@ -10,30 +10,25 @@ eleventyNavigation:
   order: 1
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Platforms A to Z
 
-      Every platform with a comparison page, in one alphabetical list. Tick a filter to keep only the platforms whose review records that attribute.
+      Every reviewed platform in one alphabetical list. Tick any filter to narrow the list to platforms confirmed to match it.
   - type: markdown
     content: |
       ## Every reviewed platform in one list
 
       Each row below links to a full comparison with Chobble Tickets.
-      Chobble Tickets sits in the list too, highlighted in purple like on
-      the [fee calculator](/compared-to/compare-all/), and it drops out of
-      view like any other platform when it does not match a filter.
+      Chobble Tickets sits in the list too, and drops out of view like any
+      other platform when it does not match a filter.
 
       Most listed platforms sell event tickets. A few are hire, delivery or
       scheduling tools that overlap with parts of what Chobble Tickets does,
-      and their reviews record the same facts in the same shape. The
-      filter chips describe a platform's recorded attributes, not its
-      category.
+      and each filter checks what a platform offers rather than its category.
 
-      The filters read the facts recorded on each comparison page. A
-      platform matches a filter only when its review records the attribute.
-      A missing or unreviewed fact does not match, but that does not mean
-      the provider lacks it.
+      A platform matches a filter only when its review confirmed that feature.
+      Unpublished or unverified details do not match, which does not rule out
+      the provider offering them.
   - type: markdown
     content: |
       ## Who wrote the reviews
@@ -43,11 +38,10 @@ blocks:
       documentation and terms. The reviews were last checked between 25 July
       and 6 December 2026, and each comparison page gives its own date.
 
-      Where a platform's pages did not settle a question, its record says
-      "not documented" or "not reviewed" rather than guessing, and that
-      platform drops out of the matching filter. Chobble Tickets has a record
-      in the same shape, so it is filtered by the same rules as everyone
-      else.
+      Where a platform's pages did not settle a question, the review leaves it
+      unconfirmed rather than guessing, and that platform drops out of the
+      matching filter. Chobble Tickets is checked by the same rules as every
+      other platform.
 
   - type: include
     file: provider-directory.html
@@ -55,15 +49,14 @@ blocks:
     content: |
       ## How the filters work
 
-      Every fact behind the filters is stored on the provider's comparison
-      page with a review date, and the same records power this list. Reviews
-      are snapshots, so a platform may have changed its features or structure
-      since its review date. The comparison pages list sources and dates.
+      Every fact behind the filters comes from that provider's comparison
+      page with its review date. Reviews are snapshots, so a platform may have
+      changed its features or terms since its review date. Each comparison
+      page lists its sources and dates.
 
-      Selecting several filters shows only the platforms whose reviews record
-      all of them. [Pen and paper](/compared-to/pen-and-paper/) has a
-      comparison page but no provider record, so it does not appear in the
-      list.
+      Selecting several filters shows only platforms confirmed to match all of
+      them. [Pen and paper](/compared-to/pen-and-paper/) has a comparison page
+      but is not software, so it is omitted from the list.
 
       ## Download the dataset
 

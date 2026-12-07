@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 21
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Ticketing for comedy nights
 

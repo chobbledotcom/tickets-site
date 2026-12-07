@@ -47,7 +47,6 @@ provider_facts:
     local_dev_runtime: "EventMS Pro ships as a closed production build with no published local development setup, so its development runtime could not be reviewed."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs EventMS Pro
 

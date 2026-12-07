@@ -48,7 +48,6 @@ provider_facts:
     seating_plans: "The reviewed pricing page does not document seating plans. Checked 26 November 2026."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Rentman
 

@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 1.5
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Prepay hosting, not subscriptions
 

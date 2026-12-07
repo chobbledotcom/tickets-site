@@ -42,7 +42,6 @@ provider_facts:
     source_code: "The production code became proprietary in April 2026; Cal.diy remains MIT-licensed."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Cal.com
 

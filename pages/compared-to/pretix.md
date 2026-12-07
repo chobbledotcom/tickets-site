@@ -51,7 +51,6 @@ provider_facts:
     source_code: "Core ticketing is AGPLv3, while several enterprise plugins are proprietary."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Pretix
 

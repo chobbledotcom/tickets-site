@@ -3,13 +3,13 @@ title: No Per-Ticket Platform Fees - Chobble Tickets
 meta_title: No Per-Ticket Platform Fees | Chobble Tickets
 meta_description: Managed hosting costs £50 a year or £5 a month regardless of ticket volume. Payment-provider charges remain separate; worked examples show the total cost.
 permalink: /features/no-per-ticket-fees/
+fee_table_page: true
 eleventyNavigation:
   key: No Per-Ticket Fees
   parent: Selling Tickets
   order: 1
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # No per-ticket platform fees
 

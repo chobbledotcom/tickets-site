@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 6
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # CSV export
 

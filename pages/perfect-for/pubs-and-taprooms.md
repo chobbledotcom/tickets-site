@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 28
 blocks:
   - type: hero
-    class: gradient
-    badge: For pubs, bars and taprooms
     content: |-
       # Ticketing for the events a pub runs
 

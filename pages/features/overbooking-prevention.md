@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 1
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Overbooking prevention
 

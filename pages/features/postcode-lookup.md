@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 13
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Postcode lookup
 

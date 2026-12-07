@@ -8,7 +8,6 @@ eleventyNavigation:
   order: 7
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Who runs Chobble Tickets
 

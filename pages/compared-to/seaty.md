@@ -51,7 +51,6 @@ provider_facts:
     seating_plans: "Reserved seating with seat holds is a core Seaty feature, including live seat and availability updates during booking and locked or held seats for VIPs, groups and the box office."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Seaty
 

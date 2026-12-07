@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 2
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Apple Wallet and Google Wallet tickets
 

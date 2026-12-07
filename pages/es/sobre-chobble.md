@@ -5,7 +5,6 @@ meta_description: Chobble empezó en 2024 como la actividad autónoma de Stefan 
 permalink: /es/sobre-chobble/
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Quién lleva Chobble Tickets
 

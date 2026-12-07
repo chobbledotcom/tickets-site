@@ -48,7 +48,6 @@ provider_facts:
     attendee_cross_marketing: "Ticketted describes its data handling as GDPR-ready. What it does with buyer contact details after a sale, including whether it markets other organisers' events to them, was not documented in the sources reviewed."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Ticketted
 

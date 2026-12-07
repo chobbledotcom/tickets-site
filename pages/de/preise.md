@@ -5,12 +5,10 @@ meta_description: Verwaltetes Ticketing kostet £50 im Jahr oder £5 im Monat, o
 permalink: /de/preise/
 blocks:
   - type: hero
-    class: gradient
-    badge: Keine Gebühren pro Ticket
     content: |-
       # Preise für Ticketsoftware
 
-      Verwaltetes Hosting kostet £50 im Jahr oder £5 im Monat. Im Preis sind alle Funktionen enthalten, und er ändert sich nicht mit der Zahl oder dem Wert der verkauften Tickets.
+      Verwaltetes Hosting kostet £50 im Jahr oder £5 im Monat, ohne Plattformgebühr pro Ticket. Im Preis sind alle Funktionen enthalten, und er ändert sich nicht mit der Zahl oder dem Wert der verkauften Tickets.
     buttons:
       - text: Für £5 starten
         href: https://tix.chobble.com/listings
@@ -58,7 +56,6 @@ blocks:
         description: Chobble übernimmt bezahlte technische Arbeit für Einrichtung, Anbindungen, Betrieb und Änderungen an der Open-Source-Software.
   - type: split-image
     dark: true
-    subtitle: Im verwalteten Hosting enthalten
     reverse: true
     content: |
       ## Ein Preis für das ganze Produkt

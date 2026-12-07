@@ -48,7 +48,6 @@ provider_facts:
     attendee_cross_marketing: "The reviewed sources did not state whether Event Schedule markets to ticket buyers. Its newsletter tools are organiser-run campaigns to the organiser's own subscribers."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Event Schedule
 

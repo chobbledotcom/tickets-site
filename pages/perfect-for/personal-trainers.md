@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 14
 blocks:
   - type: hero
-    class: gradient
-    badge: For personal trainers
     content: |-
       # Booking software for personal trainers
 

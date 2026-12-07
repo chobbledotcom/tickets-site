@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 0
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Open source event ticketing
 

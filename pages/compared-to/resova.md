@@ -38,7 +38,6 @@ provider_facts:
     managed_pricing: "Published subscription tiers carry different monthly booking allowances and overage charges. The custom Enterprise plan lists unlimited bookings."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Resova
 

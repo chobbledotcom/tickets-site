@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 20
 blocks:
   - type: hero
-    class: gradient
-    badge: For venue and room hire
     content: |-
       # Booking software for venue and room hire
 

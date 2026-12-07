@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 7
 blocks:
   - type: hero
-    class: gradient
-    badge: For soft play centres
     content: |-
       # Booking software for soft play and stay-and-play sessions
 

@@ -47,7 +47,6 @@ provider_facts:
     attendee_cross_marketing: "The privacy policy describes organiser marketing on a soft opt-in basis, with ticket buyers becoming followers of that organiser unless they opt out, and it states FIXR may send notifications that include promotions, offers and advertisements distributed on its own behalf or on behalf of commercial partners, and may display banner advertisements for commercial partners on the platform."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs FIXR
 

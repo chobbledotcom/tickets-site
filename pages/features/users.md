@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 3
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Multi-user management
 

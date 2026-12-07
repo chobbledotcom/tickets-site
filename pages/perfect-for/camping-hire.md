@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 39
 blocks:
   - type: hero
-    class: gradient
-    badge: For tent and camping kit hire
     content: |-
       # Camping and bell tent hire booking software
 

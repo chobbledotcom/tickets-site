@@ -51,7 +51,6 @@ provider_facts:
     seating_plans: "Reserved seating plans are included on every plan, with price bands and concessions per section, held seats, and general admission as an alternative. Checked 6 December 2026."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Your Box Office
 

@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 8
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Backups and restore
 

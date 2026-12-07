@@ -50,7 +50,6 @@ provider_facts:
     seating_plans: "Reserved seating is listed only in the Professional column of the pricing table."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs PromoTix
 

@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 0.25
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Why Chobble Tickets cannot go closed source
 

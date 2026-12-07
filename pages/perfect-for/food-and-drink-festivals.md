@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 22
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Ticketing for food and drink festivals
 

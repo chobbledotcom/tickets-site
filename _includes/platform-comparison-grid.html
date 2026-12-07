@@ -1,6 +1,5 @@
 <div class="prose">
   <h2>Compare the listed platforms</h2>
-  <p>Drag the sliders to estimate how much ticket income remains after fees:</p>
 </div>
 <div class="platform-grid" data-platforms='[
   {%- assign first = true -%}
@@ -9,10 +8,36 @@
     {%- assign p = item[1] -%}
     {%- if key == "chobble_selfhosted" -%}{%- continue -%}{%- endif -%}
     {%- unless first -%},{%- endunless -%}{%- assign first = false -%}
-    {"k":"{{ key }}","n":"{{ p.name }}","a":{{ p.annual_cost }},"tp":{{ p.per_ticket_fee_percent }},"tf":{{ p.per_ticket_fee_fixed }},"pp":{{ p.payment_processing_percent }},"pf":{{ p.payment_processing_fixed }}{% if p.per_ticket_fee_minimum %},"pmin":{{ p.per_ticket_fee_minimum }}{% endif %}{% if p.per_ticket_fee_maximum %},"pmax":{{ p.per_ticket_fee_maximum }}{% endif %},"highlight":{% if key == "chobble" %}true{% else %}false{% endif %}}
+    {"k":"{{ key }}","n":"{{ p.name }}","a":{{ p.annual_cost }},"tp":{{ p.per_ticket_fee_percent }},"tf":{{ p.per_ticket_fee_fixed }},"pp":{{ p.payment_processing_percent }},"pf":{{ p.payment_processing_fixed }}{% if p.per_ticket_fee_minimum %},"pmin":{{ p.per_ticket_fee_minimum }}{% endif %}{% if p.per_ticket_fee_maximum %},"pmax":{{ p.per_ticket_fee_maximum }}{% endif %}{% if p.fee_estimate %},"est":true{% endif %}{% if p.fee_vat %},"vat":"{{ p.fee_vat }}"{% endif %},"highlight":{% if key == "chobble" %}true{% else %}false{% endif %}}
   {%- endfor -%}
 ]'>
   {%- include "price-comparator-controls.html", prefix: "pg", price_min: "0" -%}
-  <div class="platform-grid__cards" data-pg="cards"></div>
+  <div class="platform-table-wrap">
+    <table class="platform-table">
+      <thead>
+        <tr>
+          <th scope="col">Platform</th>
+          <th scope="col">You keep</th>
+          <th scope="col">Total fees</th>
+          <th scope="col">vs Chobble</th>
+          <th scope="col" class="platform-table__col-per-ticket">Per ticket</th>
+        </tr>
+      </thead>
+      <tbody data-pg="rows">
+        {%- if fee_table -%}
+          {%- assign default_sales = fee_table.tickets | times: fee_table.price -%}
+          {%- for row in fee_table.rows -%}
+          <tr{% if row.highlight %} class="platform-table__row--highlight"{% endif %}>
+            <th scope="row">{{ row.name }}{% if row.estimate %} <span class="platform-table__note">(estimate)</span>{% endif %}{% if row.vat == "exclusive" %} <span class="platform-table__note">(before VAT)</span>{% elsif row.vat == "inclusive" %} <span class="platform-table__note">(incl. VAT)</span>{% endif %}</th>
+            <td class="platform-table__share">£{{ default_sales | minus: row.total }}</td>
+            <td>£{{ row.total }}</td>
+            <td>&mdash;</td>
+            <td class="platform-table__col-per-ticket">&mdash;</td>
+          </tr>
+          {%- endfor -%}
+        {%- endif -%}
+      </tbody>
+    </table>
+  </div>
 </div>
 <script src="/assets/js/platform-comparison-grid.js"></script>

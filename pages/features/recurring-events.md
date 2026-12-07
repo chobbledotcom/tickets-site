@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 9
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Recurring event ticketing
 

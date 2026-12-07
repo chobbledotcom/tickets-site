@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 27
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Ticketing for fetes, fairs, and shows
 

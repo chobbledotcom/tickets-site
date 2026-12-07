@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 3.5
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Editor accounts
 

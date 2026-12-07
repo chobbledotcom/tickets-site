@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 1
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Light and dark themes
 

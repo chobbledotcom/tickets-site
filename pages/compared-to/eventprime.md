@@ -46,7 +46,6 @@ provider_facts:
     source_code: "The free core plugin is published on WordPress.org under GPLv2 or later. The paid extensions are sold from theeventprime.com and their source is not published publicly."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs EventPrime
 

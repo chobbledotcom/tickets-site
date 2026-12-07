@@ -9,8 +9,6 @@ eleventyNavigation:
   order: 12
 blocks:
   - type: hero
-    class: gradient
-    badge: For schools and parent groups
     content: |-
       # Ticketing and payment records for school events and PTAs
 

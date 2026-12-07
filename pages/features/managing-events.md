@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 2
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Manage events after they go on sale
 
@@ -46,50 +45,35 @@ blocks:
 
   - type: features
     items:
-      - icon: hugeicons:qr-code
-        description: Scan each ticket with a phone camera or the built-in scanner. Staff can check a person in or out, the door keeps working through an outage, and scans queue until the connection returns.
+      - description: Scan each ticket with a phone camera or the built-in scanner. Staff can check a person in or out, the door keeps working through an outage, and scans queue until the connection returns.
         name: <a href="/features/qr-code-check-ins/">QR check-in and check-out</a>
-      - icon: hugeicons:calendar-03
-        description: Give each date its own capacity and block bookings on holidays or closed dates.
+      - description: Give each date its own capacity and block bookings on holidays or closed dates.
         name: <a href="/features/daily-events/">Daily and repeating events</a>
-      - icon: hugeicons:folder-02
-        description: Put related listings in one public group, share capacity or sell them together as a package.
+      - description: Put related listings in one public group, share capacity or sell them together as a package.
         name: <a href="/features/groups/">Groups</a>
-      - icon: hugeicons:user-multiple
-        description: Invite owners, managers, editors and logistics agents with separate accounts and role-based access.
+      - description: Invite owners, managers, editors and logistics agents with separate accounts and role-based access.
         name: <a href="/features/users/">Team accounts</a>
-      - icon: hugeicons:user-add-01
-        description: Add walk-ins and complimentary tickets, agree a price for each place, record cash already taken, edit contact details and move registrations.
+      - description: Add walk-ins and complimentary tickets, agree a price for each place, record cash already taken, edit contact details and move registrations.
         name: <a href="/features/manual-attendees/">Attendee administration</a>
-      - icon: hugeicons:help-circle
-        description: Collect multiple-choice or free-text answers and include them in administration views, reports and confirmation emails.
+      - description: Collect multiple-choice or free-text answers and include them in administration views, reports and confirmation emails.
         name: <a href="/features/custom-questions/">Custom questions</a>
-      - icon: hugeicons:copy-01
-        description: Copy one listing, duplicate a whole group with shifted dates, apply shared defaults and change several listing statuses together.
+      - description: Copy one listing, duplicate a whole group with shifted dates, apply shared defaults and change several listing statuses together.
         name: <a href="/features/bulk-event-management/">Duplicate and bulk-manage events</a>
-      - icon: hugeicons:file-import
-        description: Export a listing or group as JSON, or import a whole bundle, with prices, memberships and structure for another site.
+      - description: Export a listing or group as JSON, or import a whole bundle, with prices, memberships and structure for another site.
         name: <a href="/features/catalogue-import-export/">Catalogue transfer</a>
-      - icon: hugeicons:delivery-truck-02
-        description: Assign delivery, collection and servicing work, give agents a run sheet with editable day templates, and record each completed leg.
+      - description: Assign delivery, collection and servicing work, give agents a run sheet with editable day templates, and record each completed leg.
         name: <a href="/features/logistics/">Logistics</a>
-      - icon: hugeicons:wrench-01
-        description: Hold capacity for servicing, maintenance or staff use without creating a customer booking.
+      - description: Hold capacity for servicing, maintenance or staff use without creating a customer booking.
         name: <a href="/features/servicing-events/">Servicing holds</a>
-      - icon: hugeicons:csv-02
-        description: Export listing, attendee and calendar data including revenue, payments, check-in state, answers and locations.
+      - description: Export listing, attendee and calendar data including revenue, payments, check-in state, answers and locations.
         name: <a href="/features/csv-export/">CSV reports</a>
-      - icon: hugeicons:mail-send-01
-        description: Email one listing or a wider attendee segment with previews, saved drafts and unsubscribe handling.
+      - description: Email one listing or a wider attendee segment with previews, saved drafts and unsubscribe handling.
         name: <a href="/features/bulk-email/">Attendee email</a>
-      - icon: hugeicons:activity-01
-        description: Record bookings and administration changes with the responsible account and related listing or attendee.
+      - description: Record bookings and administration changes with the responsible account and related listing or attendee.
         name: <a href="/features/activity-logs/">Activity logs</a>
-      - icon: hugeicons:coins-01
-        description: Use one double-entry ledger for card income, tax, offline payments, refunds and outstanding balances.
+      - description: Use one double-entry ledger for card income, tax, offline payments, refunds and outstanding balances.
         name: <a href="/features/ledger/">Accounting ledger</a>
-      - icon: hugeicons:book-open-01
-        description: Read the administration guide inside each site when setting up a feature or training another team member.
+      - description: Read the administration guide inside each site when setting up a feature or training another team member.
         name: <a href="/features/admin-guide/">Built-in guide</a>
   - type: markdown
     content: |-

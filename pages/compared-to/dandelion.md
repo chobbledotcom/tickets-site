@@ -35,7 +35,7 @@ provider_facts:
   seating_plans: not-reviewed
   summary: "A ticketing and community platform from Symbiota, a self-described not-for-profit worker co-operative, with no mandatory fees."
   notes:
-    public_api: "The review records documented Zapier endpoints and a read-only public AI-assistant service; neither can change data."
+    public_api: "Documented Zapier endpoints and a read-only public AI-assistant service are available; neither can change data."
     ethical_basis: "Symbiota describes itself as a not-for-profit worker co-operative; Companies House records a company limited by guarantee."
     per_ticket_platform_fee: "Dandelion normally requests a voluntary 1% organiser contribution and buyer donations."
     managed_pricing: "Dandelion asks for voluntary contributions. Some off-platform listings and marketplace boosts have separate charges."
@@ -44,7 +44,6 @@ provider_facts:
     source_code: "The Functional Source License adds Apache 2.0 as an additional licence after two years."
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets vs Dandelion
 

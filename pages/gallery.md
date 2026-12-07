@@ -8,7 +8,6 @@ eleventyNavigation:
   order: 9
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Chobble Tickets in pictures
 

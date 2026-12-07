@@ -9,7 +9,6 @@ eleventyNavigation:
   order: 2.5
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Who can see your attendee data
 

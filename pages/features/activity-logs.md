@@ -10,7 +10,6 @@ eleventyNavigation:
   order: 7
 blocks:
   - type: hero
-    class: gradient
     content: |-
       # Activity logs
 
