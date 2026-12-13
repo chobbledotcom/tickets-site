@@ -174,7 +174,7 @@ blocks:
 
       | Host | Cheapest plan | Price | About |
       |---|---|---|---|
-      | [Hetzner](https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/) (Germany) | CX23, 2 vCPU, 4 GB | €5.49 a month excluding VAT | £56 a year |
+      | [Hetzner](https://www.hetzner.com/cloud/) (Germany) | CX23, 2 vCPU, 4 GB | €5.49 a month excluding VAT | £56 a year |
       | [netcup](https://www.netcup.com/en/server/vps) (Germany) | VPS 500 G12, 2 vCore, 4 GB | €5.91 a month including 19% VAT | £60 a year |
       | [Scaleway](https://www.scaleway.com/en/play2/) (France) | PLAY2-PICO, 1 vCPU, 2 GB | €0.014 an hour, about €10.22 a month | £104 a year |
 

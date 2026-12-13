@@ -322,7 +322,7 @@ blocks:
       - [Dandelion privacy policy](https://dandelion.events/privacy) - data collection, use, sharing, and retention
       - [Dandelion cookie policy](https://dandelion.events/cookies) - optional analytics and marketing tools
       - [Dandelion terms](https://dandelion.events/terms) - provider, ticket payments, and company description
-      - [Dandelion source code checked for this comparison](https://github.com/symbiota-coop/dandelion/tree/c652134260cff94c620ab20acaf4865ce386310b) and [FSL-1.1-ALv2 licence](https://github.com/symbiota-coop/dandelion/blob/master/FSL-1.1-ALv2.md)
+      - [Dandelion source code checked for this comparison](https://github.com/symbiota-coop/dandelion/tree/c652134260cff94c620ab20acaf4865ce386310b) and [FSL-1.1-ALv2 licence](https://github.com/symbiota-coop/dandelion/blob/master/LICENSE.md)
       - [Symbiota Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/09603539)
       - [Chobble Tickets features](/features/)
       - [Chobble Tickets pricing](/pricing/) - hosting, discounts, processing, and self-hosting costs

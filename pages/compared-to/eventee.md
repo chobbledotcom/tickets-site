@@ -45,7 +45,7 @@ provider_facts:
     agent_instructions: "No AGENTS.md, CLAUDE.md or equivalent instructions for coding agents were found on the site or in a linked repository. Checked 15 August 2026."
     event_marketplace: "Eventee does not run a public event discovery directory. Events are gated with PIN codes, access allowlists or anonymous access settings. Checked 15 August 2026."
     attendee_cross_marketing: "Eventee's privacy policy states that in no case does Eventee work with event data, especially attendee information. Eventee sends product newsletters to organisers who have accounts, not to attendees. Checked 15 August 2026."
-    public_api: "API access is listed on every plan. The public API is documented at publiceventeeapi.docs.apiary.io. Checked 15 August 2026."
+    public_api: "API access is listed on every plan. The public API is documented at docs.eventee.com. Checked 13 December 2026."
     seating_plans: "Eventee is an event app and registration tool. No seat-map or reserved-seating feature is described. Checked 15 August 2026."
 blocks:
   - type: hero
@@ -307,7 +307,7 @@ blocks:
       - [Eventee white label](https://eventee.com/features/white-label) - branded app service
       - [Eventee legal](https://eventee.com/legal) - company details, terms, and privacy policy
       - [Eventee about](https://eventee.com/about-us) - team and headquarters
-      - [Eventee API](https://publiceventeeapi.docs.apiary.io/#) - public API documentation
+      - [Eventee API](https://docs.eventee.com/) - public API documentation
       - [Chobble Tickets features](/features/)
   - type: cta
     button:

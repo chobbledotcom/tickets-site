@@ -85,7 +85,7 @@ blocks:
 
       The standard ICS and RSS formats mean your Chobble Tickets
       installation works as an external source in
-      [Mobilizon](https://joinmobilizon.org/), the federated event
+      [Mobilizon](https://mobilizon.org/), the federated event
       platform, so your events can be discoverable across the fediverse.
   - type: markdown
     content: |
@@ -93,7 +93,7 @@ blocks:
 
       - [RFC 5545](https://datatracker.ietf.org/doc/html/rfc5545) - iCalendar (ICS) specification
       - [RSS 2.0 specification](https://www.rssboard.org/rss-specification)
-      - [Mobilizon](https://joinmobilizon.org/) - federated event platform by Framasoft
+      - [Mobilizon](https://mobilizon.org/) - federated event platform
   - type: cta
     button:
       text: Get Started
