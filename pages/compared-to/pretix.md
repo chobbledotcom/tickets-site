@@ -417,13 +417,14 @@ blocks:
     content: |
       ## Who builds Pretix?
 
-      Pretix was created by Raphael Michel, who started writing it in 2014
-      while working as a freelance developer in Heidelberg, Germany. The
-      company behind it ([pretix GmbH](https://pretix.eu/about/en/company),
-      formerly rami.io GmbH, renamed in 2025) is owner-led. Its website states
-      that the company has grown through customers "without any pressure by
-      investors or creditors." This does not establish that the company has
-      never had any creditor relationship.
+      Pretix started in 2014 as a project by a freelance developer in
+      Heidelberg, Germany. The company behind it
+      ([pretix GmbH](https://pretix.eu/about/en/company), formerly rami.io GmbH,
+      renamed in 2025) is owner-led.
+
+      Its website states that the company has grown through customers "without
+      any pressure by investors or creditors." This does not establish that the
+      company has never had any creditor relationship.
 
       Pretix received a German federal government grant through the
       Prototype Fund (funded by the BMBF) in 2017–2018, but has no

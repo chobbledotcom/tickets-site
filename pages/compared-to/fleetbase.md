@@ -368,13 +368,13 @@ blocks:
       in 2018 and open-sourced under the AGPL-3.0 licence in 2022. Its
       source code is published at
       [github.com/fleetbase/fleetbase](https://github.com/fleetbase/fleetbase).
-      The About page describes the company as led by two founders, Shiv
-      Thakker (CEO) and Ronald Richardson (CTO), and as having taken a
-      bootstrapped path without outside investors. The platform page lists
-      modules including Fleet-Ops, Storefront, Navigator and Ledger, and
-      the use cases page lists trucking, food and grocery delivery, courier
-      and parcel services, e-commerce, healthcare, waste and recycling,
-      container operations and military and government.
+      The About page describes the company as led by two founders who took a
+      bootstrapped path without outside investors.
+
+      The platform page lists modules including Fleet-Ops, Storefront,
+      Navigator and Ledger. Its use cases page lists trucking, food and
+      grocery delivery, courier and parcel services, e-commerce, healthcare,
+      waste and recycling, container operations and military and government.
 
       Fleetbase grew through open core into a modular platform company.
       Chobble Tickets is a one-person

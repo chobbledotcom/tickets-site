@@ -415,10 +415,9 @@ blocks:
       TryBooking UK is operated by TryBooking UK Limited, company number
       08559255, incorporated in England and Wales on 6 June 2013. Companies
       House lists a private limited company registered at Ground Floor Suite 2,
-      Station House, Station Road, Kendal LA9 6RY. Its two active directors and
-      persons with significant control are Joan Anderson Lind and Henry Justin
-      Calvert, each holding more than 25% and up to 50% of shares and voting
-      rights.
+      Station House, Station Road, Kendal LA9 6RY. Two active directors are
+      listed as persons with significant control, each holding more than 25%
+      and up to 50% of shares and voting rights.
 
       Every TryBooking UK page footer records that the TryBooking trademark,
       software, platform and intellectual property rights are owned by

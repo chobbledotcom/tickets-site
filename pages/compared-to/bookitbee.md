@@ -35,7 +35,7 @@ provider_facts:
   summary: "A UK ticketing platform charging from 3.5% per paid ticket, run by LIVE IT, a Certified B Corporation."
   notes:
     registration_country: "BookitBee operates under LIVE IT Group Ltd, registered in England and Wales as company 08432364 at 7 Bell Yard, London WC2A 2JR. The BookitBee site footer names this company. Checked 8 August 2026."
-    ethical_basis: "The BookitBee homepage states that BookitBee is part of LIVE IT, a Certified B Corporation. The company was co-founded by Kenton Ward and Frank Di Mauro, raised investment from several funds, and is described as an independent private company with no corporate parent."
+    ethical_basis: "The BookitBee homepage states that BookitBee is part of LIVE IT, a Certified B Corporation. The company was started by two co-founders, raised investment from several funds, and is described as an independent private company with no corporate parent."
     per_ticket_platform_fee: "BookitBee charges a percentage of the ticket price: 3.5% on the Standard plan and 6.5% on the Plus plan, with per-ticket minimum and maximum fees (the FAQ gives GBP min £0.50 and max £19.95). Payment processing transaction fees are charged separately, by Stripe, PayPal or LIVE IT Payments."
     managed_pricing: "There is no subscription. BookitBee is paid from a fee on each paid ticket, with the two plans setting different fee rates rather than different monthly prices. Free events are free."
     white_label: "The homepage describes fully customisable event pages with the organiser's logo, colours and imagery, and says 'No BookitBee branding unless you want it'."
@@ -210,12 +210,13 @@ blocks:
       BookitBee operates under the legal name Live It Group Ltd
       ([Companies House #08432364](https://find-and-update.company-information.service.gov.uk/company/08432364)),
       incorporated in 2013 and renamed from Bookitbee Limited in 2017. It
-      was co-founded by Kenton Ward and Frank Di Mauro, who met at boarding
-      school. Di Mauro resigned as a director in March 2024. The company
-      has received investment from Foresight Group, Jenson Funding Partners,
-      ARC InterCapital, and Scottish Enterprise, totalling approximately
-      $5.3 million, but remains an independent private company with no
-      corporate parent. It has a small team of around 8–15 employees.
+      was started by two co-founders, one of whom resigned as a director in
+      March 2024.
+
+      The company has received investment from Foresight Group, Jenson
+      Funding Partners, ARC InterCapital, and Scottish Enterprise, totalling
+      approximately $5.3 million, and remains an independent private company
+      with no corporate parent. It has a small team of around 8–15 employees.
 
       BookitBee stayed independent on outside investment. Chobble Tickets
       stays independent by structure: it is a one-person

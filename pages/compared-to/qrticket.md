@@ -34,7 +34,7 @@ provider_facts:
   seating_plans: included
   summary: "A German ticketing system that is free for organisers because the buyer pays €0.90 per ticket by default."
   notes:
-    registration_country: "QRTicket is published by Franz Schuster, named in the Impressum as the responsible party and in the Datenschutzerklärung as the party responsible for data protection. The Impressum lists no company name or registration number beyond the operator's name and a German phone number."
+    registration_country: "QRTicket is published by a sole German operator, named in the Impressum as the responsible party and in the Datenschutzerklärung as the party responsible for data protection. The Impressum lists no company name or registration number beyond the operator's name and a German phone number."
     ethical_basis: "The Impressum names a single person as responsible for the service, with no company, registration number or ownership structure described. Reviewed 8 August 2026."
     per_ticket_platform_fee: "QRTicket charges €0.90 (incl. VAT) per ticket sold. By default the ticket buyer pays the fee; the organiser can choose to absorb it. Cancelled tickets and vouchers carry no fee. Benefit (Benefiz) events are free of charge provided all tickets are free."
     managed_pricing: "There is no registration fee, no annual fee and no minimum turnover. QRTicket is paid from the fee on each ticket sold."
@@ -234,10 +234,10 @@ blocks:
       statement about whether QRTicket markets to ticket buyers.
 
       Ticket money never passes through QRTicket; buyers pay the organiser's
-      bank or PayPal account directly. The service is run by one person,
-      Franz Schuster, who is named as responsible for data protection under
-      the GDPR in the Impressum and privacy policy. The data is held in a
-      proprietary system you cannot run yourself.
+      bank or PayPal account directly. The service is run by one person, who is
+      named in the Impressum and privacy policy as responsible for data
+      protection under the GDPR. The data is held in a proprietary system you
+      cannot run yourself.
 
       With Chobble Tickets, attendee data is encrypted at rest. Only the
       keys held by your own administrator accounts, and the optional recovery
@@ -291,12 +291,11 @@ blocks:
     content: |
       ## Who runs QRTicket?
 
-      QRTicket is published by Franz Schuster, who is named in the Impressum
-      as the responsible party and in the privacy policy as responsible for
-      data protection. The Impressum lists no company name or registration
-      number beyond the operator's name and a German phone number
-      (+49 8592 1355). The service presents itself as a one-person
-      operation.
+      QRTicket is published by a sole operator in Germany, named in the
+      Impressum as the responsible party and in the privacy policy as
+      responsible for data protection. The Impressum lists no company name or
+      registration number beyond an individual name and a German phone number
+      (+49 8592 1355). The service presents itself as a one-person operation.
 
       QRTicket presents itself as a one-person operation; so is Chobble
       Tickets, but with the structure published: a
@@ -321,8 +320,8 @@ blocks:
       - [QRTicket ticket variants](https://qrticket.de/ticketvarianten.php) - unlimited variants with initials
       - [QRTicket sales outlets](https://qrticket.de/verkaufsstellen.php) - outlets with their own login and commissions in euros or percent
       - [QRTicket online seminars](https://qrticket.de/onlineseminare.php) - sell online seminar places by link
-      - [QRTicket Impressum](https://qrticket.de/impressum.php) - published by QRTicket, responsible party Franz Schuster
-      - [QRTicket privacy policy](https://qrticket.de/datenschutz.php) - GDPR, cookies, server logs, Matomo, responsible party Franz Schuster
+      - [QRTicket Impressum](https://qrticket.de/impressum.php) - published by QRTicket, sole operator named as responsible party
+      - [QRTicket privacy policy](https://qrticket.de/datenschutz.php) - GDPR, cookies, server logs, Matomo, sole operator named as responsible party
       - [Chobble Tickets pricing](/pricing/)
       - [Chobble Tickets features](/features/)
   - type: cta

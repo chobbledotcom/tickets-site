@@ -240,15 +240,15 @@ blocks:
     content: |
       ## Who owns Tito?
 
-      Tito was founded in 2012 by Paul Campbell and David "Doc" Parsons in
-      Dublin, Ireland. It operates as **Team Tito Limited** (Company Number
-      566334), a privately held Irish company.
+      Tito was founded by two co-founders in 2012 in Dublin, Ireland. It
+      operates as **Team Tito Limited** (Company Number 566334), a privately
+      held Irish company.
 
       Tito was bootstrapped for its first eight years before receiving a
       [€1.25 million investment](https://blog.tito.io/posts/some-investment-news/)
-      in 2020 from Lachy Groom, an early Stripe employee. Their philosophy
-      emphasises gentle, sustainable growth over rapid expansion. The team
-      is small, with members based in Ireland and the UK.
+      in 2020 from a private angel investor. Its philosophy emphasises gentle,
+      sustainable growth over rapid expansion. The team is small, with members
+      based in Ireland and the UK.
 
       The platform has processed over $1 billion in ticket sales for
       thousands of organisers worldwide, and is particularly popular with
@@ -277,7 +277,7 @@ blocks:
       - [Tito Help Center - integrations](https://help.tito.io/en/articles/2006332-integrations)
       - [Tito Help Center - non-profit rate](https://help.tito.io/en/articles/2519206-how-can-i-apply-for-tito-s-non-profit-rate) - 2.5%, 1%, and 0% charity tiers
       - [Team Tito Limited](https://teamtito.com/about) - company information
-      - [Tito investment announcement](https://blog.tito.io/posts/some-investment-news/) - €1.25M from Lachy Groom (2020)
+      - [Tito investment announcement](https://blog.tito.io/posts/some-investment-news/) - €1.25M private angel investment (2020)
       - [Tito](https://ti.to/home) and [the event homepage](https://help.tito.io/en/articles/2006289-the-event-homepage) - per-event pages, with no public directory
       - [Chobble Tickets features](/features/)
   - type: cta

@@ -267,12 +267,13 @@ blocks:
     content: |
       ## Who owns Humanitix?
 
-      Humanitix was founded by Adam McCurdie and Josh Ross in Australia.
-      It is a registered charity, not a for-profit company. Its website
-      states that 100% of profits go to education, healthcare and
-      community projects, and that over £10.8 million had been donated
-      as of July 2026. The platform operates in Australia, New Zealand,
-      the United States, Canada, the United Kingdom and Fiji.
+      Humanitix was founded by two co-founders in Australia. It is a registered
+      charity, not a for-profit company. Its website states that 100% of
+      profits go to education, healthcare and community projects, and that over
+      £10.8 million had been donated as of July 2026.
+
+      The platform operates in Australia, New Zealand, the United States,
+      Canada, the United Kingdom and Fiji.
 
       Chobble Tickets is also structured for benefit rather than
       shareholder return, though at a far smaller scale: one person runs

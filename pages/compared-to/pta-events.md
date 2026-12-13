@@ -248,10 +248,9 @@ blocks:
 
       PTA Events Limited
       ([Companies House #09404586](https://find-and-update.company-information.service.gov.uk/company/09404586))
-      was incorporated in 2015 and is based in Bedford. It was founded by
-      David Cooke, who built the platform in 2013 for his children's school
-      PTA. The company is owned by David Cooke, Geraldine Cooke, and James
-      Stonor, all individuals, with no corporate shareholders.
+      was incorporated in 2015 and is based in Bedford. Its founder first built
+      the platform in 2013 for his children's school PTA. The company is owned
+      by three individuals, with no corporate shareholders.
 
       PTA Events is an independently owned private limited company.
 

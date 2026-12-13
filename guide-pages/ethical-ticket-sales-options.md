@@ -178,9 +178,10 @@ blocks:
         administrators and Open Source Collective as its fiscal host. Swicket
         is the separate managed enterprise service built on alf.io.
       - [Hi.Events](/compared-to/hi-events/) is operated by Hi.Events Ltd and
-        maintained mainly by Dave Earley. Public sources reviewed on 25 July
-        2026 did not establish its funding status. Free self-hosting requires
-        visible attribution, while removing it requires a commercial licence.
+        maintained primarily by one developer. Public sources reviewed on 25
+        July 2026 did not establish its funding status. Free self-hosting
+        requires visible attribution, while removing it requires a commercial
+        licence.
       - [Revel](/compared-to/revel/) is owner-led and describes itself as free
         and open source with no ads, no data mining and no shareholders. Its
         code is MIT licensed, and its hosted service charges a per-ticket

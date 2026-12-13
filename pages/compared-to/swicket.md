@@ -71,8 +71,8 @@ blocks:
       [Swicket](https://swicket.io) is the enterprise managed service built on
       top of [alf.io](https://alf.io), a GPLv3-licensed open source event
       attendance management system. Swicket is run by Vivento Lab (based in
-      Lugano, Switzerland), and one of Swicket's co-founders (Celestino
-      Bellone) is also a co-creator of alf.io itself.
+      Lugano, Switzerland), and one of Swicket's co-founders is also a
+      co-creator of alf.io itself.
 
       **alf.io** is the open source engine: a Java/Spring Boot application
       that handles ticket reservation, payment processing, and check-in. It's
@@ -245,16 +245,14 @@ blocks:
     content: |
       ## Who owns Swicket and alf.io?
 
-      Swicket presents itself as a product of Vivento Lab. Celestino Bellone,
-      one of the people behind Swicket, is also a creator of
-      [alf.io](https://github.com/alfio-event/alf.io), the open source engine
-      beneath the managed service. Sylvain Jermini is another alf.io project
-      administrator.
+      Swicket presents itself as a product of Vivento Lab, whose team includes
+      a creator of [alf.io](https://github.com/alfio-event/alf.io), the open
+      source engine beneath the managed service.
 
       alf.io itself is a community open source project licensed under
-      GPL-3.0, with public finances on Open Collective. Open Collective lists
-      Bellone and Jermini as administrators and Open Source Collective as the
-      fiscal host.
+      GPL-3.0, with public finances on Open Collective. Its Open Collective
+      page records two administrators for the project, with Open Source
+      Collective acting as the fiscal host.
 
       Swicket is a commercial service wrapped around a community project.
       Chobble Tickets is the opposite combination: a

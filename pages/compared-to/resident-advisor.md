@@ -37,7 +37,7 @@ provider_facts:
   notes:
     established: "Resident Advisor's own 25th anniversary article places its founding in Sydney in 2001 (RA25 article)."
     registration_country: "Resident Advisor Limited, company 05871093, is registered in England with a registered office at Norway Wharf, 26 Hertford Road, London N1 5QT (RA privacy policy)."
-    ethical_basis: "RA describes itself as an independent company and has been B Corp certified since 2024 (RA About says April 2024; B Lab lists March 2024). Companies House lists founders Nicholas Sabine and Paul Clement as people with significant control, each with more than 25% and up to 50% of shares and voting rights. That record does not establish who owns the remaining shares."
+    ethical_basis: "RA describes itself as an independent company and has been B Corp certified since 2024 (RA About says April 2024; B Lab lists March 2024). Companies House lists two founders as people with significant control, each with more than 25% and up to 50% of shares and voting rights. That record does not establish who owns the remaining shares."
     per_ticket_platform_fee: "RA's service fee is included in the price the buyer pays and is the difference between that price and what the promoter receives. RA's example shows the buyer paying £8.50 and the promoter receiving £7.50, with no general rate published. A promoter can show the fee as a separate line (RA support articles 177 and 186)."
     managed_pricing: "RA charges a per-ticket service fee taken from the buyer's payment, and says selling tickets is free for promoters. No promoter subscription is documented. RA Bumps advertising is separate, charged per click with a minimum budget of £100, €100 or $100."
 feature_table:
@@ -251,9 +251,8 @@ blocks:
 
       The UK company is Resident Advisor Limited, number 05871093, with a
       registered office in London ([RA privacy policy](https://ra.co/privacy)).
-      Companies House lists two people with significant control, Nicholas
-      Sabine and Paul Clement, each holding more than 25% and up to 50% of
-      shares and voting rights
+      Companies House lists two co-founders as people with significant control,
+      each holding more than 25% and up to 50% of shares and voting rights
       ([Companies House](https://find-and-update.company-information.service.gov.uk/company/05871093/persons-with-significant-control)).
       That record does not establish who owns the remaining shares.
 

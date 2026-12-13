@@ -267,10 +267,10 @@ blocks:
     content: |
       ## Who owns Ticket Tailor?
 
-      Ticket Tailor was started by Jonny White in London in 2010 and
-      launched in January 2011. The company was sold to Time Out in 2012
-      and bought back by the founder in 2014. It has operated
-      independently since. Its current B Lab profile records no investors.
+      Ticket Tailor was founded in London in 2010 and launched in January
+      2011. The company was sold to Time Out in 2012 and bought back by its
+      founder in 2014. It has operated independently since, and its current B
+      Lab profile records no investors.
 
       Ticket Tailor is a [certified B
       Corporation](https://www.bcorporation.net/en-us/find-a-b-corp/company/ticket-tailor/),
@@ -302,7 +302,7 @@ blocks:
       - [Ticket Tailor terms](https://www.tickettailor.com/legal/terms-and-conditions) - ticket-buyer data terms
       - [Ticket Tailor features](https://www.tickettailor.com/features) - full feature list
       - [Ticket Tailor API docs](https://developers.tickettailor.com/docs/api/ticket-tailor-api/)
-      - [Ticket Tailor our story](https://www.tickettailor.com/our-story) - founded 2010 by Jonny White, bought back from Time Out
+      - [Ticket Tailor our story](https://www.tickettailor.com/our-story) - founded 2010, bought back from Time Out in 2014
       - [Chobble Tickets features](/features/)
   - type: cta
     button:

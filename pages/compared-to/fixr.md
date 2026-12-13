@@ -229,11 +229,10 @@ blocks:
 
       FIXR operates as VIPR Digital Limited
       ([Companies House #08184813](https://find-and-update.company-information.service.gov.uk/company/08184813)),
-      incorporated in August 2012 and headquartered at 25-26 Poland
-      Street, London W1F 8QN. The company was co-founded by Edmund
-      Glover, Nick Stone, Dom Marmont, and Hugh Hudleston (who resigned
-      as director in 2020). FIXR raised £6.5 million in a Series A round
-      in May 2021, and launched in UK universities in 2015 before
+      incorporated in August 2012 and headquartered at 25-26 Poland Street,
+      London W1F 8QN. The company was co-founded by four individuals, one of
+      whom resigned as director in 2020. FIXR raised £6.5 million in a Series
+      A round in May 2021, and launched in UK universities in 2015 before
       expanding into nightlife, festivals, venues, and attractions.
 
       FIXR raised £6.5 million from investors. Chobble Tickets cannot take

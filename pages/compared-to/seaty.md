@@ -34,9 +34,9 @@ provider_facts:
   seating_plans: included
   summary: "A UK ticketing and event-management platform for theatres, schools and societies in Birmingham, charging 7.2% on online card payments."
   notes:
-    established: "Seaty Ltd, company number 08960314, was incorporated on 26 March 2014 as Daniel Haddon Limited and renamed Seaty Ltd on 8 June 2020. Checked 14 August 2026."
+    established: "Seaty Ltd, company number 08960314, was incorporated on 26 March 2014 under an earlier name and renamed Seaty Ltd on 8 June 2020. Checked 14 August 2026."
     registration_country: "Seaty Ltd, company number 08960314, is registered at 11 Brindley Place, Brunswick Square, Birmingham, England, B1 2LP. The privacy policy says the platform runs on Microsoft Azure in the UK South region and personal data does not leave the United Kingdom for routine processing. Checked 14 August 2026."
-    ethical_basis: "Companies House records Seaty Ltd as a private limited company. No parent company, charity registration, community interest company, B Corporation certification or co-operative status is documented in the sources reviewed. The company traded as Daniel Haddon Limited before its 2020 rename to Seaty Ltd. Checked 14 August 2026."
+    ethical_basis: "Companies House records Seaty Ltd as a private limited company. No parent company, charity registration, community interest company, B Corporation certification or co-operative status is documented in the sources reviewed. The company traded under an earlier name before its 2020 rename to Seaty Ltd. Checked 14 August 2026."
     per_ticket_platform_fee: "Seaty charges 7.2% on online card payments processed through Seaty, with no fixed per-ticket charge and a minimum of £0.50 per order. Cash, invoice, box office and free tickets carry no fee. Connecting your own Stripe account drops the percentage to 4.5%, and Stripe processing then applies separately. Checked 14 August 2026."
     managed_pricing: "There is no subscription and no setup fee. Seaty is paid from the percentage fee on online card payments, so income rises with paid ticket volume. Free events and off-platform payments are free. Checked 14 August 2026."
     white_label: "Seaty applies the organiser's branding through checkout, emails and the mobile app, and gives each organisation a public profile page. Ticket and event pages are served from seaty.co.uk, and the terms state that sub-domains and links such as seaty.co.uk/[event-tag] are the property of Seaty."
@@ -362,13 +362,15 @@ blocks:
 
       Seaty Ltd is a private limited company registered in England and
       Wales, company number 08960314, based at 11 Brindley Place, Brunswick
-      Square, Birmingham. The company was incorporated on 26 March 2014 as
-      Daniel Haddon Limited and renamed Seaty Ltd on 8 June 2020. It is
-      registered with the
+      Square, Birmingham. The company was incorporated on 26 March 2014 under an
+      earlier name and renamed Seaty Ltd on 8 June 2020. It is registered with
+      the
       [Information Commissioner's Office](https://ico.org.uk/ESDWebPages/Entry/ZA543843)
-      under reference ZA543843. No ownership structure, investor backing, charity
-      registration, B Corporation certification or co-operative status is
-      described in the sources reviewed.
+      under reference ZA543843.
+
+      No ownership structure, investor backing, charity registration, B
+      Corporation certification or co-operative status is described in the
+      sources reviewed.
 
       Seaty's ownership is undescribed in its own material. Chobble
       Tickets describes its: one person, running a
@@ -389,7 +391,7 @@ blocks:
       - [Seaty terms of service](https://www.seaty.co.uk/Docs/TermsOfService) - Seaty as commercial agent, funds held until after the event, payout no sooner than four days after the event end date, Stripe Connect alternative, service fees non-refundable
       - [Seaty privacy policy](https://www.seaty.co.uk/Docs/Privacy) - Azure UK South hosting, ICO reference ZA543843, data controller and processor roles, promotional emails and event recommendations, card data handled by Stripe, Transparent Data Encryption
       - [Seaty developer API](https://www.seaty.co.uk/Docs/DeveloperApi) - REST API and signed webhooks
-      - [Companies House: Seaty Ltd](https://find-and-update.company-information.service.gov.uk/company/08960314) - company number 08960314, incorporated 26 March 2014, formerly Daniel Haddon Limited
+      - [Companies House: Seaty Ltd](https://find-and-update.company-information.service.gov.uk/company/08960314) - company number 08960314, incorporated 26 March 2014, renamed Seaty Ltd in 2020
       - [Chobble Tickets pricing](/pricing/)
       - [Chobble Tickets features](/features/)
   - type: cta

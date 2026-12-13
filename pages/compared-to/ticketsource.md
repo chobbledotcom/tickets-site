@@ -328,12 +328,12 @@ blocks:
 
       TicketSource Limited is a private limited company registered in
       England and Wales, company number 05043301, incorporated in February
-      2004. It still operates from Penarth in south Wales, where its
-      founder Simon Wilsher started it, and its privacy policy also records
-      a United States address. It is a member of STAR, the Society of
-      Ticket Agents and Retailers. No ownership or investor structure
-      beyond the Companies House record was documented in the sources
-      reviewed.
+      2004. It still operates from Penarth in south Wales, where it was
+      founded, and its privacy policy also records a United States address.
+
+      It is a member of STAR, the Society of Ticket Agents and Retailers. No
+      ownership or investor structure beyond the Companies House record was
+      documented in the sources reviewed.
 
       Chobble Tickets discloses exactly who runs it: one person, as a
       [Community Interest Company](https://www.gov.uk/government/publications/community-interest-companies-introduction)

@@ -40,7 +40,7 @@ provider_facts:
     established: "The Hi.Events repository's first commit and first release tag are dated 24 May 2024 (github.com/HiEventsDev/hi.events, checked 11 August 2026)."
     local_dev_runtime: "Nine containers in docker/development/docker-compose.dev.yml: Laravel backend, two frontend variants, nginx, PostgreSQL, Redis, Mailpit, MinIO and a bucket initialiser. Backend and frontend directories are bind-mounted; the frontend containers run yarn dev watchers. Checked 30 July 2026."
     agent_instructions: "Repository root carries AGENTS.md, CLAUDE.md and .cursorrules. Checked 30 July 2026."
-    ethical_basis: "Hi.Events is operated by Hi.Events Ltd. Dave Earley accounted for most repository contributions when checked on 25 July 2026; public sources reviewed did not establish its funding status."
+    ethical_basis: "Hi.Events is operated by Hi.Events Ltd. One developer accounted for most repository contributions when checked on 25 July 2026; public sources reviewed did not establish its funding status."
     per_ticket_platform_fee: "The cloud ticket fee is separate from Stripe payment processing."
     managed_pricing: "Hi.Events Cloud charges a percentage and fixed amount for each paid ticket."
     white_label: "Free self-hosting requires visible attribution; a commercial licence removes it."
@@ -305,9 +305,9 @@ blocks:
       ## Who builds Hi.Events?
 
       Hi.Events is operated by Hi.Events Ltd, an Irish company with company
-      number 795885. Dave Earley is the main repository contributor and
-      previously created Attendize. Public sources checked on 25 July 2026 did
-      not establish the company's funding status.
+      number 795885. Its main repository contributor previously created the
+      open source ticketing project Attendize. Public sources checked on 25
+      July 2026 did not establish the company's funding status.
 
       Free self-hosting uses AGPL-3.0 with an additional attribution
       requirement. A "Powered by Hi.Events" link must remain visible unless

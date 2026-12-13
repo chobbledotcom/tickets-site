@@ -473,6 +473,19 @@ verified and dated.
 
 ---
 
+### Naming individuals
+
+Do not name individuals who do not work for Chobble, unless they are public
+figures (such as writers or researchers cited for a well-known concept).
+
+When describing who owns, founded, directs, maintains or funds another
+provider, describe the company, role or structure instead of naming private
+individuals (for example, "two active directors", "its co-founders", "a sole
+operator" or "an independent developer"). This applies to body copy,
+`provider_facts.notes` and source lists alike.
+
+---
+
 ### Technical terms
 
 Explain technical terms the first time they appear on a page. Link to more

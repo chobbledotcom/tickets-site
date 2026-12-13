@@ -375,12 +375,12 @@ blocks:
     content: |
       ## Who runs Zeffy?
 
-      Zeffy was founded in Montreal by François de Kerret and Thibaut Jaurou,
-      who began with a volunteering marketplace before building the fundraising
-      platform under the name Simplyk. The company announced its rebrand to
-      Zeffy in April 2022 as it expanded to the United States. Third-party
-      sources disagree on the founding year: CB Insights says 2016, several
-      directories say 2017, and Stripe's customer story says 2018.
+      Zeffy was founded in Montreal by two co-founders who began with a
+      volunteering marketplace before building the fundraising platform under
+      the name Simplyk. The company announced its rebrand to Zeffy in April
+      2022 as it expanded to the United States. Third-party sources disagree
+      on the founding year: CB Insights says 2016, several directories say
+      2017, and Stripe's customer story says 2018.
 
       In November 2021 Simplyk raised a $3.7M CAD seed round led by Ring
       Capital with Real Ventures and Panache Ventures. The privacy policy names

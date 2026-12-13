@@ -305,10 +305,10 @@ blocks:
     content: |
       ## Who owns Weezevent?
 
-      Weezevent SAS was founded in France in 2008 by Pierre-Henri Deballon and
-      Sébastien Tonglet, who still lead the company. It is a private company
-      with around 260 staff and offices in eight countries. It acquired the UK
-      ticketing company Kaboodle to extend its ticketing products.
+      Weezevent SAS was founded in France in 2008 by two co-founders, who
+      still lead the company. It is a private company with around 260 staff
+      and offices in eight countries. It acquired the UK ticketing company
+      Kaboodle to extend its ticketing products.
 
       Weezevent has around 260 staff. Chobble Tickets has one, and builds
       that into its structure: it is a

@@ -313,12 +313,12 @@ blocks:
       policy gives a data-controller address at Brydon House, Leppington,
       Malton YO17 9RL.
 
-      Daniel James Hield is the active director and has held the role since
-      incorporation. He controls 75% or more of the shares and voting rights.
-      Sara Ann Collier-Hield holds between 25% and 50% of the shares.
-      Trencham describes itself as an independent UK software company and
-      lists Your Box Office, MusicEd Desk and telematics work among its
-      products.
+      Companies House lists one active director who has held the role since
+      incorporation and controls 75% or more of the shares and voting rights,
+      alongside a second individual shareholder holding between 25% and 50% of
+      the shares. Trencham describes itself as an independent UK software
+      company and lists Your Box Office, MusicEd Desk and telematics work
+      among its products.
 
       Chobble Tickets discloses a different structure: a
       [Community Interest Company](https://www.gov.uk/government/publications/community-interest-companies-introduction)

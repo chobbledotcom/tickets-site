@@ -34,7 +34,7 @@ provider_facts:
   seating_plans: included
   summary: "An app-based live event ticketing platform with published self sign-up fees and tickets held in its app."
   notes:
-    established: "DICE was founded in London in 2014 by Phil Hutcheon (Wikipedia)."
+    established: "DICE was founded in London in 2014 (Wikipedia)."
     public_api: "DICE documents a read-only GraphQL Ticket Holders API. A token generated in MIO authorises queries for events, tickets, orders, returns and transfers, with segmentation by genre, spend and geography. No write operations are documented."
     registration_country: "DICE FM UK Ltd (company no. 14373641) is named as the contracting company in the DICE self sign-up terms, with a registered office at 100 De Beauvoir Road, London N1 4EN. DICE FM Holdings Ltd (no. 08905651) is named in DICE's standard terms and in the UK privacy policy."
     ethical_basis: "DICE is part of the Fever Group, with Fever as its parent company, according to its UK privacy policy. No charity, co-operative, B Corp or community-interest structure is described in the sources reviewed."
@@ -309,9 +309,8 @@ blocks:
     content: |
       ## Who owns DICE?
 
-      DICE was founded in London in 2014 by Phil Hutcheon. Investors included
-      SoftBank's Vision Fund. Fever, a live entertainment company, acquired
-      DICE in June 2025.
+      DICE was founded in London in 2014. Investors included SoftBank's Vision
+      Fund. Fever, a live entertainment company, acquired DICE in June 2025.
 
       The UK self sign-up contract is with DICE FM UK Ltd, company 14373641,
       at 100 De Beauvoir Road, London N1 4EN. DICE FM Holdings Ltd, company

@@ -223,11 +223,12 @@ blocks:
       Fatsoma was founded in 2005 in Manchester (originally as YourNightOut
       Limited, renamed in 2006). It is a private limited company
       ([Companies House #05495880](https://find-and-update.company-information.service.gov.uk/company/05495880))
-      owned by its two remaining co-founders, Paul Stacey and Chris Pearson.
-      A third co-founder, Ben Taylor, stepped back from a controlling role
-      in 2019. The company has around 35 employees and raised modest
-      funding from AXM Venture Capital and via a Seedrs crowdfunding
-      campaign, but remains independently owned with no corporate parent.
+      owned by two of its three original co-founders, after the third stepped
+      back from a controlling role in 2019.
+
+      The company has around 35 employees and raised modest funding from AXM
+      Venture Capital and via a Seedrs crowdfunding campaign, and remains
+      independently owned with no corporate parent.
 
       Fatsoma kept its independence after crowdfunding; Chobble Tickets
       started independent and stays that way, because a

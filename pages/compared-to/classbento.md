@@ -34,7 +34,7 @@ provider_facts:
   seating_plans: not-documented
   summary: "A marketplace for creative workshops where hosts pay 20% commission on marketplace bookings, or 3.9% + £0.25 on bookings from their own website."
   notes:
-    established: "ClassBento was founded in Sydney, Australia in 2016 by John Tabari and Iain Wang, launched in the UK on 27 November 2020, and acquired the UK marketplace Obby in December 2024 (Wikipedia, checked 12 October 2026)."
+    established: "ClassBento was founded in Sydney, Australia in 2016, launched in the UK on 27 November 2020, and acquired the UK marketplace Obby in December 2024 (Wikipedia, checked 12 October 2026)."
     registration_country: "The UK terms name ClassBento Limited, registered in England and Wales (company 12494863, Newcastle upon Tyne), as the operator of classbento.co.uk. The privacy notice names ClassBento PTY Limited as the group controller with an Australian address, and Wikipedia records the company as Sydney-based and founded in Australia. Checked 12 October 2026."
     ethical_basis: "No charity, co-operative, B Corp or community-interest structure is claimed on the pages checked. The company donates to dementia and mental health charities and lists cause partnerships on its site."
     per_ticket_platform_fee: "The UK pricing page charges 3.9% + £0.25 per booking originating from the host's website, and 20% commission (inclusive of VAT) on bookings originating from the ClassBento marketplace. Both rates cover payment processing, and the teach page says they also cover marketing and donations. A £19 monthly fee applies if a host excludes all listings from the marketplace. The terms say commission rates are set when a listing is created and may change with notice. Checked 12 October 2026."
@@ -290,15 +290,16 @@ blocks:
     content: |
       ## About ClassBento
 
-      ClassBento was founded in Sydney, Australia in 2016 by John Tabari
-      and Iain Wang. It launched in the UK in November 2020, run by
-      ClassBento Limited, a company registered in England and Wales
-      (number 12494863) and based in Newcastle upon Tyne, and in the
-      United States in 2021. It acquired the UK workshop marketplace
-      Obby in December 2024. The UK platform is open to providers
-      operating in the United Kingdom, and prices listings in pounds
-      sterling. The company donates to dementia and mental health
-      charities, including Dementia Australia and Mental Health UK.
+      ClassBento was founded in Sydney, Australia in 2016. It launched in the
+      UK in November 2020, run by ClassBento Limited, a company registered in
+      England and Wales (number 12494863) and based in Newcastle upon Tyne,
+      and expanded into the United States in 2021. It acquired the UK
+      workshop marketplace Obby in December 2024.
+
+      The UK platform is open to providers operating in the United Kingdom,
+      and prices listings in pounds sterling. The company donates to dementia
+      and mental health charities, including Dementia Australia and Mental
+      Health UK.
   - type: markdown
     content: |
       ## Sources

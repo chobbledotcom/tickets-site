@@ -37,7 +37,7 @@ provider_facts:
   seating_plans: included
   summary: "An open source community ticketing platform first built for queer, LGBTQ+ and kink groups, with private guest lists."
   notes:
-    ethical_basis: "Revel's terms name Biagio Distefano as the operator, an individual based in Vienna, Austria (letsrevel.io/legal/terms). The site describes the project as free and open source with no ads, no data mining and no shareholders. Its pricing and invoicing are in euros with EU VAT handling. Checked 10 August 2026."
+    ethical_basis: "Revel's terms name an individual based in Vienna, Austria as the operator (letsrevel.io/legal/terms). The site describes the project as free and open source with no ads, no data mining and no shareholders. Its pricing and invoicing are in euros with EU VAT handling. Checked 10 August 2026."
     per_ticket_platform_fee: "Revel's hosted service charges 3% + €0.50 on each paid ticket it processes. Free events, and events where the organiser handles payment, carry no Revel charge. Stripe processing is separate."
     managed_pricing: "The hosted commission is charged per paid ticket, so total cost rises with ticket volume."
     white_label: "The code is MIT licensed with no attribution requirement, so a self-hosted deployment can be fully rebranded. Hosted white-labelling was not established."
@@ -271,9 +271,9 @@ blocks:
 
       Revel is published on GitHub under the
       [letsrevel organisation](https://github.com/letsrevel) and licensed under
-      the MIT licence. Its [terms](https://letsrevel.io/legal/terms) name Biagio
-      Distefano as the operator, an individual based in Vienna, Austria. Its
-      pricing and invoicing are in euros with EU VAT handling.
+      the MIT licence. Its [terms](https://letsrevel.io/legal/terms) name an
+      individual based in Vienna, Austria as the operator. Its pricing and
+      invoicing are in euros with EU VAT handling.
 
       Chobble Tickets is also run by one person, but the structure
       differs: it is a

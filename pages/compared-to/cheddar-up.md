@@ -258,13 +258,11 @@ blocks:
     content: |
       ## Who owns Cheddar Up?
 
-      Cheddar Up was co-founded by Nichole Montoya and Molly DiCarlo
-      in Denver, Colorado. The idea started in 2012 when Montoya found
-      herself raiding her daughter's piggy bank for $4 for the school's
-      pyjama day. After a year of prototyping and a spot at
-      [500 Startups](https://500.co/), Cheddar Up
-      [launched in 2013](https://www.cheddarup.com/press/) as a way for
-      groups to collect money online.
+      Cheddar Up was co-founded by two founders in Denver, Colorado, starting
+      in 2012 as an online way to collect school and group payments. After a
+      year of prototyping and a spot at [500 Startups](https://500.co/),
+      Cheddar Up [launched in 2013](https://www.cheddarup.com/press/) for
+      groups collecting money online.
 
       The company has raised approximately $2.7 million from investors
       including 500 Global, Foundry, and Zillionize. It has around 26

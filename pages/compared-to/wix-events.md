@@ -272,16 +272,16 @@ blocks:
     content: |
       ## Who owns Wix?
 
-      Wix.com Ltd. was founded in 2006 by Avishai Abrahami, Nadav Abrahami,
-      and Giora Kaplan in Tel Aviv, Israel. The company went public on
-      NASDAQ in November 2013 under the ticker symbol WIX.
+      Wix.com Ltd. was founded in 2006 by three co-founders in Tel Aviv,
+      Israel. The company went public on NASDAQ in November 2013 under the
+      ticker symbol WIX.
 
       Wix is a publicly traded company with institutional investors holding
-      approximately 84% of shares, including BlackRock, Baillie Gifford,
-      and Capital Research and Management Company. CEO and co-founder
-      Avishai Abrahami holds approximately 1.4% of shares. As of 2024,
-      Wix reported its first-ever GAAP operating profit and has over 250
-      million registered users worldwide.
+      approximately 84% of shares, including BlackRock, Baillie Gifford, and
+      Capital Research and Management Company. Its CEO and co-founder holds
+      approximately 1.4% of shares. As of 2024, Wix reported its first-ever
+      GAAP operating profit and has over 250 million registered users
+      worldwide.
 
       Wix Events is one of many apps built into the Wix website builder -
       ticketing is a feature within a much larger website-building

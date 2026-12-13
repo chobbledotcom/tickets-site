@@ -281,9 +281,8 @@ blocks:
       Eventee is operated by Eventee s.r.o., a Czech limited liability company
       registered at Kopečná 940/14, 602 00 Brno, ID No. 29307236, kept by the
       Regional Court in Brno. Its terms are governed by Czech law. The about
-      page lists Roman Mastalir as CEO and Petr Fiala as CTO. The about page
-      does not state when the company was founded, and the sources reviewed
-      did not establish its funding status.
+      page does not state when the company was founded, and the sources
+      reviewed did not establish its funding status.
 
       Eventee's source code is proprietary and the platform is cloud-only. It
       has a sales office in New York, and the engineering team is based in

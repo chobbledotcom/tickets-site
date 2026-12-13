@@ -32,8 +32,8 @@ provider_facts:
   seating_plans: included
   summary: "Free open source ticketing software for your own web hosting, unmaintained since its repository was archived in June 2026."
   notes:
-    registration_country: "libreevent is published by Janis Hutz as a personal project. No registered company was named in the sources reviewed on 30 July 2026."
-    ethical_basis: "The project describes itself as developed by Janis Hutz and the community, funded by optional donations. Its GitHub repository was archived by its owner on 9 June 2026 and is read-only."
+    registration_country: "libreevent is published by an individual developer as a personal project. No registered company was named in the sources reviewed on 30 July 2026."
+    ethical_basis: "The project describes itself as developed by an individual maintainer and the community, funded by optional donations. Its GitHub repository was archived by its owner on 9 June 2026 and is read-only."
     per_ticket_platform_fee: "libreevent takes no fee of its own. The organiser pays their own payment gateway and their own hosting."
     managed_pricing: "There is no managed or hosted version of libreevent. The organiser installs it on their own web hosting."
     white_label: "A self-hosted deployment shows the organiser's own branding."
@@ -74,9 +74,9 @@ blocks:
     content: |
       ## What libreevent is
 
-      [libreevent](https://libreevent.janishutz.com/) is event management
-      software written by Janis Hutz. It is built with Node.js and Vue, and it
-      is published under the GPL-3.0 licence.
+      [libreevent](https://libreevent.janishutz.com/) is an open source event
+      management project maintained by an independent developer. It is built
+      with Node.js and Vue, and it is published under the GPL-3.0 licence.
 
       The organiser installs it on their own hosting, creates events in an
       admin panel, and sells tickets from the pages libreevent serves. The
@@ -264,10 +264,10 @@ blocks:
     content: |
       ## Who builds libreevent?
 
-      libreevent is written by Janis Hutz and published as a personal open
-      source project, funded by optional donations. The sources reviewed named
-      no registered company behind it. Its GitHub repository was archived by
-      its owner on 9 June 2026.
+      libreevent is written by an independent developer and published as a
+      personal open source project, funded by optional donations. The sources
+      reviewed named no registered company behind it. Its GitHub repository was
+      archived by its owner on 9 June 2026.
 
       Chobble Tickets is also one person's work, but with a registered
       company behind it: a UK

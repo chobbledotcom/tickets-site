@@ -320,14 +320,10 @@ blocks:
     content: |
       ## Who owns SignUpGenius?
 
-      SignUpGenius was founded in October 2008 by Dan Rutledge in
-      Charlotte, North Carolina. Rutledge built it to solve a problem he
-      encountered organising volunteers at his church: the classic
-      clipboard-passed-around-a-room scenario. His wife, Angel Rutledge,
-      joined as COO and CMO in 2011. The company grew from 98,000 users in
-      2009 to over 66 million unique visitors by 2016, entirely as a
-      debt-free, bootstrapped business co-owned by Rutledge and Charlotte
-      entrepreneur Michael Vadini.
+      SignUpGenius was founded in October 2008 in Charlotte, North Carolina,
+      initially built to replace paper volunteer sign-up sheets for a local
+      church. It grew from 98,000 users in 2009 to over 66 million unique
+      visitors by 2016 as a debt-free, bootstrapped private company.
 
       In 2017, SignUpGenius took a majority investment from
       [Providence Strategic Growth](https://www.psgequity.com/) (PSG), the
