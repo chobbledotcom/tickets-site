@@ -51,16 +51,21 @@ blocks:
       VAT. When tax applies, a sale records its ticket income and its tax as
       separate ledger entries.
 
-      A customer pays the tax-inclusive total. Tax added to a listed price
+      A customer pays the tax-inclusive total, and public ticket cards show
+      any added tax alongside the order total. Tax added to a listed price
       sits on top of that price, so the listing earns the listed price and
       the tax account holds the rest. Tax included in a listed price comes
-      out of it, so the listing earns the price less the tax. A refund
+      out of it, so the listing earns the price less the tax, and a refund
       reverses the tax as well as the sale.
 
       Changing the Tax setting does not rewrite an existing booking. Saving
       an attendee applies the current setting to that booking, shows the tax
       and balance change before you accept it, and takes or returns no money.
-      The admin API reports a created booking's balance, including any tax.
+      Extra charges added on a booking's Ledger tab offer a tax choice using
+      the booking's saved tax rate, editing or deleting a taxed charge
+      recalculates the booking's tax, and the [admin API](/features/admin-api/)
+      supports marking new adjustments as taxable and reports the resulting
+      balance.
   - type: split-image
     content: |
       ## Per-account statements

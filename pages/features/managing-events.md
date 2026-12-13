@@ -45,17 +45,17 @@ blocks:
 
   - type: features
     items:
-      - description: Scan each ticket with a phone camera or the built-in scanner. Staff can check a person in or out, the door keeps working through an outage, and scans queue until the connection returns.
+      - description: Scan each ticket with a phone camera or the built-in scanner. Staff can check a person in or out, and turn on offline mode before signal drops to queue scans until reconnected.
         name: <a href="/features/qr-code-check-ins/">QR check-in and check-out</a>
       - description: Give each date its own capacity and block bookings on holidays or closed dates.
         name: <a href="/features/daily-events/">Daily and repeating events</a>
       - description: Put related listings in one public group, share capacity or sell them together as a package.
         name: <a href="/features/groups/">Groups</a>
-      - description: Invite owners, managers, editors and logistics agents with separate accounts and role-based access.
+      - description: Invite owners, managers, editors, logistics agents and door scanners with separate accounts and role-based access.
         name: <a href="/features/users/">Team accounts</a>
       - description: Add walk-ins and complimentary tickets, agree a price for each place, record cash already taken, edit contact details and move registrations.
         name: <a href="/features/manual-attendees/">Attendee administration</a>
-      - description: Collect multiple-choice or free-text answers and include them in administration views, reports and confirmation emails.
+      - description: Collect multiple-choice or free-text answers (one per order, or one per listing or per item for free text) and include them in administration views, reports and confirmation emails.
         name: <a href="/features/custom-questions/">Custom questions</a>
       - description: Copy one listing, duplicate a whole group with shifted dates, apply shared defaults and change several listing statuses together.
         name: <a href="/features/bulk-event-management/">Duplicate and bulk-manage events</a>
@@ -69,7 +69,7 @@ blocks:
         name: <a href="/features/csv-export/">CSV reports</a>
       - description: Email one listing or a wider attendee segment with previews, saved drafts and unsubscribe handling.
         name: <a href="/features/bulk-email/">Attendee email</a>
-      - description: Record bookings and administration changes with the responsible account and related listing or attendee.
+      - description: Keep a dated audit trail of bookings, check-ins, offline door-list downloads, refunds and listing changes.
         name: <a href="/features/activity-logs/">Activity logs</a>
       - description: Use one double-entry ledger for card income, tax, offline payments, refunds and outstanding balances.
         name: <a href="/features/ledger/">Accounting ledger</a>
@@ -92,6 +92,21 @@ blocks:
       name, so two people called Jane with different sizes are told apart.
       The same choices show up on [group bookings](/features/groups/),
       where each listing keeps its own options.
+
+      ## Warehouse and stock tracking
+
+      An optional Warehouse feature in settings records physical equipment
+      and the places that store it. Locations nest to match a building or van
+      (site, zone, vehicle, aisle, rack, shelf and bin) and track live weight
+      and volume usage against configured limits.
+
+      Stock items hold a SKU (stock-keeping unit code), quantity for single
+      items or bulk batches, status history (such as Available, Reserved,
+      Checked out, Under maintenance or Damaged), movement history, private
+      notes, images and shared attributes. Items can attach required or
+      optional kit accessories with readiness checks and link to one or more
+      listings with the quantity each booking needs, though Chobble Tickets
+      does not assign individual serialised units to specific customer orders.
   - type: cta
     button:
       text: Start for £5

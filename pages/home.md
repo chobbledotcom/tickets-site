@@ -40,7 +40,7 @@ blocks:
 
       Create fixed-date, repeating or multi-day listings. Each listing can have its own price, capacity, booking window, questions and terms.
 
-      After sales open, staff can [check bookings in](/features/qr-code-check-ins/), reverse a check-in, issue [full refunds](/features/refunds/), email attendee groups and export operational or financial data. Attendees can add their ticket to [Apple Wallet or Google Wallet](/features/apple-wallet/). The activity log records changes made by each administrator.
+      After sales open, staff can [check bookings in](/features/qr-code-check-ins/), reverse a check-in, issue [full refunds](/features/refunds/), email attendee groups and export operational or financial data. Attendees can add their ticket to [Apple Wallet or Google Wallet](/features/apple-wallet/). The [activity log](/features/activity-logs/) keeps a dated record of bookings, check-ins, refunds and administration changes.
     button:
       text: See example sites
       href: /examples/
@@ -74,7 +74,7 @@ blocks:
         description: Set defaults for new listings, duplicate whole groups with shifted dates, and move a catalogue between Chobble Tickets sites.
         name: <a href="/features/bulk-event-management/">Bulk event management</a>
       - icon: hugeicons:user-multiple
-        description: Give owners, managers, editors and logistics staff separate accounts. Editors can change content without seeing attendee details.
+        description: Give owners, managers, editors, logistics staff and door scanners separate accounts. Editors can change content without seeing attendee details.
         name: <a href="/features/users/">Team access</a>
       - icon: hugeicons:csv-02
         description: Export listings, attendee records and staff calendars. Reports include revenue, capacity, check-in state, answers and payment references.
@@ -111,7 +111,7 @@ blocks:
     content: |
       ## Use the included site or your existing one
 
-      Each account includes a [white label](/features/white-labelling/) public website for listings, news and content pages. You can add your own domain and change the colours, images, wording and email templates.
+      Each account includes a [white label](/features/white-labelling/) public website for listings, categories, news, customer reviews and content pages. You can add your own domain and change the colours, images, wording and email templates.
 
       An iframe places the booking pages inside an existing site. The order widget can instead turn links into add-to-cart buttons and send the finished order to checkout.
     figure_items:

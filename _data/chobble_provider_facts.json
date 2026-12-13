@@ -31,7 +31,7 @@
   "notes": {
     "established": "Chobble CIC was incorporated on 24 February 2026 (Companies House, checked 11 August 2026).",
     "public_website": "Listings appear on the organiser's own white-label public site, published under the organiser's domain or a chobble.net subdomain. There is no marketplace placement.",
-    "public_api": "A public JSON API covers listings and availability without an API key, and an authenticated admin API covers full event management, bookings, site pages, questions and attendee statuses.",
+    "public_api": "A public JSON API covers listings, categories and availability without an API key, and an authenticated admin API covers listings, categories, groups, bookings, site pages, reviews, redirects, warehouse stock, questions and attendee statuses.",
     "seating_plans": "Chobble Tickets sells against a capacity figure and has no seat plans; the comparison pages record reserved seating as a feature it lacks.",
     "ethical_basis": "Chobble donates 10% of profits to the Against Malaria Foundation.",
     "per_ticket_platform_fee": "Payment processing is separate and charged by the organiser's selected provider.",

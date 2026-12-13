@@ -185,8 +185,9 @@ blocks:
         organise related events into collections for multi-event bookings
         with a single checkout, and create ticket tiers (VIP, general
         admission, etc.) sharing a venue capacity cap
-      - **[Custom questions](/features/custom-questions/)** - add
-        multiple-choice questions to events and collect answers at checkout
+      - **[Custom questions](/features/custom-questions/)** - collect
+        multiple-choice answers per order, or free-text answers per order, per
+        listing or per item at checkout
       - **[Public & admin API](/features/public-api/)** and
         **[webhooks](/features/webhooks/)** - build custom integrations,
         with [admin API](/features/admin-api/) for full event CRUD and

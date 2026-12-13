@@ -35,8 +35,8 @@ blocks:
       - Keeping a list of who's coming
       - Checking people in at the door
       - Keeping a local copy for use without an internet connection (pen and
-        paper works offline; Chobble Tickets keeps a door's ticket list for 12
-        hours and queues scans when the connection drops)
+        paper works offline; staff can turn on offline mode in Chobble Tickets
+        while online to save a door's ticket list for 12 hours and queue scans)
       - No mandatory attendee account required
   - type: markdown
     content: |

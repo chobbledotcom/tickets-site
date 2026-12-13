@@ -57,7 +57,7 @@ blocks:
         description: REPO_STRUCTURE.md describes the src layout and the import aliases, so an agent can locate a feature without searching the whole tree.
       - icon: hugeicons:test-tube-01
         name: Behaviour written in English
-        description: 39 Cucumber feature files describe how the product behaves in plain language. Screenshots on this site that were captured from those specifications carry a link to the file each one came from.
+        description: Over 100 Cucumber feature files describe how the product behaves in plain language. Screenshots on this site that were captured from those specifications carry a link to the file each one came from.
       - icon: hugeicons:api
         name: Generated API documentation
         description: The published documentation covers the modules and configuration keys, including every optional environment variable.
@@ -75,8 +75,8 @@ blocks:
 
       | Check | What it refuses |
       |---|---|
-      | Lint | Cognitive complexity above 12 in application code, files over 1,000 lines, `var`, `==`, `forEach`, unused variables and imports, and stray `console` calls. Warnings are treated as failures. |
-      | Duplication | Any repeated block of 19 tokens or more across the source, the scripts and the payment tests. The threshold is 0%, described in the repository as non-negotiable. |
+      | Lint | Cognitive complexity above 12 in application code, files over 500 lines (with a 1,000-line Biome ceiling), `var`, `==`, `forEach`, explicit `any`, non-null assertions, unused variables and imports, and stray `console` calls. Warnings are treated as failures. |
+      | Duplication | Structural clones of 40 tokens or more (and 20 tokens for renamed clones) across source, scripts, tests, CSS and TLA+ models. The threshold is 0%, described in the repository as non-negotiable. |
       | Coverage | Any line or branch the tests do not reach. 100% of both is required to merge. |
       | Type checking | Type errors across the source, tests, CLI and scripts. |
       | Copy | User-facing text with "click here" style links or double spaces. |
@@ -203,7 +203,9 @@ blocks:
 
       Docker deployments are also supported, against local SQLite or a remote
       libSQL database. Those do leave a host to maintain, for as long as the
-      site runs.
+      site runs. For local runs or testing, the repository also includes a
+      desktop app (`deno task start:desktop`) and a `flake.nix` package that
+      binds to `127.0.0.1` with a local database and key.
   - type: markdown
     dark: true
     content: |
@@ -216,10 +218,12 @@ blocks:
       payment, email, domain, user and branding settings are configured in the
       admin area.
 
-      - The [public API](/features/public-api/) covers listings, availability
-        and booking.
-      - The [admin API](/features/admin-api/) covers listings, groups and
-        holidays.
+      - The [public API](/features/public-api/) covers listings, categories,
+        packages, availability and booking.
+      - The [admin API](/features/admin-api/) covers listings, categories,
+        groups, holidays, questions, attributes, attendee statuses, images,
+        site pages, reviews, redirects, external sources, warehouse stock and
+        creating or updating bookings.
       - [Catalogue import and export](/features/catalogue-import-export/) moves
         a whole catalogue as versioned JSON, including prices, memberships,
         packages and parent references.
@@ -236,8 +240,9 @@ blocks:
 
       The repository also ships a command-line tool for the admin API, built on
       `curl` and configured with a hostname and an API key. It lists, reads,
-      creates, updates and deletes each resource, which suits an agent that
-      would rather run a command than compose a request.
+      creates, updates and deletes each resource and accepts query filters on
+      custom routes, which suits an agent that would rather run a command than
+      compose a request.
 
       ## What an agent can and cannot read
 

@@ -44,7 +44,7 @@ blocks:
 
       | Provider | What is included | Qualification |
       |---|---|---|
-      | [Chobble Tickets](/features/white-labelling/) | Organiser branding, custom CSS, an organiser-owned domain and emails from the organiser's own provider, on managed and self-hosted sites alike. Managed hosting costs £50/year or £5/month, or £25/year or £2.50/month for charities, community groups, artists and musicians. No Chobble branding appears on the public site, so there is nothing to remove. | A Chobble link sits in the footer of the administration area, which only logged-in staff see. Payment providers still show their own name at the card-payment step. |
+      | [Chobble Tickets](/features/white-labelling/) | Organiser branding, custom CSS, an organiser-owned domain and emails from the organiser's own provider, on managed and self-hosted sites alike. Managed hosting costs £50/year or £5/month, or £25/year or £2.50/month for charities, community groups, artists and musicians. No Chobble branding appears on the public site by default, so there is nothing to remove. | A Chobble link sits in the footer of the administration area, which only logged-in staff see, and an optional credit link for public pages or emails starts switched off in settings. Payment providers still show their own name at the card-payment step. |
   - type: markdown
     dark: true
     content: |
@@ -157,11 +157,13 @@ blocks:
       own address once they connect one of the supported
       [email providers](/features/email-providers/).
 
-      The public site, tickets and checkout carry no Chobble name. The only
-      Chobble link is in the admin area footer, which only logged-in staff
-      see, and the AGPL-3.0-only licence has no visible attribution term for
-      self-hosted copies. Chobble is paid by organisers for hosting, so it
-      has no reason to advertise itself to their attendees.
+      The public site, tickets and checkout carry no Chobble name by default,
+      though owners who want to credit the software can optionally enable a
+      small link in settings. The only built-in Chobble link is in the admin
+      area footer, which only logged-in staff see, and the AGPL-3.0-only
+      licence has no visible attribution term for self-hosted copies. Chobble
+      is paid by organisers for hosting, so it has no reason to advertise
+      itself to their attendees.
 
       Prices and plan names change. Each linked comparison page lists the
       sources used, and many give the date those sources were checked.

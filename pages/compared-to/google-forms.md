@@ -95,7 +95,8 @@ blocks:
         both organisers and respondents
       - **Unlimited custom questions with any field type** - add text,
         dropdowns, grids, file uploads, and more (Chobble supports
-        multiple-choice custom questions)
+        multiple-choice questions and free-text questions asked per order, per
+        listing or per item)
       - **Google Sheets integration** - responses automatically flow into a
         spreadsheet for analysis, mail merge, and sharing
       - **Conditional logic** - show or hide questions based on previous

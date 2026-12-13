@@ -1,7 +1,7 @@
 ---
 title: Compare Ticketing Platform Fees - Chobble Tickets
 meta_title: Ticketing Platform Fee Calculator | Chobble Tickets
-meta_description: Ticketing fee calculator for 53 platforms. Enter your ticket volume and price to see what each one takes in a year and what you keep.
+meta_description: Ticketing fee calculator for 55 platforms. Enter your ticket volume and price to see what each one takes in a year and what you keep.
 permalink: /compared-to/compare-all/
 fee_table_page: true
 eleventyNavigation:
@@ -13,7 +13,7 @@ blocks:
     content: |-
       # Compare ticketing platform fees
 
-      This calculator estimates a year of ticketing fees on Chobble Tickets and 52 other platforms. Set how many tickets you sell and at what price, and each row shows what you keep after platform fees and payment processing.
+      This calculator estimates a year of ticketing fees on Chobble Tickets and 54 other platforms. Set how many tickets you sell and at what price, and each row shows what you keep after platform fees and payment processing.
   - type: include
     file: platform-comparison-grid.html
   - type: markdown
@@ -47,7 +47,7 @@ blocks:
       and also built this calculator.
 
       Select any platform name to see a detailed side-by-side breakdown,
-      or filter all 59 reviewed platforms in the
+      or filter all 60 reviewed platforms in the
       [A to Z provider directory](/compared-to/providers/). The underlying fee
       and attribute data is also available as
       [JSON](/data/ticketing-providers.json) and

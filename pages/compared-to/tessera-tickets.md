@@ -203,9 +203,9 @@ blocks:
       - **[Webhooks](/features/webhooks/)** - outbound POST on every
         registration for custom integrations
       - **[Custom questions at checkout](/features/custom-questions/)** -
-        add multiple-choice and free-text questions to your events and
-        collect structured answers from each attendee, visible across the
-        admin, CSV exports, and webhooks
+        add multiple-choice questions or free-text questions (asked one per
+        order, one per listing or one per item) and view responses across the
+        admin panel, emails and CSV exports
       - **[Embeddable widget](/features/embeddable-widget/)** - drop an
         iframe into any website without needing WordPress
       - **[Custom domain included](/features/custom-domain/)** - point

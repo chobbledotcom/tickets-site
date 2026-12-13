@@ -18,9 +18,15 @@ blocks:
       ## The image library
 
       Images live in a library in the admin panel, where each image has a
-      name and alt text. One image can be attached to any number of
-      listings and groups, and each listing or group can show several
-      images in an order you choose.
+      name and alt text. One image can be attached to any number of listings,
+      groups, site pages, news posts and warehouse stock records, and each
+      listing or group can arrange its images in order by dragging them.
+
+      Selecting a picture tile in the library opens an editor window on the
+      same page on desktop so you can update names, alt text and links without
+      losing your place. When a site uses image listing mode on its
+      [public website](/features/your-public-website/), the first image on a
+      listing, group or package tab becomes its card thumbnail.
 
       Alt text is stored with the image, so screen readers and search
       engines get a description wherever the image appears. Deleting an

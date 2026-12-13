@@ -159,6 +159,8 @@ blocks:
         name: <a href="/compared-to/tito/">Tito alternative</a>
       - description: A US ticketing platform with a flat fee per paid ticket and no subscription. Compare a flat per-ticket fee, features and data handling.
         name: <a href="/compared-to/tixfox/">TixFox alternative</a>
+      - description: A UK and Australian ticketing platform with seating plans, box office apps and no buyer marketing, charging 5% + 20p per paid ticket or 75p with your own Stripe. Compare fees, payouts, custom domains and source licensing.
+        name: <a href="/compared-to/trybooking/">TryBooking alternative</a>
       - description: Finnish rental and resale platform, formerly Rentle, with serialised stock and deposits. Its Standard plan charges 1.5% on Stripe Connect payments. Compare a storefront with a flat hosting price.
         name: <a href="/compared-to/rentle/">TWICE (Rentle) alternative</a>
       - description: A French platform covering ticketing, cashless payments, access control and staff management. Compare fees, payouts and data handling.

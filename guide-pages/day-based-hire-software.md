@@ -142,11 +142,15 @@ blocks:
     content: |
       ## Limits
 
-      Chobble Tickets is not a warehouse or fleet system. It does not track
-      serial numbers, service histories, MOT dates, hour meters, operator
-      certificates or insurance. It has no hourly time picker. If those
-      records or automatic time-slot overlap checks are central to the
-      business, a rental operations product may be a better fit.
+      Chobble Tickets includes an optional Warehouse feature for internal
+      storage locations, stock codes (SKUs), single items and batches, kit
+      accessories, weight and volume limits, status history and listing links,
+      but it is not a full rental operations or fleet system. It does not
+      assign individual serialised units to specific customer bookings, nor
+      does it track MOT dates, hour meters, operator certificates or
+      insurance. It also has no hourly time picker, so businesses that rely on
+      those operational records or automatic time-slot overlap checks may need
+      dedicated rental operations software.
   - type: cta
     button:
       text: Get Started

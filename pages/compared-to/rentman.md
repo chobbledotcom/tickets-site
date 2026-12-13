@@ -63,8 +63,9 @@ blocks:
 
       Chobble Tickets is a booking and ticketing platform from a UK
       community interest company. It sells dated hire and events on a public
-      page, collects payment and produces run sheets. It does not plan crew
-      shifts, produce quotes or manage a warehouse.
+      page, collects payment, produces delivery run sheets and includes an
+      optional warehouse stock list. It does not plan crew shifts, produce
+      quotes or manage sub-rentals and full AV production schedules.
 
       Rentman provides tools for internal planning and invoicing. Chobble
       Tickets provides a public booking page at a fixed price.

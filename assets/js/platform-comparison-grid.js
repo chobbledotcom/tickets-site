@@ -15,6 +15,7 @@
     whizzly_pro: "/compared-to/whizzly/",
     yourboxoffice_payg: "/compared-to/your-box-office/",
     yourboxoffice_growth: "/compared-to/your-box-office/",
+    trybooking_stripe: "/compared-to/trybooking/",
     chobble: "",
   };
 

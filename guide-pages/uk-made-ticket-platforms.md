@@ -60,6 +60,7 @@ blocks:
       | [Ticketpass](/compared-to/ticketpass/) | Operated by Fanex Group Ltd since October 2025 | United Kingdom |
       | [TicketSource](/compared-to/ticketsource/) | TicketSource Limited, [company 05043301](https://find-and-update.company-information.service.gov.uk/company/05043301) | Penarth |
       | [tickts](/compared-to/tickts/) | TICKTS LTD, [company 17029682](https://find-and-update.company-information.service.gov.uk/company/17029682) | London |
+      | [TryBooking](/compared-to/trybooking/) | TryBooking UK Limited, [company 08559255](https://find-and-update.company-information.service.gov.uk/company/08559255); licenses its software from TryBooking Pty Ltd in Australia | Kendal |
 
       [Resova](/compared-to/resova/), run by Resova Ltd (company 09559910), is
       also UK registered. It is classed here as adjacent software rather than a
@@ -75,9 +76,9 @@ blocks:
       2010 without a registered entity recorded here.
 
       Being UK based says nothing about fees, and the charge is not applied the
-      same way by each provider. BookitBee, Fatsoma, FIXR, Ticket Monkey and
-      Ticket Tailor charge for each paid ticket. Seaty, PTA Events and
-      Ticketebo charge a percentage
+      same way by each provider. BookitBee, Fatsoma, FIXR, Ticket Monkey,
+      Ticket Tailor and TryBooking charge for each paid ticket. Seaty, PTA
+      Events and Ticketebo charge a percentage
       of each transaction, so a buyer taking four tickets in one order is
       charged once. DigiTickets publishes no rates and quotes each client a
       fixed price per transaction or per ticket, or a percentage of ticket

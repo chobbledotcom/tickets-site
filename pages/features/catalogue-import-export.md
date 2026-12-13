@@ -68,12 +68,14 @@ blocks:
       written in one transaction, and the import reports how many listings and
       groups it created. Single-listing and single-group files work as before.
 
-      ## Import from markdown frontmatter
+      ## Import from markdown frontmatter or external platforms
 
       Catalogue content does not have to start as JSON. It can be kept as
       markdown frontmatter in a repository and imported through the command
-      line. That suits a catalogue that is versioned and edited alongside the
-      site's source.
+      line, which suits a catalogue versioned alongside a site's source. The
+      repository also ships command-line importer scripts for bringing in Etsy
+      listings, prices, categories and reviews, plus Google and Facebook
+      reviews.
 
       For copies within one site, [bulk event management](/features/bulk-event-management/) can duplicate a group and shift all its dates. [CSV export](/features/csv-export/) covers attendee, listing and calendar reports rather than reusable event setup.
   - type: cta

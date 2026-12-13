@@ -1,7 +1,7 @@
 ---
 title: Admin API - Chobble Tickets
 meta_title: Event Ticketing REST Admin API | Chobble Tickets
-meta_description: Manage events and bookings programmatically with a RESTful JSON admin API. Create, update, delete, and list listings, groups, pages and bookings.
+meta_description: Manage events, categories, warehouse stock, reviews, redirects and bookings programmatically with a RESTful JSON admin API.
 permalink: /features/admin-api/
 eleventyNavigation:
   key: Admin API
@@ -12,7 +12,7 @@ blocks:
     content: |-
       # Admin API
 
-      The admin API lets another program manage a Chobble Tickets site with an API key instead of a login. A script, spreadsheet or shop screen can list, create, change and remove listings, groups, holidays, questions, attendee statuses and site pages, read a listing's attendees, and create a booking.
+      The admin API lets another program manage a Chobble Tickets site with an API key instead of a login. A script, spreadsheet or shop screen can manage listings, categories, groups, holidays, questions, attendee statuses, images, site pages, reviews, redirects, external sources and warehouse stock, read a listing's attendees, and create or update bookings.
   - type: markdown
     content: |
       ## Full event management
@@ -30,14 +30,18 @@ blocks:
       - **Activate / deactivate** - toggle events on and off without
         deleting them
 
-      Groups, [holidays](/features/daily-events/), listing attributes,
+      Groups, categories, [holidays](/features/daily-events/), attributes,
       [questions](/features/custom-questions/),
-      [attendee statuses](/features/deposits-and-balance-payments/) and site
-      pages have the same list, read, create, update and delete calls. An
-      attribute's options and a question's answers can be created, changed
-      and removed under their parent. The fixed home, contact and terms pages
-      can be read and updated, because they are not user-made pages and cannot
-      be created or removed.
+      [attendee statuses](/features/deposits-and-balance-payments/),
+      [images](/features/images/), customer reviews, external sources,
+      warehouse stock items and locations, and site pages follow the same
+      pattern. An attribute's options and a question's answers are managed
+      under their parent, stock items and locations support status
+      transitions, notes, images and kit or listing links, and permanent
+      [redirects](/features/custom-redirects/) support list, create and delete
+      calls. The fixed home, listings, contact and terms pages can be read and
+      updated, because they are built-in pages and cannot be created or
+      removed.
   - type: split-image
     content: |
       ## Authentication
@@ -78,19 +82,27 @@ blocks:
       A listing's attendees can be read, so scripts and dashboards pull the
       same attendee data you see in the admin panel. `POST
       /api/admin/attendees` creates a booking the way the manual-add form
-      does. It records the contact details, one or more listing lines, an
-      optional agreed price for each place on a line, payments already
-      received, and named charges or writeoffs.
+      does. It records contact details, one or more listing lines, an optional
+      agreed price in minor currency units for each place, payments already
+      received, and named charges (which can be marked taxable) or writeoffs.
 
-      The booking, its lines, its payments and its adjustments are saved in
-      one transaction, and the ledger entries post in the same event group.
-      The body can also carry the buyer's answers, an attendee status and a
-      created time for a booking taken on an earlier day.
+      The booking, its lines, its payments, its adjustments, its answers and
+      any external source link are saved in one transaction, with ledger
+      entries posted in the same event group. The body can also set an
+      attendee status, a created time for a historical booking, and
+      `notifications: false` for imported orders so no webhook fires and no
+      pending confirmation email is flagged.
 
-      A caller can choose the ticket token, so a retried create returns the
-      stored booking instead of making a second one. The create may overbook
-      a listing and never emails the buyer. Its response gives the balance
-      including any tax.
+      A caller can supply a ticket token or an external source and external
+      ID, so retrying the same request returns the stored booking instead of
+      creating a duplicate. Creating through the API can overbook a listing
+      and never emails the buyer itself, and the response includes the balance
+      with any tax.
+
+      `PUT /api/admin/attendees/:attendeeId` updates an existing booking's
+      contact fields, status, lines, answers, payments and adjustments without
+      emailing the buyer. Already-stored matching receipts are ignored, while
+      a receipt whose amount conflicts with a stored one is refused.
 
       Combined with the [public API](/features/public-api/) (which needs
       no authentication for read-only event listings), the

@@ -45,7 +45,7 @@ blocks:
         name: <a href="/features/apple-wallet/">Apple and Google Wallet</a>
       - description: Choose from Resend, Postmark, SendGrid, or Mailgun (US and EU) for notifications.
         name: <a href="/features/email-providers/">Email providers</a>
-      - description: Use <a href="/features/public-api/">public JSON endpoints</a> for listings and bookings, or the <a href="/features/admin-api/">admin API</a> for listings, groups, pages, statuses and bookings.
+      - description: Use <a href="/features/public-api/">public JSON endpoints</a> for listings, categories and bookings, or the <a href="/features/admin-api/">admin API</a> for managing events, stock, reviews, redirects and orders.
         name: Public and admin APIs
       - description: Get POST notifications on every booking, with the booking source, and see a badge when a send was not delivered.
         name: <a href="/features/webhooks/">Webhooks</a>

@@ -149,7 +149,7 @@ blocks:
       | `ADMIN_EMAIL_ADDRESS`, `SUPPORT_PAGE_TEXT`, `SUPPORT_FORM_NAG_DAYS` | Enables the owner support page (`/admin/support`) and an optional superuser recovery account once email delivery is configured. |
       | `HOST_EMAIL_PROVIDER`, `HOST_EMAIL_API_KEY`, `HOST_EMAIL_FROM_ADDRESS` | Sets a fallback email provider (`mailgun-eu`, `mailgun-us`, `postmark`, `resend` or `sendgrid`) used whenever email is not configured in admin settings. |
       | `NTFY_URL`, `SENTRY_URL`, `DEBUG_KEY` | Sends error alerts (domain and error code only, no personal data) to ntfy or Sentry/Bugsink, and enables JSON build info on `GET /health` when the `X-Debug-Key` header matches `DEBUG_KEY`. |
-      | `BOTPOISON_PUBLIC_KEY`, `BOTPOISON_SECRET_KEY` | Adds [Botpoison](https://botpoison.com) proof-of-work spam checks to the optional public contact form. |
+      | `BOTPOISON_PUBLIC_KEY`, `BOTPOISON_SECRET_KEY` | Adds [Botpoison](https://botpoison.com) proof-of-work spam checks to the optional public contact form (already included on Chobble's managed hosting). |
       | `APPLE_WALLET_*`, `GOOGLE_WALLET_*` | Supplies Apple Wallet (5 variables) or Google Wallet (3 variables) credentials via environment variables instead of admin settings. |
       | `I18N_REPLACEMENTS`, `CHECKOUT_WINDOW_MINUTES`, `PRUNE_PAYMENTS_RETENTION_DAYS`, `BACKUP_PAGE_SIZE`, `DEMO_MODE` | Rebrands wording (for example `ticket\|booking`), adjusts the unpaid checkout expiry window (30 to 1,440 minutes, default 60), sets payment-record retention (default 90 days), tunes backup page size (default 500) or runs in anonymised demo mode. |
       | `CAN_BUILD_SITES`, `MAIN_INSTANCE_KEY`, `DEFAULT_DB_HOST`, `TURSO_*`, `DENO_DEPLOY_*`, `UPTIME_KUMA_*`, `READ_ONLY_FROM`, `READ_ONLY_WARN_DAYS`, `RENEWAL_URL` | Used by multi-site hosting operators who provision and manage separate Chobble Tickets instances for multiple organisers. |
@@ -317,23 +317,24 @@ blocks:
       Once signed in to `/admin/`, finish setting up your site in the browser.
       None of these settings require redeploying the script:
 
-      - **Payments** (`/admin/settings`): choose Stripe, Square or SumUp and
-        enter your credentials. Stripe and SumUp handle their webhooks
-        automatically; Square's webhook is added manually in the Square
-        developer dashboard. Free events work with no payment provider.
-      - **Email** (`/admin/settings-advanced`): choose Resend, Postmark,
-        SendGrid or Mailgun (US or EU) and enter your API key to send booking
-        confirmations and admin alerts.
-      - **Custom domain** (`/admin/settings-advanced`): point a CNAME record at
-        your Bunny script hostname. Managing validation and HTTPS from advanced
-        settings requires `BUNNY_API_KEY` and `BUNNY_SCRIPT_ID` on the script;
+      - **Payment** (`/admin/settings/payment`): choose Stripe, Square or
+        SumUp and enter your credentials, plus optional booking fee and tax
+        settings. Stripe and SumUp handle their webhooks automatically;
+        Square's webhook is added manually in the Square developer dashboard.
+        Free events work with no payment provider.
+      - **Emails** (`/admin/settings/emails`): choose Resend, Postmark,
+        SendGrid or Mailgun (US or EU), enter your API key and edit the
+        confirmation and admin email templates.
+      - **Domains** (`/admin/settings/domains`): point a CNAME record at your
+        Bunny script hostname. Managing validation and HTTPS from the Domains
+        page requires `BUNNY_API_KEY` and `BUNNY_SCRIPT_ID` on the script;
         otherwise, add the custom hostname directly on the script's linked Pull
         Zone in the Bunny dashboard.
-      - **Optional features** (`/admin/settings`): the public website,
-        attributes, booking questions, modifiers, logistics, API keys,
-        servicing, money reports, external sources, invoices and subscriptions
-        start switched off. Turn on only what you use from the Features table in
-        settings.
+      - **Optional features** (`/admin/settings/features`): the public website,
+        categories, attributes, booking questions, modifiers, logistics,
+        warehouse, API keys, servicing, money reports, external sources,
+        invoices and subscriptions start switched off. Turn on only what you
+        use from the Features page in settings.
 
       ### Deploying updates after launch
 
@@ -385,6 +386,15 @@ blocks:
       `DB_TOKEN` for a remote database). Unlike Bunny Edge Scripting, running a
       container on your own server leaves you responsible for maintaining that
       host.
+
+      ### Local desktop app and Nix package
+
+      For trying Chobble Tickets locally without cloud hosting, GitHub
+      Releases publish packaged desktop builds, and the repository includes
+      `deno task start:desktop` and a `flake.nix` package (`nix build
+      .#default`). The desktop build runs a local server on `127.0.0.1` and
+      creates a per-user SQLite database, a private encryption key and local
+      file storage automatically.
 
       ### Moving a site between hosts
 

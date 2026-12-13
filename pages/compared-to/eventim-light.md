@@ -207,10 +207,10 @@ blocks:
       - **[Daily/recurring events with per-date capacity](/features/daily-events/)** -
         calendar picker with holiday blackouts for classes, workshops, and
         regular bookings
-      - **[Custom questions](/features/custom-questions/)** - add
-        multiple-choice questions to events and collect structured answers
-        at checkout, with answers visible across the admin interface, CSV
-        exports, and webhooks
+      - **[Custom questions](/features/custom-questions/)** - collect
+        multiple-choice answers per order or free-text answers per order, per
+        listing or per item, visible across the admin area, confirmation emails
+        and CSV exports
       - **[Public & admin API](/features/public-api/)** - RESTful JSON API
         for building custom integrations, plus [authenticated admin
         API](/features/admin-api/) with full event CRUD and booking creation

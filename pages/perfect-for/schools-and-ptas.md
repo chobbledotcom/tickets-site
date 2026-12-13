@@ -59,7 +59,7 @@ blocks:
     content: |
       ## Collect the details needed for each event
 
-      [Custom questions](/features/custom-questions/) can ask for a child’s class, allergy information or collection arrangements. The answers appear with the booking and in CSV exports.
+      [Custom questions](/features/custom-questions/) can ask for a child’s name, class, allergy information or collection arrangements, with free-text questions set to one per order, one per listing or one per item so a parent booking for several children enters each child’s details in one order. The answers appear with the booking and in CSV exports.
 
       Each event has its own price, capacity, sale window and terms. Parents can book for more than one child in one order, and office staff can add cash sales as [manual attendees](/features/manual-attendees/) so the door list stays complete.
 
@@ -126,7 +126,8 @@ blocks:
       ## Other options you might be considering
 
       You might be considering [PTA Events](/compared-to/pta-events/),
-      built for school associations,
+      built for school associations, [TryBooking](/compared-to/trybooking/),
+      used by many UK schools for concerts and fairs,
       [SignUpGenius](/compared-to/signupgenius/), whose sign-up sheets
       carry advertising, or [Zeffy](/compared-to/zeffy/), a free platform
       for nonprofit events. Each comparison covers pricing, features and

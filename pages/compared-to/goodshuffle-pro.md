@@ -65,9 +65,9 @@ blocks:
       Chobble Tickets is a booking and ticketing platform from a UK
       community interest company. The product's
       [source code](/features/open-source/) is open under AGPL-3.0-only,
-      and an operator can self-host it. It takes
-      dated bookings and payments, but it does not serialise inventory,
-      produce contracts or plan dispatch routes.
+      and an operator can self-host it. It takes dated bookings and payments
+      and includes an optional warehouse stock list, but it does not assign
+      serialised units to bookings, produce contracts or plan dispatch routes.
 
       Goodshuffle Pro includes warehouse and delivery planning tools.
       Chobble Tickets offers a public booking page at a fixed price.

@@ -44,15 +44,17 @@ blocks:
     figure_caption: The child quantities must add up to the number of parent tickets before checkout can continue.
   - type: markdown
     content: |
-      ## Children are only seen through the parent
+      ## Children are hidden by default, or sellable alone
 
-      A child listing is not advertised on its own. It does not appear in
-      public event listings, feeds, galleries, share links, QR codes, or the
-      JSON API entry points. Buyers only encounter a child through its
-      parent's booking page.
+      By default, a child listing is not advertised on its own. It stays out
+      of public listings, feeds, share links, QR codes and the JSON API entry
+      points so buyers only encounter it through its parent's booking page.
 
-      A parent with no bookable children left shows as sold out, because
-      there is nothing to choose.
+      To offer an extra both as a parent add-on and as a standalone item, tick
+      "Can be bought by itself" on the child's edit form. The child then keeps
+      its own public listing page and card alongside its parent link. A parent
+      with no bookable children left shows as sold out, because there is
+      nothing to choose.
 
       ## Single-level only
 
@@ -74,7 +76,10 @@ blocks:
 
       The attendee detail page shows the relationship: a parent row lists
       the children it "includes", and a folded child row shows it is an
-      "add-on under" the parent. The shared order token ties them together.
+      "add-on under" the parent. The shared order token ties them together. If
+      a parent listing is ever saved without a required child, a red warning
+      appears at the top of the customer's page and customer list until staff
+      assign one on the Edit tab.
 
       The [public JSON API](/features/public-api/) advertises a parent's
       required children on its detail and availability endpoints, and the

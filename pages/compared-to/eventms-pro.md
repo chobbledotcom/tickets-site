@@ -171,7 +171,10 @@ blocks:
         assistant
       - **Built-in help desk** - a support ticket system for answering attendee
         questions
-      - **Attendee reviews** - collect and moderate reviews on events
+      - **Attendee-submitted reviews** - collect and moderate reviews submitted
+        by attendees on events (Chobble Tickets lets owners publish or import
+        customer reviews on listings and pages, but attendees cannot submit
+        reviews themselves)
       - **Venue directory** - a browsable directory of venues with galleries
       - **Ad spot marketplace** - sell advertising slots on your site
       - **Native push notifications** - send push alerts as well as email

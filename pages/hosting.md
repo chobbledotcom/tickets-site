@@ -75,6 +75,7 @@ blocks:
       | Event and attendee administration | Organiser | Organiser |
       | Payment account | Organiser | Organiser |
       | Email provider settings | Organiser | Organiser |
+      | Contact-form spam protection (Botpoison) | Included (Chobble keys) | Optional (own keys) |
 
       Managed hosting is intended for organisers who want to use the software without maintaining its deployment. Self-hosting is intended for people who are comfortable with databases, environment variables and deployment services.
 

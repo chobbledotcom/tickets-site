@@ -106,6 +106,7 @@ blocks:
       | [Ticket Tailor](/compared-to/ticket-tailor/) at 60p a ticket | 84 tickets |
       | [Tito](/compared-to/tito/) at 3% | 84 tickets |
       | [BookitBee](/compared-to/bookitbee/) at 3.5% | 72 tickets |
+      | [TryBooking](/compared-to/trybooking/) at 5% + 20p | 72 tickets |
       | [Humanitix](/compared-to/humanitix/) at 4.67% + 46p | 56 tickets |
       | [TicketSource](/compared-to/ticketsource/) at 7% a booking | 56 tickets |
       | [Seaty](/compared-to/seaty/) at 7.2% | 53 tickets |
@@ -267,6 +268,7 @@ blocks:
       | [PTA Events](/compared-to/pta-events/) | £600 | The £299.99 + VAT Premium plan charges 1.5% a transaction. The free Starter plan charges 3.95%, which is £790 at this volume. |
       | [Tito](/compared-to/tito/) | £600 | 3% a ticket. 2.5% for charities and community groups. |
       | [BookitBee](/compared-to/bookitbee/) | £700 | From 3.5% a ticket, minimum 50p, capped at £19.95. |
+      | [TryBooking](/compared-to/trybooking/) (own Stripe) | £750 | 75p a ticket including VAT, paid on top of your own Stripe processing. |
       | [QRTicket](/compared-to/qrticket/) | £770 | About 77p a ticket, paid through PayPal, whose processing rate is higher than Stripe's. The buyer pays by default. |
       | [Revel](/compared-to/revel/) hosted | £1,030 | 3% + about 43p a ticket. |
       | [PromoTix](/compared-to/promotix/) | £1,890 | 3.5% + £1.19 a ticket on the free plan, charged to the attendee unless the organiser absorbs it. The Professional plan removes the fee for an unpublished annual subscription. |
@@ -276,6 +278,7 @@ blocks:
       |---|---|---|
       | [Ticketebo](/compared-to/ticketebo/) | £990 | 4.95% including VAT of each order, 75p minimum. The buyer pays by default. |
       | [Ticketpass](/compared-to/ticketpass/) (Essentials) | £1,160 | A booking fee and a service fee of 1.9% + 20p each, excluding VAT. |
+      | [TryBooking](/compared-to/trybooking/) | £1,200 | 5% + 20p a ticket including VAT, with card processing and PayPal included. Free events cost nothing. |
       | [Ticketted](/compared-to/ticketted/) | £1,290 | 3.95% + A$0.95 a ticket, converted at 52.3p to the Australian dollar. Charities and schools pay 2.45% + A$0.45. |
       | [Humanitix](/compared-to/humanitix/) | £1,394 | 4.67% + 46p a ticket, excluding VAT. Charities and schools pay 3.33% + 25p, which is about £916. |
       | [TicketSource](/compared-to/ticketsource/) | £1,400 | 7% a booking excluding VAT with TicketSource processing, or 4.5% plus the organiser's own Stripe, which comes to the same figure on a £20 ticket. |

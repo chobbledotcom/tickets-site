@@ -74,7 +74,7 @@ blocks:
 
       Payment creates a separate site and sends its setup link by email. The site has its own database, encryption key and hosted address.
 
-      Managed hosting includes software updates, backup and restore tools, a public booking site, custom domain support, API access, webhooks and all current product features. Chobble does not charge more for team accounts, reports or integrations.
+      Managed hosting includes software updates, backup and restore tools, a public booking site with Botpoison contact-form spam protection, custom domain support, API access, webhooks and all current product features. Chobble does not charge more for team accounts, reports or integrations.
     button:
       text: See all features
       href: /features/

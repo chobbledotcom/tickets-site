@@ -43,8 +43,8 @@ blocks:
         name: Hosting pro Monat, £5
         description: Eine gehostete Ticketwebsite für einen Monat. Die monatliche Zahlung lässt sich ohne Kündigungsgebühr kündigen.
       - icon: hugeicons:discount
-        name: Ermäßigtes Hosting pro Jahr, £25
-        description: Gemeinnützige Organisationen, Gemeinschaftsgruppen, Kunstschaffende und Musikschaffende erhalten 50% Rabatt auf das Jahreshosting. Der Rabatt gilt nicht für die monatliche Zahlung.
+        name: Ermäßigtes Hosting, £25/Jahr oder £2.50/Monat
+        description: Gemeinnützige Organisationen, Gemeinschaftsgruppen, Kunstschaffende und Musikschaffende zahlen die Hälfte auf beide Laufzeiten, also £25 im Jahr oder £2.50 im Monat.
       - icon: hugeicons:source-code
         name: Selbsthosten, keine Lizenzgebühr an Chobble
         description: Für die Software unter der AGPL-3.0-only berechnet Chobble keine Lizenzgebühr. Infrastruktur, Einrichtung, Aktualisierungen und Unterstützung organisieren und bezahlen Sie selbst.
@@ -62,7 +62,7 @@ blocks:
 
       Die Zahlung erstellt eine eigene Website und schickt den Einrichtungslink per E-Mail. Die Website hat eine eigene Datenbank, einen eigenen Schlüssel zur Verschlüsselung und eine eigene gehostete Adresse.
 
-      Verwaltetes Hosting umfasst Aktualisierungen der Software, Werkzeuge zum Sichern und Wiederherstellen, eine öffentliche Buchungswebsite, eigene Domains, Schnittstellen, über die andere Programme Ihre Daten abfragen und automatische Benachrichtigungen zu jeder Buchung erhalten, und alle aktuellen Funktionen. Für Teamkonten, Berichte oder Anbindungen berechnet Chobble nichts zusätzlich.
+      Verwaltetes Hosting umfasst Aktualisierungen der Software, Werkzeuge zum Sichern und Wiederherstellen, eine öffentliche Buchungswebsite mit Botpoison-Spamschutz für das Kontaktformular, eigene Domains, Schnittstellen, über die andere Programme Ihre Daten abfragen und automatische Benachrichtigungen zu jeder Buchung erhalten, und alle aktuellen Funktionen. Für Teamkonten, Berichte oder Anbindungen berechnet Chobble nichts zusätzlich.
     figure_src: /images/screenshots/examples-skip-hire-home.png
     figure_alt: Die Startseite der Demo-Website Chobble Skip Hire
     figure_caption: Chobble Skip Hire, eine Demo-Website unter der Art von gehosteter Adresse, mit der jede neue Website beginnt.

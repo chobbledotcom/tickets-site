@@ -58,7 +58,7 @@ blocks:
   dark: true
   intro_content: "## [Managing events](/features/managing-events/)"
   items:
-  - description: Each booking gets a unique QR code that staff scan in a browser with a phone camera, and the door keeps working when the connection drops.
+  - description: Each booking gets a unique QR code that staff scan in a browser with a phone camera, with opt-in offline mode queuing scans for up to 12 hours.
     name: <a href="/features/qr-code-check-ins/">QR code check-ins</a>
   - description: Per-date capacity with a calendar picker and configurable holiday and blackout dates, which is perfect for classes and recurring bookings.
     name: <a href="/features/daily-events/">Daily events</a>
@@ -68,7 +68,7 @@ blocks:
     name: <a href="/features/timed-entry/">Timed entry</a>
   - description: Organise events into groups for multi-event bookings and single checkout.
     name: <a href="/features/groups/">Groups</a>
-  - description: Invite team members as owners, managers, editors, or logistics agents, each with their own login and session.
+  - description: Invite team members as owners, managers, editors, logistics agents or scanners, each with their own login and session.
     name: <a href="/features/users/">Multi-user</a>
   - description: A content-only login that can write your listings and site copy but cannot decrypt attendee data.
     name: <a href="/features/editors/">Editors</a>
@@ -76,6 +76,8 @@ blocks:
     name: <a href="/features/manual-attendees/">Manual attendees</a>
   - description: Compare two attendee records and choose which contact details, answers and bookings to retain, with payment conflicts handled explicitly.
     name: <a href="/features/manual-attendees/">Merge duplicate attendees</a>
+  - description: Track nested storage locations with weight and volume limits, stock SKUs, status history, kit accessories and links to listings.
+    name: <a href="/features/managing-events/">Warehouse stock</a>
   - description: Manage deliveries, equipment hire, and collections at customer locations, with servicing jobs and editable day templates on the agents' run sheet.
     name: <a href="/features/logistics/">Logistics</a>
   - description: Block out capacity for servicing, maintenance, or staff holds without creating a customer booking.
@@ -86,7 +88,7 @@ blocks:
     name: <a href="/features/bulk-event-management/">Bulk event management</a>
   - description: Move a listing or group between sites, or import a whole bundle, as validated JSON with prices, memberships, packages and parent references.
     name: <a href="/features/catalogue-import-export/">Catalogue import and export</a>
-  - description: Add multiple-choice or free-text questions to events and collect structured answers from attendees at checkout, with answers visible across the admin interface.
+  - description: Add multiple-choice or free-text questions to events, asked one per order (or one per listing or per item for free text), with answers visible across the admin interface and CSV exports.
     name: <a href="/features/custom-questions/">Custom questions</a>
   - description: Export listings, attendees and staff calendars with revenue, capacity, payment, answer, check-in and location fields.
     name: <a href="/features/csv-export/">CSV export</a>
@@ -113,11 +115,11 @@ blocks:
     name: <a href="/features/email-templates/">Email templates</a>
   - description: Drop an iframe snippet into your website to show events inline, with configurable CSP.
     name: <a href="/features/embeddable-widget/">Embeddable widget</a>
-  - description: Send attendees to a custom URL after booking, perfect for thank-you pages or post-purchase instructions.
+  - description: Send buyers to a custom thank-you address after checkout, and configure permanent 301 redirects for moved or renamed pages.
     name: <a href="/features/custom-redirects/">Custom redirects</a>
-  - description: Upload images to listings and groups, with thumbnails, alt text, and automatic WebP conversion on upload.
+  - description: Upload images to listings, groups, pages and stock records, with drag-and-drop ordering, thumbnails, alt text and automatic WebP conversion.
     name: <a href="/features/images/">Images</a>
-  - description: Each site can provide a homepage, listings, news, content pages, an optional contact page and custom CSS.
+  - description: Publish a homepage, nested categories, image listing cards, news posts, customer reviews, content pages, an optional contact form and custom CSS.
     name: <a href="/features/your-public-website/">Your public website</a>
   - description: One JavaScript file turns links on your existing website into add-to-cart buttons with a floating cart.
     name: <a href="/features/order-widget/">Order widget</a>
@@ -153,7 +155,7 @@ blocks:
     name: <a href="/features/email-providers/">Email providers</a>
   - description: A service-by-service breakdown of which users and configured providers can receive attendee data.
     name: <a href="/features/who-can-see-your-data/">Who can see your data</a>
-  - description: <a href="/features/public-api/">Public JSON endpoints</a> for listings and booking, plus an <a href="/features/admin-api/">admin API</a> for listings, groups, pages and bookings.
+  - description: <a href="/features/public-api/">Public JSON endpoints</a> for listings, categories and bookings, plus an <a href="/features/admin-api/">admin API</a> for catalogue, reviews, redirects, warehouse stock and bookings.
     name: Public & Admin API
   - description: Get POST notifications on every booking to integrate with your tools.
     name: <a href="/features/webhooks/">Webhooks</a>

@@ -1,7 +1,7 @@
 ---
 title: Built-in Admin Guide - Chobble Tickets
 meta_title: Built-in Admin Guide - Chobble Tickets
-meta_description: Every Chobble Tickets site has a help guide inside its admin area, with over 200 questions and answers on listings, payments, refunds, email and check-in.
+meta_description: Every Chobble Tickets site has a help guide inside its admin area, with over 280 questions and answers across 55 sections plus short guide videos.
 permalink: /features/admin-guide/
 eleventyNavigation:
   key: Built-in Admin Guide
@@ -12,7 +12,7 @@ blocks:
     content: |-
       # Built-in admin guide
 
-      Every Chobble Tickets site has a help guide inside its own admin area, at `/admin/guide`. It answers over 200 questions about running the site, grouped into sections such as listings, payments, refunds, email and check-in.
+      Every Chobble Tickets site has a help guide inside its own admin area, at `/admin/guide`. It answers over 280 questions about running the site across 55 sections, covering listings, payments, refunds, email, check-in, categories and warehouse stock.
   - type: split-image
     content: |
       ## Questions and answers in one place
@@ -28,15 +28,23 @@ blocks:
     content: |
       ## What the guide covers
 
-      The guide has 49 sections. They run from getting started and setting up
-      listings, through payments, refunds and ticket check-in, to email
-      templates, custom domains, backups, webhooks and the APIs. The payments
-      section explains how to find a Stripe secret key or a Square location ID,
-      step by step.
+      The guide has 55 sections. They run from getting started and setting up
+      listings, categories and warehouse stock, through payments, tax, refunds
+      and ticket check-in, to email templates, custom domains, redirects,
+      backups, webhooks and the APIs. The payments section explains how to
+      find a Stripe secret key or a Square location ID, step by step.
 
       Some answers change to match your site. If the host has set up email
       sending for you, the email section names the provider and the address
       your confirmations come from.
+
+      ## Short guide videos on admin forms
+
+      When a site carries recorded guide videos, a video button appears beside
+      the page title on the Create a listing and Add new customer forms.
+      Selecting it plays a short walkthrough in a window on the page, matched
+      to the listing type you picked, so staff can check a form without
+      leaving it.
 
       ## Links from the page you are on
 

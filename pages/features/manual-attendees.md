@@ -26,16 +26,18 @@ blocks:
       ## Agreed prices, payments and adjustments
 
       Each line of a hand-added booking can carry an agreed price for each
-      place instead of the listing's usual price, entered in pence or cents.
-      You can also record payments already received, such as cash taken at
-      the desk, and named charges or writeoffs. A positive adjustment bills
-      the attendee, and a negative one forgives part of the debt.
+      place instead of the listing's usual price, typed in pounds and pence
+      (such as `12.50`), while the form shows the live total including any tax.
+      After saving the booking, record payments already received or extra
+      charges and writeoffs on its [Ledger](/features/ledger/) tab, where a
+      positive charge bills the attendee and a writeoff forgives part of the
+      debt.
 
-      The booking, its lines, its payments and its adjustments are saved
-      together, and the [ledger](/features/ledger/) entries for the sale, the
-      payments and the adjustments post in the same event group. The
-      adjustment descriptions appear on the booking's Ledger tab. A refund
-      reverses every posted entry exactly.
+      Through the [admin API](/features/admin-api/), the booking, its lines,
+      its payments and its adjustments can be written in one transaction, with
+      every ledger entry posted in the same event group. Adjustment
+      descriptions appear on the booking's Ledger tab, and a refund reverses
+      every posted entry cleanly.
   - type: markdown
     content: |
       ## Example
@@ -86,14 +88,16 @@ blocks:
     figure_caption: 'What the site remembers about someone, and the private note only the organiser reads. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/attendees/the-record-kept-about-someone.feature">(src)</a></small>'
   - type: markdown
     content: |
-      ## Notes per attendee
+      ## Notes and warnings per attendee
 
-      A booking also carries system notes: auto-generated red alerts when
-      something needs your attention, such as a booking that was charged but
-      could not be honoured and was refunded. They appear on the attendee
-      record, plus an expandable summary at the top of the event's attendee
-      list and the global attendee list, so outstanding issues are visible
-      without opening every record.
+      A booking carries system notes and red warning banners when something
+      needs attention: a booking that was charged after capacity filled up and
+      refunded, answers left behind after lowering a quantity, a site plan
+      with no site assigned, or a parent listing saved without a required
+      child. Warnings appear across every tab of the customer's page (which
+      separates current-order details and check-in controls from contact
+      history) and in a summary box at the top of listing and global customer
+      lists.
 
       ## Merge duplicate attendees
 

@@ -151,8 +151,8 @@ blocks:
         internationalisation for multilingual events
       - **Offline check-in stations** - alf.io-PI runs on Raspberry Pi
         hardware with local encryption and cross-station duplicate prevention
-        (Chobble Tickets queues browser scans offline for 12 hours, without
-        dedicated hardware)
+        (Chobble Tickets provides opt-in offline mode in a browser for 12
+        hours, without dedicated hardware)
       - **Exhibitor lead capture** - sponsors and exhibitors can scan attendee
         badges to capture leads, with GDPR-compliant data handling
       - **Google Analytics integration** - built-in tracking for event pages
@@ -192,7 +192,8 @@ blocks:
       - **[Daily/recurring events](/features/daily-events/)** - per-date
         capacity with calendar picker and holiday blackouts
       - **[Custom questions](/features/custom-questions/)** - add
-        multiple-choice questions to events and collect answers at checkout
+        multiple-choice or free-text questions (one per order, or per listing
+        or per item for free text) and collect answers at checkout
       - **[Webhooks](/features/webhooks/)** - outbound POST on every
         registration for custom integrations
       - **[Custom domain](/features/custom-domain/)** - your ticketing lives

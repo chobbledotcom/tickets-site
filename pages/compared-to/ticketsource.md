@@ -176,8 +176,8 @@ blocks:
         software for Windows
       - **Offline ticket scanning app** - a Windows scanning app that
         downloads the booking list in advance, so the door works without an
-        internet connection. Chobble Tickets queues browser scans offline for
-        12 hours but has no Windows scanning app
+        internet connection. Chobble Tickets supports opt-in offline browser
+        scanning for 12 hours, without a Windows scanning app
       - **Waiting lists** - record interest from customers when an event
         sells out
       - **Self-service refunds and exchanges** - a Manage My Bookings

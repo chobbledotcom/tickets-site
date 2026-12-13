@@ -37,7 +37,7 @@ blocks:
 
       Cree eventos con fecha fija, sesiones periódicas o actividades de varios días. Cada actividad tiene su propio precio, su aforo, su periodo de venta, sus preguntas y sus condiciones.
 
-      Una vez abierta la venta, su equipo registra la entrada de los asistentes, deshace un registro, reembolsa pedidos completos, escribe a grupos de asistentes y exporta datos operativos o económicos. El registro de actividad guarda qué cuenta hizo cada cambio.
+      Una vez abierta la venta, su equipo registra la entrada de los asistentes, deshace un registro, reembolsa pedidos completos, escribe a grupos de asistentes y exporta datos operativos o económicos. El registro de actividad guarda con fecha y hora las reservas, los registros de acceso, los reembolsos y los cambios de gestión.
     figure_src: /images/screenshots/examples-play-centre-home.png
     figure_alt: La página de inicio del sitio de demostración Chobble Play Centre
     figure_caption: Chobble Play Centre, una demostración de la web pública de reservas incluida en cada cuenta.
@@ -68,7 +68,7 @@ blocks:
         description: Fije valores predeterminados para los eventos nuevos, duplique grupos enteros con las fechas desplazadas y mueva un catálogo de una web de Chobble Tickets a otra.
       - icon: hugeicons:user-multiple
         name: Acceso para el equipo
-        description: La propiedad, la gestión, la edición y la logística tienen cuentas separadas. Quien edita contenidos puede cambiarlos sin ver los datos de los asistentes.
+        description: La propiedad, la gestión, la edición, la logística y el control de acceso tienen cuentas separadas. Quien edita contenidos puede cambiarlos sin ver los datos de los asistentes.
       - icon: hugeicons:csv-02
         name: Informes en CSV
         description: Exporte eventos, listas de asistentes y calendarios de trabajo. Los informes incluyen ingresos, aforo, estado de acceso, respuestas y referencias de pago.
@@ -100,7 +100,7 @@ blocks:
     content: |
       ## Usar la web incluida o la que ya tiene
 
-      Cada cuenta incluye una web pública para eventos, noticias y páginas de contenido. Puede añadir un dominio propio y cambiar los colores, las imágenes, los textos y las plantillas de correo.
+      Cada cuenta incluye una web pública para eventos, categorías, noticias, reseñas de clientes y páginas de contenido. Puede añadir un dominio propio y cambiar los colores, las imágenes, los textos y las plantillas de correo.
 
       Una ventana incrustada, lo que se llama un iframe, muestra las páginas de reserva dentro de una web existente. El widget de pedidos convierte enlaces en botones de carrito y envía el pedido terminado a la caja.
     figure_items:

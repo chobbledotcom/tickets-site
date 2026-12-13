@@ -31,10 +31,13 @@ blocks:
       platform's audience. Chobble is paid by organisers for hosting, not
       for the attention of their attendees, so it leaves its name off.
 
-      The public site carries no Chobble branding anywhere. The only Chobble
-      link in the product is in the footer of the administration area, which
-      only logged-in staff see. The Chobble name appears in the default web
-      address until the organiser points a custom domain at the site.
+      The public site and outgoing emails carry no Chobble branding by default.
+      The only built-in Chobble link is in the footer of the administration
+      area, which only logged-in staff see, and the Chobble name appears in
+      the default web address until the organiser points a custom domain at
+      the site. Owners who want to credit the software can optionally turn on
+      a small credit link at the bottom of public pages, outgoing emails or
+      both under Promote Chobble Tickets in settings.
   - type: markdown
     dark: true
     content: |

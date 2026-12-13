@@ -48,9 +48,9 @@ blocks:
       provider needs to be connected.
 
       [Custom questions](/features/custom-questions/) collect structured
-      choices or free text at booking, and a group booking answers each
-      question once. [Booking cut-offs and purchase
-      limits](/features/registration-deadlines/) close registration
+      choices or free text at booking, with free-text questions configurable
+      as one per order, one per listing or one per item. [Booking cut-offs and
+      purchase limits](/features/registration-deadlines/) close registration
       before the event starts.
 
       When the event charges, the same listing sells places with all of

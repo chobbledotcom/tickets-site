@@ -33,10 +33,10 @@ blocks:
       ## Going further than the theme
 
       A header image, such as your logo or a banner, sits at the top of every
-      page. For changes the two themes do not cover, the advanced settings
-      take custom CSS, the code that controls colours, fonts and spacing on a
-      web page. It loads after the built-in styles on every page, so a rule
-      such as a brand colour for buttons replaces the default.
+      page. For changes the two themes do not cover, the Appearance settings
+      page takes custom CSS, the code that controls colours, fonts and spacing
+      on a web page. It loads after the built-in styles on every page, so a
+      rule such as a brand colour for buttons replaces the default.
 
       With a [custom domain](/features/custom-domain/) and no Chobble
       branding on the pages, customers see your name, address and colours

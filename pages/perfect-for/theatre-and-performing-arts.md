@@ -89,6 +89,8 @@ blocks:
 
       You might be considering [TicketSource](/compared-to/ticketsource/),
       a UK box office with seating plans,
+      [TryBooking](/compared-to/trybooking/), which includes venue seat maps
+      and a door box office app,
       [Tessera Tickets](/compared-to/tessera-tickets/), which handles
       reserved seating, or [Ticketmaster](/compared-to/ticketmaster/),
       the long-established major-events platform. Each comparison covers

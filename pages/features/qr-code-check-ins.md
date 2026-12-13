@@ -1,7 +1,7 @@
 ---
 title: QR Code Ticket Check-In - Chobble Tickets
 meta_title: QR Code Ticket Check-In | Chobble Tickets
-meta_description: Each booking receives a QR code. Staff check it in with a phone camera, see duplicate warnings, and keep scanning during an outage.
+meta_description: Each booking receives a QR code. Staff check it in with a phone camera, see duplicate warnings, and turn on offline mode before signal drops.
 permalink: /features/qr-code-check-ins/
 ticket_evidence_capture: qr-code-check-in
 eleventyNavigation:
@@ -25,16 +25,21 @@ blocks:
 
       The scanner warns when a booking was already checked in or belongs to a
       different event. A manual name and token search is available when a
-      camera cannot be used. That search offers only the people still to
-      arrive, so nobody is checked in twice.
+      camera cannot be used: staff type at least two letters and press Search
+      rather than loading the full guest list into the page. That search
+      offers only the people still to arrive, so nobody is checked in twice.
 
-      Check-in uses the network when it is available. Each scanner page also
-      stores a list of the door's ticket fingerprints for 12 hours, so the door
-      can keep working when the connection drops.
+      Check-in uses the network by default, and Offline mode starts switched
+      off on every door. Before losing connection, staff turn on Offline mode
+      while online to download that door's ticket list in pages (up to around
+      30,000 orders per device; larger doors must scan online). Each download
+      is written to the [activity log](/features/activity-logs/) with who
+      downloaded the list and for which door.
 
-      The page has an Offline mode switch. With the switch on, or when the
-      device has no connection, a scan is checked against the stored list and
-      queued. The queue is sent when the connection returns.
+      With Offline mode turned on, scans check against the saved list of names
+      and ticket tokens for that door and queue until the connection returns.
+      Turning Offline mode off or signing out deletes the saved list from the
+      device.
 
       A queued check-in can arrive after the booking has filled up. The door
       then admits only the places left and writes a note on the booking. The
@@ -42,8 +47,8 @@ blocks:
       and it appears on the listing's overview, its roster, the person's page
       and the group's attendee list.
 
-      A stored list older than 12 hours expires, so the page asks for a reload
-      while online.
+      A saved offline list lasts 12 hours, after which the page asks staff to
+      reload it while online.
 
       Check-ins are counted per ticket, not per booking. A booking with
       several places gets one bold Check in/out link, and the door can

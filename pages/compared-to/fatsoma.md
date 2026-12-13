@@ -69,7 +69,7 @@ feature_table:
       - feature: "**Ad pixel tracking**"
         detail: "built-in [retargeting and lookalike audience](https://ticketing.fatsoma.com/f/ad-pixels) support for Facebook and other ad platforms"
       - feature: "**Structured customer profiles**"
-        detail: "structured data capture (age, gender, social handles, phone, location) with [profile saving](https://ticketing.fatsoma.com/f/customer-questions) across events (Chobble supports multiple-choice and free-text custom questions per event)"
+        detail: "structured data capture (age, gender, social handles, phone, location) with [profile saving](https://ticketing.fatsoma.com/f/customer-questions) across events (Chobble supports multiple-choice and free-text questions asked per order, per listing or per item)"
       - feature: "**Hidden ticket access codes**"
         detail: "tickets hidden behind access codes for presales, VIP access, or invite-only events"
       - feature: "**Event discovery platform**"

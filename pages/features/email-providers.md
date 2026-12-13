@@ -17,7 +17,7 @@ blocks:
     content: |
       ## Connecting a provider
 
-      In the advanced settings, pick the provider, paste in the API key it
+      On the Emails settings page, pick the provider, paste in the API key it
       gives you and enter the address your emails should come from, such as
       tickets@yourvenue.org. The key cannot be read back after saving, so
       nobody with access to the settings page can copy it. Each change is

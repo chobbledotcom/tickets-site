@@ -37,7 +37,7 @@ blocks:
 
       Legen Sie Veranstaltungen mit festem Datum, wiederkehrende Termine oder mehrtägige Angebote an. Jedes Angebot hat einen eigenen Preis, eine eigene Kapazität, einen eigenen Verkaufszeitraum sowie eigene Fragen und Teilnahmebedingungen.
 
-      Nach dem Verkaufsstart checkt Ihr Team Buchungen ein, macht einen Check-in rückgängig, erstattet Bestellungen vollständig, schreibt Gruppen von Gästen an und exportiert betriebliche oder finanzielle Daten. Das Aktivitätsprotokoll hält fest, welches Konto welche Änderung vorgenommen hat.
+      Nach dem Verkaufsstart checkt Ihr Team Buchungen ein, macht einen Check-in rückgängig, erstattet Bestellungen vollständig, schreibt Gruppen von Gästen an und exportiert betriebliche oder finanzielle Daten. Das Aktivitätsprotokoll hält Buchungen, Check-ins, Rückerstattungen und Änderungen im Verwaltungsbereich mit Zeitstempel fest.
     figure_src: /images/screenshots/examples-play-centre-home.png
     figure_alt: Die Startseite der Demo-Website Chobble Play Centre
     figure_caption: Chobble Play Centre, eine Demo der öffentlichen Buchungswebsite, die jedes Konto enthält.
@@ -68,7 +68,7 @@ blocks:
         description: Setzen Sie Voreinstellungen für neue Angebote, kopieren Sie ganze Gruppen mit verschobenen Daten und verschieben Sie einen Katalog zwischen zwei Chobble-Tickets-Websites.
       - icon: hugeicons:user-multiple
         name: Zugänge für das Team
-        description: Inhaber, Verwaltung, Redaktion und Logistik erhalten getrennte Konten. Die Redaktion kann Inhalte ändern, ohne die Daten der Gäste zu sehen.
+        description: Inhaber, Verwaltung, Redaktion, Logistik und Einlasskontrolle erhalten getrennte Konten. Die Redaktion kann Inhalte ändern, ohne die Daten der Gäste zu sehen.
       - icon: hugeicons:csv-02
         name: CSV-Berichte
         description: Exportieren Sie Angebote, Gästelisten und Einsatzkalender. Die Berichte enthalten Einnahmen, Kapazität, Einlassstatus, Antworten und Zahlungsreferenzen.
@@ -100,7 +100,7 @@ blocks:
     content: |
       ## Die enthaltene Website nutzen oder Ihre bestehende
 
-      Zu jedem Konto gehört eine öffentliche Website für Angebote, Neuigkeiten und Inhaltsseiten. Sie können eine eigene Domain hinzufügen und Farben, Bilder, Texte und E-Mail-Vorlagen ändern.
+      Zu jedem Konto gehört eine öffentliche Website für Angebote, Kategorien, Neuigkeiten, Kundenbewertungen und Inhaltsseiten. Sie können eine eigene Domain hinzufügen und Farben, Bilder, Texte und E-Mail-Vorlagen ändern.
 
       Ein eingebettetes Fenster, ein sogenanntes iframe, zeigt die Buchungsseiten innerhalb einer bestehenden Website. Das Bestell-Widget kann stattdessen Links in Schaltflächen zum Warenkorb verwandeln und die fertige Bestellung an die Kasse übergeben.
     figure_items:

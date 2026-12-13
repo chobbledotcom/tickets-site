@@ -112,8 +112,8 @@ blocks:
         own Stripe account
       - Apple Pay and Google Pay at checkout
       - QR code scanning for check-in at the door, including offline scans
-        (Ticket Monkey through its app; Chobble Tickets in a browser for 12
-        hours)
+        (Ticket Monkey through its app; Chobble Tickets via opt-in browser
+        offline mode for up to 12 hours)
       - Email confirmations to attendees after booking
       - Event capacity limits
       - Free event support with no payment setup required
@@ -134,8 +134,9 @@ blocks:
 
       - **Dedicated offline scanning app** - the free Ticket Monkey scanning
         app downloads the guest list and scans tickets without a network
-        connection. Chobble Tickets' browser scanner queues offline scans for
-        12 hours, but runs in a browser rather than an installed app
+        connection. Chobble Tickets' browser scanner supports opt-in offline
+        mode for 12 hours once enabled, running in a browser rather than an
+        installed app
       - **Reserved seating** - visual seat maps where attendees pick their own
         seat (Pro tier)
       - **Payment plans** - buyers split a purchase into several instalments

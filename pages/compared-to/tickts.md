@@ -101,8 +101,8 @@ blocks:
       - Online ticket sales with Stripe payment processing
       - Apple Pay and Google Pay at checkout (via Stripe)
       - QR code scanning for check-in at the door, including offline scans
-        (tickts through its native apps; Chobble Tickets in a browser for 12
-        hours)
+        (tickts through its native apps; Chobble Tickets via opt-in browser
+        offline mode for 12 hours)
       - Email confirmations to attendees after booking
       - Event capacity limits
       - Free event support with no payment setup required
@@ -133,8 +133,8 @@ blocks:
 
       - **Native iOS and Android scanner apps** - dedicated apps for door
         staff that download attendee lists for offline scanning. Chobble
-        has a web-based scanner that works from any phone browser and queues
-        scans when the connection drops, but no native app
+        has a web-based scanner that works from any phone browser with opt-in
+        offline mode enabled before signal drops, but no native app
       - **Interactive seat-by-seat seating plans** - build custom venue
         layouts where fans pick their exact seat at checkout. Chobble
         supports general admission only

@@ -60,10 +60,12 @@ blocks:
 
       ## Limits
 
-      A log entry records what happened and when, but not which team member
-      did it. The global log at `/admin/log` shows the latest 200 entries,
-      so it is a view of recent activity. The record kept on each listing
-      and attendee is the place to look further back.
+      Most log entries record what happened and when without naming the team
+      member who made the change, though offline door-scanner downloads do
+      record who downloaded the list and for which door. The global log at
+      `/admin/log` shows the latest 200 entries, so it is a view of recent
+      activity. The record kept on each listing and attendee is the place to
+      look further back.
   - type: cta
     button:
       text: Get Started

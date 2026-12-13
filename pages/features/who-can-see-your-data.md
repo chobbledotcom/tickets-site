@@ -29,8 +29,9 @@ blocks:
       |-----|-------------------|-----|
       | **Authorised keyed users** | Names, emails, phone numbers, addresses, custom question answers | Each user logs in with separate credentials that unlock their wrapped copy of the site data key |
       | **Your email provider** (if configured) | Email addresses and names on confirmation emails | Mailgun, Resend, Postmark, or SendGrid delivers the email you choose to send |
-      | **Stripe or Square** | Payment card details, name, email and payment metadata that may include phone, address or special instructions | The selected payment processor handles the transaction |
-      | **SumUp** | Payment card details and the amount being charged | SumUp handles the transaction; booking metadata remains in Chobble Tickets |
+      | **Stripe** | Payment card details, amount and the buyer's email address if collected | Stripe handles the transaction; booking details and answers stay sealed in Chobble Tickets, and Stripe metadata holds only a signed token and listing ID |
+      | **Square** | Payment card details, amount, the buyer's email address and optional phone number for checkout pre-fill | Square handles the transaction; booking details and answers stay sealed in Chobble Tickets, and Square metadata holds only a signed token and listing ID |
+      | **SumUp** | Payment card details and the amount being charged | SumUp handles the transaction; booking details and answers stay in Chobble Tickets |
       | **Webhook destinations** (if configured) | Booking fields selected by the webhook payload, including contact and address details | The organiser connects another system to booking notifications |
       | **SMS and address lookup providers** (if configured) | Phone numbers and message content, or a postcode used for lookup | The organiser enables SMS or postcode lookup |
       | **Chobble managed hosting** | Encrypted records at rest; the application processes decrypted fields when an authorised organiser views them | Chobble runs the hosting but does not use attendee data for advertising or other event marketing |
@@ -136,10 +137,22 @@ blocks:
       ## What Stripe, Square, and SumUp can see
 
       If you charge for tickets, the payment processor
-      ([Stripe](/features/stripe-and-square/) or Square) handles the
-      transaction. They see the payment card details and checkout information.
-      Stripe and Square metadata may also include the name, email, phone,
-      address and special instructions needed to reconcile the booking.
+      ([Stripe](/features/stripe-and-square/), Square or SumUp) handles the
+      card transaction and sees the card details and amount charged. Stripe
+      also receives the buyer's email address when a listing collects it, and
+      Square receives the email address and optional phone number to pre-fill
+      its checkout page.
+
+      Full booking details (such as postal address, special instructions and
+      custom question answers) do not travel in Stripe or Square metadata.
+      Chobble Tickets seals the order in its own database and puts only a
+      signed bundle token and the first listing ID into provider metadata.
+
+      When payment finishes, Chobble Tickets removes the personal details from
+      the sealed checkout record straight away. Unpaid sealed checkouts are
+      deleted after 5 days for Stripe and kept for up to 183 days for Square,
+      matching the window in which a Square payment link can still accept
+      payment.
 
       If you run free events, no payment processor is involved. Combined
       with not collecting emails and leaving optional integrations disabled,

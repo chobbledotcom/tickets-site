@@ -53,7 +53,7 @@ feature_table:
     shared:
       - "Online ticket sales with card payment"
       - "QR code scanning at the door"
-      - "Offline scanning when the connection drops"
+      - "Offline scanning (DICE in its staff app; Chobble Tickets via opt-in browser offline mode)"
       - "Email confirmation to the buyer"
       - "Event capacity limits"
       - "Refund processing"
@@ -264,9 +264,9 @@ blocks:
       Chobble Tickets emails a booking link and QR code. The link opens in a web
       browser, and the attendee can save the ticket to Apple Wallet or Google
       Wallet. No account or app is needed. Door staff
-      [scan the code from a browser](/features/qr-code-check-ins/), and each
-      scanner page keeps a 12-hour list of the door's tickets so scanning
-      continues when the connection drops.
+      [scan the code from a browser](/features/qr-code-check-ins/), and staff
+      can turn on offline mode while online to keep a 12-hour list of the
+      door's tickets so scanning continues without signal.
   - type: markdown
     content: |
       ## Feature comparison

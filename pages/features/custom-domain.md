@@ -29,7 +29,7 @@ blocks:
       ## Start with a free address
 
       A hosted site can register a free address ending in `.tix.chobble.net`
-      from its advanced settings. You choose the first part, using lowercase
+      from its Domains settings page. You choose the first part, using lowercase
       letters, numbers and hyphens, and it works straight away with no DNS
       changes. Once registered, the name cannot be changed, so choose it with
       care.
@@ -39,8 +39,8 @@ blocks:
       You need a domain name bought from a domain seller, which is a separate
       cost from Chobble's price.
 
-      1. Type your domain name into the custom domain section of the advanced
-         settings and save it.
+      1. Type your domain name into the custom domain section of the Domains
+         settings page and save it.
       2. The page shows a CNAME record, a one-line DNS setting that sends
          visitors from your domain to your ticket site. Add it at the company
          that manages your domain's DNS, which is usually the seller.

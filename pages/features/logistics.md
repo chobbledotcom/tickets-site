@@ -67,10 +67,10 @@ blocks:
 
       ## Change what a day says
 
-      The owner can change each day's heading and body in advanced settings.
-      The two boxes take Liquid, the template language the email templates
-      use, and the settings page lists the day and booking values they accept.
-      A blank box puts the built-in wording back.
+      The owner can change each day's heading and body from the Logistics run
+      sheet template page. The two boxes take Liquid, the template language the
+      email templates use, and the page lists the day and booking values they
+      accept. A blank box puts the built-in wording back.
 
       A template the site cannot read is refused before it is saved, and the
       refusal names the box to fix. The run sheet carries a small Edit

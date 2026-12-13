@@ -327,7 +327,7 @@ blocks:
       - [Chobble Tickets features](/features/)
       - [Chobble Tickets pricing](/pricing/) - hosting, discounts, processing, and self-hosting costs
       - [Chobble Tickets source repository](https://github.com/chobbledotcom/tickets) - current features and stated AGPLv3 terms
-      - [Chobble Tickets recovery-account source](https://github.com/chobbledotcom/tickets/blob/main/src/features/admin/settings-superuser.ts) - optional recovery owner implementation
+      - [Chobble Tickets recovery-account source](https://github.com/chobbledotcom/tickets/blob/main/src/features/admin/settings/superuser.ts) - optional recovery owner implementation
       - [Chobble CIC at Companies House](https://find-and-update.company-information.service.gov.uk/company/17050113)
   - type: cta
     button:

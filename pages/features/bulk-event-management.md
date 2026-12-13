@@ -17,8 +17,8 @@ blocks:
     content: |
       ## Listing defaults
 
-      The listing defaults page holds seven settings: bookable days, minimum
-      days' notice, maximum days ahead, whether a listing needs
+      The listing defaults page holds seven shared listing settings: bookable
+      days, minimum days' notice, maximum days ahead, whether a listing needs
       [delivery and collection details](/features/logistics/), a [webhook
       address](/features/webhooks/), a [thank-you
       address](/features/custom-redirects/) and whether the listing is hidden.
@@ -29,6 +29,10 @@ blocks:
       defaults page. Change a default and every listing using defaults
       changes with it, while a listing with the switch off keeps its own
       values.
+
+      The same page sets site-wide fallback button text, replacing the default
+      "Book now" or "Buy now" label on public booking buttons. Any individual
+      listing can still override that wording under its own Options section.
 
       ## Example
 
@@ -65,11 +69,11 @@ blocks:
 
       ## Limits
 
-      Defaults cover the seven settings above, not prices or capacity, so
-      those are still set per listing or carried over by duplicating. Bulk
-      status changes work on a group, so listings outside a group are taken
-      off sale one at a time. The rules for which group actions appear are
-      published as [test
+      Defaults cover the seven listing settings and fallback button text above,
+      not prices or capacity, so those are still set per listing or carried
+      over by duplicating. Bulk status changes work on a group, so listings
+      outside a group are taken off sale one at a time. The rules for which
+      group actions appear are published as [test
       cases](https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/choosing-a-bulk-action-for-a-group.feature).
   - type: cta
     button:

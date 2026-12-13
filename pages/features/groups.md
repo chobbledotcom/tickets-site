@@ -51,9 +51,10 @@ blocks:
       the [maximum per purchase](/features/registration-deadlines/) caps
       what one order can take. One payment covers the whole group.
 
-      On a booking that spans several events, buyers answer each [custom
-      question](/features/custom-questions/) once per order rather than
-      once per listing.
+      On a booking that spans several events, each [custom
+      question](/features/custom-questions/) asks once per order by default,
+      while free-text questions can also be set to ask once per listing or once
+      per item.
 
       ## Tiered ticket types with shared capacity
 
@@ -108,10 +109,12 @@ blocks:
 
       ## Organisation
 
-      Groups help you keep your admin tidy too. The admin listings and
-      attendees pages can be filtered to one group, and a CSV download from
-      a filtered page holds only that group's rows. Each group also gets its
-      own public page listing all its events.
+      Groups help you keep your admin tidy too. Settings can switch the
+      dashboard between the listings table and a Group cards view, and
+      listings can be dragged into order (or moved with arrows). The admin
+      listings and attendees pages filter to one group, a CSV download from a
+      filtered page holds only that group's rows, and groups or packages can
+      be assigned to public categories alongside their own group pages.
 
       See the [API documentation](https://chobbledotcom.github.io/tickets/doc.ts/index.html)
       for details on event grouping and availability management.

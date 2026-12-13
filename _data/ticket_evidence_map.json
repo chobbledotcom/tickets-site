@@ -242,7 +242,7 @@
       "galleryCaption": "Manual check-in for someone whose ticket cannot be scanned.",
       "legacyDestinationPath": "images/screenshots/qr-code-check-in.png",
       "page": "pages/features/qr-code-check-ins.md",
-      "reviewed": "becf2601f6dfb228e599228db7ed13c97bc8f6583a94f0072a4ccc5592c77c6d",
+      "reviewed": "0ba7d822f0b35f1fb7d5de570eb51c8b906ba65e2dfd97c93d4ea8209c8ee92b",
       "socialBody": "Scan a booking QR code with a phone camera, or pick the person from the list of those still to arrive when a camera cannot be used.",
       "socialHeading": "Check bookings with a phone",
       "socialKey": "qr-code-check-ins"
@@ -268,7 +268,7 @@
       "galleryCaption": "A record that opened and kept its counts after its encrypted note could not be read.",
       "legacyDestinationPath": "images/screenshots/record-repaired.png",
       "page": "pages/features/encrypted.md",
-      "reviewed": "18e3df4b495c290871b36fafeef4c37c080797443045d6b7a8b51702b895a2af",
+      "reviewed": "8e3f308c84f371131f5abc04036d9dfaf40c90bbcdb163e0133a2cbab87d4ce4",
       "socialBody": "If an encrypted note cannot be read, the record still opens and still shows what was counted, and saving over it gives a working record back.",
       "socialHeading": "Repair an unreadable note",
       "socialKey": "record-repaired"

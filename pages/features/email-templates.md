@@ -17,9 +17,9 @@ blocks:
     content: |
       ## Where to edit them
 
-      The templates sit in the advanced settings of your site. Each form lists
-      the placeholders it accepts underneath. Clearing a field puts back the
-      built-in wording.
+      The templates sit on the Emails settings page, under separate
+      confirmation and admin tabs. Each form lists the placeholders it accepts
+      underneath. Clearing a field puts back the built-in wording.
     figure_src: /images/screenshots/confirmation-email-template-editor.png
     figure_alt: Confirmation email template editor with a workshop booking subject and HTML and plain text messages using attendee and ticket variables
     figure_caption: Edit the subject, HTML message and plain text message from one settings form.

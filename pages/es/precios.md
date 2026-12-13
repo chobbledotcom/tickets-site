@@ -43,8 +43,8 @@ blocks:
         name: Alojamiento mensual, £5
         description: Una web de venta de entradas alojada durante un mes. El pago mensual se puede cancelar sin penalización.
       - icon: hugeicons:discount
-        name: Alojamiento anual reducido, £25
-        description: Las entidades benéficas, los grupos comunitarios, los artistas y los músicos tienen un 50% de descuento en el alojamiento anual. El descuento no se aplica al pago mensual.
+        name: Alojamiento reducido, £25/año o £2.50/mes
+        description: Las entidades benéficas, los grupos comunitarios, los artistas y los músicos pagan la mitad en ambos periodos de facturación, £25 al año o £2.50 al mes.
       - icon: hugeicons:source-code
         name: Autoalojamiento, sin licencia para Chobble
         description: Chobble no cobra licencia por el software bajo la AGPL-3.0-only. Usted contrata y paga la infraestructura, la instalación, las actualizaciones y el soporte.
@@ -62,7 +62,7 @@ blocks:
 
       El pago crea una web propia y envía por correo el enlace de configuración. La web tiene su propia base de datos, su propia clave de cifrado y su propia dirección alojada.
 
-      El alojamiento gestionado incluye las actualizaciones del software, las herramientas de copia y restauración, una web pública de reservas, dominios propios, conexiones para que otros programas consulten sus datos y reciban avisos automáticos de cada reserva, y todas las funciones actuales. Chobble no cobra aparte por las cuentas de equipo, los informes o las integraciones.
+      El alojamiento gestionado incluye las actualizaciones del software, las herramientas de copia y restauración, una web pública de reservas con protección antispam de Botpoison en el formulario de contacto, dominios propios, conexiones para que otros programas consulten sus datos y reciban avisos automáticos de cada reserva, y todas las funciones actuales. Chobble no cobra aparte por las cuentas de equipo, los informes o las integraciones.
     figure_src: /images/screenshots/examples-skip-hire-home.png
     figure_alt: La página de inicio del sitio de demostración Chobble Skip Hire
     figure_caption: Chobble Skip Hire, un sitio de demostración en el tipo de dirección alojada con la que empieza cada sitio nuevo.

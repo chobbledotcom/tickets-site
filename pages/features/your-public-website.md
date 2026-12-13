@@ -1,7 +1,7 @@
 ---
 title: Your Event Listings Website - Chobble Tickets
 meta_title: Your Event Listings Website - Chobble Tickets
-meta_description: Publish a public website with your event listings, news, content pages and an optional contact page, or switch it off and use direct booking links.
+meta_description: Publish a public website with your event listings, nested categories, image cards, news, content pages, customer reviews and an optional contact page.
 permalink: /features/your-public-website/
 ticket_evidence_capture: page-anybody-can-read
 eleventyNavigation:
@@ -13,7 +13,7 @@ blocks:
     content: |-
       # Your public website
 
-      A Chobble Tickets site can provide a homepage, your event listings, news, content pages and an optional contact page. If you already have a website, you can switch the public site off and share booking links directly.
+      A Chobble Tickets site can provide a homepage, event listings, nested categories, news, content pages, customer reviews and an optional contact page. If you already have a website, you can switch the public site off and share booking links directly.
   - type: split-image
     content: |
       ## Pages you write, alongside the listings
@@ -66,12 +66,42 @@ blocks:
       each page can be passed on, printed as a code, or placed inside
       another website with the [embeddable widget](/features/embeddable-widget/).
 
+      ## Categories and image listing mode
+
+      Turning on the optional Categories feature in settings lets you group
+      listings and groups into nested, ordered category pages. Under Site
+      Listings settings, you choose how categories appear in the public menu:
+      the Listings link alone, the Listings link with a category sub-menu,
+      top-level categories replacing the Listings page, or hidden from the
+      menu while still reachable by direct link.
+
+      On the same screen, Listing mode switches your catalogue between text
+      descriptions and image cards. In image mode, each listing, group or
+      package card displays the first picture from its Images tab, falling
+      back to the site header image when none is attached.
+
+      ## Customer reviews
+
+      Customer reviews are switched off until you enable them under Site
+      Reviews. Once enabled, the site publishes a Reviews page and shows
+      linked reviews on listings, categories, news posts and content pages.
+
+      Organisers add and edit reviews in the admin panel or through the
+      [admin API](/features/admin-api/). The open source repository also
+      includes command-line import scripts for bringing in existing reviews
+      from Google, Facebook and Etsy.
+
       ## Contact form
 
-      The contact page appears when it has contact content or an enabled form.
-      The form can be switched on or off from the admin panel. Spam protection is available through
-      Botpoison, a service that makes each sender's browser solve a small
-      computational puzzle before the form submits.
+      The contact page appears when it has contact content or an enabled form,
+      and the form can be switched on or off from the admin panel. On Chobble's
+      managed hosting, [Botpoison](https://botpoison.com) spam protection is
+      included and already configured, making each sender's browser solve a
+      small computational puzzle before the form submits.
+
+      A self-hosted site runs the contact form without spam checks until its
+      operator adds `BOTPOISON_PUBLIC_KEY` and `BOTPOISON_SECRET_KEY` in the
+      environment secrets.
 
       ## Or switch it all off
 

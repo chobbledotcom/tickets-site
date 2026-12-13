@@ -47,7 +47,9 @@ blocks:
 
       When a buyer returns from the payment provider before confirmation
       has arrived, they see a waiting page with a Check again button
-      instead of an error.
+      instead of an error. For Stripe delayed payment methods that settle
+      after checkout, Chobble Tickets records the order once payment
+      succeeds.
 
       ## Square needs an email address
 

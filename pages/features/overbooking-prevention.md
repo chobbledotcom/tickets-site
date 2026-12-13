@@ -63,12 +63,12 @@ blocks:
 
       ## The checkout window
 
-      An unpaid checkout stops taking payment after one hour. This stops a
-      stale link from paying an old price against changed stock. Someone
-      who starts again gets a fresh checkout, and the price and
-      availability are derived from current data. The window reserves
-      nothing: capacity is still checked when payment confirmation
-      arrives.
+      An unpaid Stripe or Square checkout stops taking payment after one hour
+      by default, while a SumUp checkout closes after 30 minutes. This stops a
+      stale link from paying an old price against changed stock. Someone who
+      starts again gets a fresh checkout, and the price and availability are
+      derived from current data. The window reserves nothing: capacity is
+      still checked when payment confirmation arrives.
 
       ## Per-date capacity
 

@@ -1,7 +1,7 @@
 ---
 title: Custom Questions - Chobble Tickets
 meta_title: Custom Registration Form Questions | Chobble Tickets
-meta_description: Add multiple-choice or free-text questions to your events and collect answers at checkout, with answers shown throughout the admin interface.
+meta_description: Add multiple-choice or free-text questions asked per order, per listing or per item at checkout, with answers across admin views and CSV exports.
 permalink: /features/custom-questions/
 eleventyNavigation:
   key: Custom Questions
@@ -12,7 +12,7 @@ blocks:
     content: |-
       # Custom questions
 
-      Booking questions ask each customer for the details a listing needs, such as a meal choice, a T-shirt size or allergy information. A question can offer a fixed set of answers or a box for the customer's own words, and the booking cannot finish until it is answered.
+      Booking questions ask each customer for the details a listing needs, such as a meal choice, a T-shirt size or allergy information. A question can offer a fixed set of answers or a box for the customer's own words, and free-text questions can ask once per order, once per listing or once per item.
   - type: split-image
     content: |
       ## Collect what you need to know
@@ -23,10 +23,9 @@ blocks:
 
       Admins create questions with a set of answer options (for
       multiple-choice) or a text field (for free-text answers), then assign
-      them to one or more events. For multi-event group bookings, questions
-      are automatically deduplicated so attendees only answer each question
-      once, even if the same question is assigned to multiple events in the
-       group.
+      them to one or more events. Order-level questions are deduplicated across
+      a multi-event group booking so buyers answer them once, while free-text
+      questions can instead ask once per listing or once per item.
 
       All questions are required, keeping your data complete and consistent.
     figure_src: /images/screenshots/custom-questions-checkout.png
@@ -46,9 +45,35 @@ blocks:
         does not fit into a fixed list.
 
       A question cannot be switched between types once it has answers, so
-      the data stays consistent. If you no longer want to offer a
+      the data stays consistent. If you want to stop offering a
       multiple-choice option, you can deactivate it instead of deleting it,
       which keeps historic answers valid.
+
+      ## One per order, one per listing, or one per item
+
+      When creating a free-text question, you choose how often it asks:
+
+      - **One per order** - asked once for the whole checkout, even if the
+        buyer books several listings or multiple tickets in one order.
+      - **One per listing** - asked once under each assigned listing in a
+        multi-listing order, so a parent booking two different workshops can
+        name which child attends each one.
+      - **One per item** - asked once for each ticket or place booked on a
+        listing, so a buyer purchasing three tickets can enter a name, dietary
+        note or class for each attendee.
+
+      Multiple-choice questions always ask once per order, because a chosen
+      option can change the order price. You cannot change how often a question
+      asks after creating it; create a new question if you need a different
+      level.
+
+      If an organiser later edits a per-listing or per-item answer, or removes
+      a listing from the booking, Chobble Tickets keeps a record of what the
+      buyer originally wrote at checkout. Lowering a booking's quantity keeps
+      answers for the removed items behind a red warning on the customer page
+      and customer lists until you raise the quantity again or explicitly
+      delete them. Question text also accepts Markdown formatting for bold
+      text, links, lists or multi-paragraph instructions.
   - type: markdown
     content: |
       ## Answers that affect the price
@@ -98,11 +123,14 @@ blocks:
       ## Limits
 
       Every question on a listing must be answered, so there are no optional
-      questions. Answers are not included in [webhook](/features/webhooks/)
-      messages, so another system that needs them has to read the attendee
-      list through the [admin API](/features/admin-api/) or a CSV download.
-      Deleting a question asks for its exact text, so it is not deleted by
-      mistake, and this rule is one of the published [booking question test
+      questions. Multiple-choice questions ask once per order rather than per
+      ticket, and a question's answer level cannot be changed once created.
+
+      Answers are not included in [webhook](/features/webhooks/) messages, so
+      another system that needs them reads the attendee list through the
+      [admin API](/features/admin-api/) or a CSV download. Deleting a question
+      asks for its exact text, so it is not deleted by mistake, and these rules
+      are published as [booking question test
       cases](https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/asking-buyers-a-question.feature).
 
   - type: cta

@@ -90,8 +90,8 @@ blocks:
       start of each session and discards it when the session ends.
 
       Chobble staff do not receive the passwords for organiser-created
-      accounts as part of managed hosting. Owners, managers, and
-      logistics agents have their own credentials and key material.
+      accounts as part of managed hosting. Owners, managers, logistics agents,
+      and door scanners have their own credentials and key material.
       [Content-only editors](/features/editors/) receive no attendee
       data key and cannot decrypt bookings.
 
@@ -132,8 +132,8 @@ blocks:
       - [NIST SP 800-38D](https://csrc.nist.gov/pubs/sp/800/38/d/final) - AES-GCM specification
       - [RFC 7518 §4.3](https://datatracker.ietf.org/doc/html/rfc7518#section-4.3) - RSA-OAEP key wrapping
       - [Chobble Tickets cryptography source](https://chobbledotcom.github.io/tickets/docs/crypto.ts)
-      - [Chobble Tickets recovery owner source](https://github.com/chobbledotcom/tickets/blob/main/src/features/admin/settings-superuser.ts)
-      - [Chobble Tickets attendee schema](https://github.com/chobbledotcom/tickets/blob/main/src/shared/db/migrations/schema/tables-attendees.ts#L71-L107)
+      - [Chobble Tickets recovery owner source](https://github.com/chobbledotcom/tickets/blob/main/src/features/admin/settings/superuser.ts)
+      - [Chobble Tickets attendee schema](https://github.com/chobbledotcom/tickets/blob/main/src/shared/db/migrations/schema/tables-attendees.ts#L63-L107)
 
       ## Algorithms in detail
 

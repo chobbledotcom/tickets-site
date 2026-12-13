@@ -30,10 +30,13 @@ blocks:
       so a three-course option costs more than a buffet option without a
       separate ticket type.
 
-      Each booking records one set of answers. To collect a meal choice
-      for every guest, set the
+      Free-text questions can be set to ask once per item, so someone booking
+      multiple tickets can enter each guest's name, leaving year or dietary
+      needs in one order. Multiple-choice questions (including price-linked
+      menu choices) ask once per order, so if every guest needs their own
+      multiple-choice menu pick, set the
       [purchase limit](/features/registration-deadlines/) to one place per
-      booking, so each guest books their own place.
+      booking.
 
       A [registration deadline](/features/registration-deadlines/) closes
       bookings when the caterer needs final numbers, and answers export as

@@ -22,8 +22,9 @@ blocks:
       Email, Phone, Address, Special Instructions, Quantity, Registered, Price
       Paid, Transaction ID, Checked In, Ticket Token and Ticket URL. Each
       [booking question](/features/custom-questions/) adds a column headed
-      with the question's text, so a question worded "Child's class" gives a
-      column with that heading.
+      with the question's text, including per-listing and per-item free-text
+      answers, so a question worded "Child's class" gives a column with that
+      heading.
 
       A listing with a date or location adds Listing Date and Listing Location
       columns. A [daily listing](/features/daily-events/) adds a Date column

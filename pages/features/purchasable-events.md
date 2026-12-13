@@ -59,8 +59,10 @@ blocks:
       [ledger](/features/ledger/).
 
       Owners and managers see every subscriber on one page, with the charge,
-      the tax in each charge and the status. An owner can cancel a
-      subscription there, which stops every later payment and refunds
+      the tax in each charge and the status reported by Stripe. Owners also
+      see each subscriber's payment count, net total after refunds and latest
+      payment date (linking through to those rows in the ledger), and can
+      cancel a subscription there, which stops every later payment and refunds
       nothing.
 
       ## Example
@@ -72,10 +74,12 @@ blocks:
 
       ## What changes with No check-in
 
-      The booking button reads "Buy now" instead of "Reserve", and the
-      confirmation page says "Your Purchase" rather than "Your Tickets". QR
-      codes, the door scanner and Apple and Google Wallet passes are hidden,
-      and the listing stays out of the calendar and news feeds.
+      The booking button reads "Buy now" instead of "Book now" (unless you set
+      custom button text in [listing defaults](/features/bulk-event-management/)
+      or on the listing), and after purchase buyers see their order rather
+      than an entry ticket. QR codes, the door scanner and Apple and Google
+      Wallet passes are hidden, and the listing stays out of the calendar and
+      news feeds.
 
       Payment, capacity, [booking questions](/features/custom-questions/),
       confirmation emails, refunds and [CSV export](/features/csv-export/)

@@ -48,11 +48,11 @@ blocks:
         name: <a href="/features/email-templates/">Email templates</a>
       - description: Drop an iframe snippet into your website to show events inline, with configurable CSP.
         name: <a href="/features/embeddable-widget/">Embeddable widget</a>
-      - description: Send attendees to a custom URL after booking, perfect for thank-you pages or post-purchase instructions.
+      - description: Set post-booking thank-you pages per listing and add permanent 301 redirects when old paths move.
         name: <a href="/features/custom-redirects/">Custom redirects</a>
-      - description: Upload listing and group images with alt text, thumbnails and automatic WebP conversion.
+      - description: Reuse uploaded pictures across listings, groups, pages and stock with alt text, thumbnails and automatic WebP resizing.
         name: <a href="/features/images/">Images</a>
-      - description: Use the included homepage, listing pages, news posts, contact page, content pages and custom CSS.
+      - description: Run a full site with homepage, category menus, image listing cards, news, optional customer reviews, content pages and custom CSS.
         name: <a href="/features/your-public-website/">Public booking website</a>
       - description: Keep a page at its address while the menus stop offering it, so a link can exist without advertising itself.
         name: <a href="/features/hidden-pages/">Hidden pages</a>

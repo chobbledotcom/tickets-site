@@ -19,11 +19,12 @@ blocks:
       ## Build what you need
 
       The public API is switched off until the owner turns it on in the
-      advanced settings. Once on, it answers five kinds of request without a
-      key: the list of listings, one listing, the dates with places left on
-      a listing, a package, and a booking for a listing or package. Requests
-      and answers are in JSON, a plain-text data format most programming
-      languages read.
+      advanced settings. Once on, it answers requests without a key for the
+      list of listings, one listing, the dates with places left on a listing,
+      a package, a booking for a listing or package, and (when Categories is
+      enabled) the list of categories or a single category with its listings.
+      Requests and answers are in JSON, a plain-text data format most
+      programming languages read.
 
       This means you can build your own event listing page on your existing
       website, create a custom booking flow, or pull event data into any system
@@ -52,11 +53,12 @@ blocks:
     content: |
       ## What the admin API can do
 
-      The [admin API](/features/admin-api/) lists, creates, changes and
-      removes listings, groups, holidays, listing options, booking questions
-      and their answers, attendee statuses, images and site pages. It takes
+      The [admin API](/features/admin-api/) manages listings, categories,
+      groups, holidays, attributes and options, booking questions and answers,
+      attendee statuses, images, site pages, customer reviews, permanent
+      redirects, external source links and warehouse stock. It also takes
       listings off sale and back on, reads a listing's attendees, and creates
-      and updates bookings.
+      or updates bookings.
 
       ## Example
 
