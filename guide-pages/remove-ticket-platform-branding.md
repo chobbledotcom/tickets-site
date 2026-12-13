@@ -68,6 +68,7 @@ blocks:
       | Provider | Cost of removing branding | Qualification |
       |---|---|---|
       | [Ticket Tailor](/compared-to/ticket-tailor/) | £39/month White Label add-on, which includes custom-domain support. A custom domain alone costs £7/month. | The add-on is charged on top of the per-ticket charge for paid tickets. |
+      | [Eventcube](/compared-to/eventcube/) | Eventcube Pro at $149/month monthly or $119/month billed annually (about £1,102/year before VAT) removes Eventcube branding and adds a custom domain and SSL. | Charged on top of a 5% transaction fee and Stripe processing; custom domains require a subdomain pointed by CNAME. |
       | [tickts](/compared-to/tickts/) | The Pro plan at £69/month or £690/year removes tickts branding and adds white-label subdomains. | The pricing page lists a tickts.co.uk subdomain, while the white-label page describes pointing an organiser-owned domain by CNAME. Confirm before purchase. |
       | [Hi.Events](/compared-to/hi-events/) | Free self-hosting requires a visible "Powered by Hi.Events" link. A Single Domain commercial licence costs $499 (about £420) and is perpetual for the covered version. | Multi-tenant licences are quoted separately. Hi.Events Cloud is charged per paid ticket. |
   - type: markdown

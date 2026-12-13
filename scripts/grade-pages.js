@@ -618,7 +618,9 @@ const NO_GO_PATTERNS = [
   [/\bintuitive(ly)?\b/i, "intuitive"],
   [/\bcutting-edge\b/i, "cutting-edge"],
   [/\bbest-in-class\b/i, "best-in-class"],
-  [/\bsolutions?\b/i, "solution"],
+  // Legal company names ("Eventcube Solutions Ltd") carry "Solutions" as part
+  // of a registered entity name, not as the marketing buzzword.
+  [/\bsolutions?\b(?!\s+(?:Ltd|Limited|Inc|LLC|PLC|GmbH)\b)/i, "solution"],
   [/\bstate-of-the-art\b/i, "state-of-the-art"],
   [/\bsecond to none\b/i, "second to none"],
   [/\bunparalleled\b/i, "unparalleled"],
@@ -2674,10 +2676,12 @@ export {
   countEmphasis,
   detectPageType,
   headingsOf,
+  hitsOf,
   isAllCaps,
   labelsOf,
   markdownToText,
   monthsSince,
+  NO_GO_PATTERNS,
   normaliseUrl,
   pageMarkdown,
   repeatedSentences,

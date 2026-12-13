@@ -12,9 +12,11 @@ import {
   countEmphasis,
   detectPageType,
   headingsOf,
+  hitsOf,
   isAllCaps,
   markdownToText,
   monthsSince,
+  NO_GO_PATTERNS,
   pageMarkdown,
   repeatedSentences,
   splitFrontmatter,
@@ -281,5 +283,14 @@ describe("AI cliché checks", () => {
     expect(checkRepeatedSentences({ repeated: repeatedSentences(text) })[0]).toBe(
       "WARN",
     );
+  });
+
+  test("flags 'solution' as a buzzword but allows registered company names", () => {
+    expect(hitsOf(NO_GO_PATTERNS, "A white-label ticketing solution.")).toContain(
+      "solution",
+    );
+    expect(
+      hitsOf(NO_GO_PATTERNS, "Eventcube is operated by Eventcube Solutions Ltd."),
+    ).not.toContain("solution");
   });
 });

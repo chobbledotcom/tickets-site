@@ -51,6 +51,7 @@ blocks:
       | **Chobble Tickets** | Chobble CIC, community interest company number 17050113 | Prestwich, Manchester |
       | [Dandelion](/compared-to/dandelion/) | Symbiota Ltd, company 09603539, a company limited by guarantee | United Kingdom |
       | [DigiTickets](/compared-to/digitickets/) | Digital Ticketing Systems Ltd, [company 07044584](https://find-and-update.company-information.service.gov.uk/company/07044584) | Exeter |
+      | [Eventcube](/compared-to/eventcube/) | Eventcube Solutions Ltd, [company 08939283](https://find-and-update.company-information.service.gov.uk/company/08939283) | London |
       | [Eventim Light](/compared-to/eventim-light/) | Operated in the UK by EVENTIM UK Ltd; its parent, CTS EVENTIM, is in Bremen, Germany | United Kingdom |
       | [PTA Events](/compared-to/pta-events/) | PTA Events Limited, [company 09404586](https://find-and-update.company-information.service.gov.uk/company/09404586) | Bedford |
       | [Resident Advisor](/compared-to/resident-advisor/) | Started in Australia, now based in London and self-described as independent | London |
@@ -76,8 +77,8 @@ blocks:
       2010 without a registered entity recorded here.
 
       Being UK based says nothing about fees, and the charge is not applied the
-      same way by each provider. BookitBee, Fatsoma, FIXR, Ticket Monkey,
-      Ticket Tailor and TryBooking charge for each paid ticket. Seaty, PTA
+      same way by each provider. BookitBee, Eventcube, Fatsoma, FIXR, Ticket
+      Monkey, Ticket Tailor and TryBooking charge for each paid ticket. Seaty, PTA
       Events and Ticketebo charge a percentage
       of each transaction, so a buyer taking four tickets in one order is
       charged once. DigiTickets publishes no rates and quotes each client a

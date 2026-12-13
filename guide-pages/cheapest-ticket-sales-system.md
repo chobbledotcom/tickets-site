@@ -225,9 +225,9 @@ blocks:
       ## Providers that charge a fixed amount a year
 
       These providers charge a subscription or licence for the year, with
-      payment processing separate at the organiser's own rate. Wix Events and
-      Cheddar Up are the exceptions, charging a subscription and a share of
-      each sale, so their rows carry the per-sale charge as well.
+      payment processing separate at the organiser's own rate. Wix Events,
+      Cheddar Up and Eventcube Pro are the exceptions, charging a subscription
+      and a share of each sale, so their rows carry the per-sale charge as well.
 
       | Option | Beyond processing | What makes up the cost |
       |---|---|---|
@@ -243,6 +243,7 @@ blocks:
       | [SmartGig](/compared-to/smartgig/) | £800 or more | £800 a year for the ticketing module. Its published prices list no fee per ticket, and no reviewed source states that none applies, so this figure assumes none and is a floor. |
       | [Tessera Tickets](/compared-to/tessera-tickets/) | £1,200 + website hosting | About £1,200 a year for up to 10,000 tickets. WordPress hosting for the public site is a separate £1,440 to £3,840 a year. |
       | [Cheddar Up](/compared-to/cheddar-up/) | £1,523, processing included | About £335 a year for the plan that includes ticketing, plus 3.59% + 47p a transaction. The per-transaction fee includes Stripe's processing. |
+      | [Eventcube](/compared-to/eventcube/) (Pro) | £2,102 | About £1,102 a year billed annually ($119/month) excluding VAT for custom domains, branding removal and API access, plus 5% of ticket sales (£1,000 at this volume), on top of Stripe processing. |
 
       A fixed price is not automatically a low one, and it is not automatically
       independent of volume. Resova counts bookings each month and Tessera
@@ -271,6 +272,7 @@ blocks:
       | [TryBooking](/compared-to/trybooking/) (own Stripe) | £750 | 75p a ticket including VAT, paid on top of your own Stripe processing. |
       | [QRTicket](/compared-to/qrticket/) | £770 | About 77p a ticket, paid through PayPal, whose processing rate is higher than Stripe's. The buyer pays by default. |
       | [Revel](/compared-to/revel/) hosted | £1,030 | 3% + about 43p a ticket. |
+      | [Eventcube](/compared-to/eventcube/) (Starter) | £1,200 | 5% + 20p a ticket excluding VAT, paid on top of your own Stripe processing. |
       | [PromoTix](/compared-to/promotix/) | £1,890 | 3.5% + £1.19 a ticket on the free plan, charged to the attendee unless the organiser absorbs it. The Professional plan removes the fee for an unpublished annual subscription. |
       | [Fatsoma](/compared-to/fatsoma/) | £2,000 | 10% a ticket, minimum £1. |
 
@@ -307,8 +309,8 @@ blocks:
     content: |
       ## What these figures leave out
 
-      VAT is the largest omission. Ticketpass, Humanitix, FIXR and
-      TicketSource all quote rates that exclude it, so a VAT-registered
+      VAT is the largest omission. Ticketpass, Humanitix, FIXR, TicketSource
+      and Eventcube all quote rates that exclude it, so a VAT-registered
       organiser reclaims it and everyone else pays 20% more than the figure
       shown.
 

@@ -97,6 +97,22 @@ blocks:
       BookitBee charges a percentage booking fee on each paid ticket. Its
       pricing and data practices are set out on its comparison page.
 
+      ### Eventcube
+
+      [Eventcube](/compared-to/eventcube/) is operated by Eventcube Solutions
+      Ltd in London and announced Certified B Corporation status in September
+      2026 with a B Impact Score of 86.2. Companies House lists two active
+      directors as persons with significant control, each holding more than 25%
+      and up to 50% of shares.
+
+      For accounts created on or after 17 November 2026, Starter charges 5% +
+      20p per paid ticket excluding VAT on top of Stripe processing, and Pro
+      charges $149/month ($119/month billed annually) plus 5% to unlock custom
+      domains, branding removal and API access. Eventcube runs no consumer
+      marketplace and its features page states it never re-markets collected
+      data, though Section 12 of its terms names Eventcube as data controller
+      and the organiser as processor.
+
       ### Ticket Tailor
 
       [Ticket Tailor](/compared-to/ticket-tailor/) is independently owned and

@@ -34,7 +34,7 @@ blocks:
       ## Who wrote the reviews
 
       Chobble, the community interest company that runs Chobble Tickets,
-      reviewed all 60 platforms from their own published pricing pages,
+      reviewed all 61 platforms from their own published pricing pages,
       documentation and terms. The reviews were last checked between 25 July
       and 13 December 2026, and each comparison page gives its own date.
 
@@ -60,7 +60,7 @@ blocks:
 
       ## Download the dataset
 
-      The full table of 60 reviewed platforms and Chobble Tickets is published
+      The full table of 61 reviewed platforms and Chobble Tickets is published
       under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) as
       [JSON](/data/ticketing-providers.json) and
       [CSV](/data/ticketing-providers.csv), including every recorded attribute,

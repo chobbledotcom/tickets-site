@@ -73,6 +73,8 @@ blocks:
         name: <a href="/compared-to/event-schedule/">Event Schedule alternative</a>
       - description: A large ticketing marketplace. Compare fees, discovery, organiser tools and attendee marketing.
         name: <a href="/compared-to/eventbrite/">Eventbrite alternative</a>
+      - description: A London white-label ticketing platform and Certified B Corp charging 5% + 20p per paid ticket on Starter, or $119/month annually + 5% on Pro. Compare fees, Pro paywalls, data control and self-hosting.
+        name: <a href="/compared-to/eventcube/">Eventcube alternative</a>
       - description: A Czech conference and event app with RSVP registration and attendee engagement, priced per event and per annual subscription. Compare an event app with a flat-rate ticketing platform.
         name: <a href="/compared-to/eventee/">Eventee alternative</a>
       - description: The self-service platform from CTS EVENTIM. Compare its per-sale fees and data handling.

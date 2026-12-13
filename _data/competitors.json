@@ -528,5 +528,25 @@
     "payment_processing_fixed": 0.2,
     "fee_vat": "inclusive",
     "fee_note": "TryBooking UK 'You handle payments' option (connected Stripe account): 75p ticket fee per paid ticket, VAT included, plus Stripe's own processing fees (1.5% + 20p for standard UK cards) charged directly by Stripe. Ticket money goes straight to the organiser's Stripe account from the first sale. Stripe processing fees cannot be passed on through TryBooking's fee settings, and PayPal is not available on this option. Free events carry no fee. Chobble Tickets: £50/year or £5/month flat (£25/year or £2.50/month for charities, community groups, artists and musicians) + Stripe, Square or SumUp processing (1.5% + 20p). Source: trybooking.com/uk/pricing and learn.trybooking.com (checked 13 December 2026)."
+  },
+  "eventcube": {
+    "name": "Eventcube (Starter)",
+    "annual_cost": 0,
+    "per_ticket_fee_percent": 5,
+    "per_ticket_fee_fixed": 0.2,
+    "payment_processing_percent": 1.5,
+    "payment_processing_fixed": 0.2,
+    "fee_vat": "exclusive",
+    "fee_note": "Eventcube Starter (accounts created on or after 17 November 2026): £0 monthly subscription + 5% of the transaction total + £0.20 ($0.25) per paid ticket, excluding VAT for UK companies, plus Stripe processing (1.5% + 20p for standard UK cards) paid directly to Stripe. A default 10% booking fee is applied unless customised or set to zero; Eventcube's 5% applies to the ticket price plus booking fee. Free tickets carry no fee subject to Eventcube's Fair Usage Policy (2,000 free tickets and 10 events a month when free tickets exceed 50% of sales). Chobble Tickets: £50/year or £5/month flat (£25/year or £2.50/month for charities, community groups, artists and musicians) + Stripe, Square or SumUp processing (1.5% + 20p). Source: eventcube.io/pricing and help.eventcube.io (checked 13 December 2026)."
+  },
+  "eventcube_pro": {
+    "name": "Eventcube (Pro)",
+    "annual_cost": 1102,
+    "per_ticket_fee_percent": 5,
+    "per_ticket_fee_fixed": 0,
+    "payment_processing_percent": 1.5,
+    "payment_processing_fixed": 0.2,
+    "fee_vat": "exclusive",
+    "fee_note": "Eventcube Pro (accounts created on or after 17 November 2026): $119/month billed annually ($1,428/year, about £1,102/year at the 11 December 2026 ECB rate of £0.77177/USD, or $149/month billed monthly) + 5% of the transaction total with no per-ticket fee, excluding VAT for UK companies, plus Stripe processing (1.5% + 20p for standard UK cards). Pro unlocks custom domains, branding removal, Checkout Forms, Visual Editor emails, Zapier and Storefront API access (Create Order API requires Enterprise). Legacy accounts created before 17 November 2026 remain on $99/month annually ($125/month monthly) + 3%. Chobble Tickets: £50/year or £5/month flat (£25/year or £2.50/month for charities, community groups, artists and musicians) + Stripe, Square or SumUp processing (1.5% + 20p). Source: eventcube.io/pricing and help.eventcube.io (checked 13 December 2026)."
   }
 }
