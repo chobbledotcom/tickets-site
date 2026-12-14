@@ -3,6 +3,7 @@ name: Day-Based Hire Software
 subtitle: What a hire booking system has to do, from stock counts to handover
 meta_title: Day-Based Hire Software Checklist | Chobble Tickets
 meta_description: A checklist for day-based hire software covering date-range stock, duration prices, half-days, deposits, delivery, terms, check-in and data ownership.
+ticket_evidence_capture: hireable-item-form
 guide-category: choosing-hire-software
 order: 3
 blocks:
@@ -33,6 +34,14 @@ blocks:
       | Encrypted customer data | Names and answers are sensitive | Yes, encrypted at rest |
       | Public booking page | Customer books without staff entry | Yes |
       | Open source or data export | You can leave with your data | Yes, both |
+  - type: split-image
+    content: |
+      ## Where to set the hire length
+
+      The [tent hire](/perfect-for/camping-hire/) example uses a fixed length of one day. For a choice of lengths, tick the box below the duration and set the longest hire you offer.
+    figure_src: /images/screenshots/hireable-item-form.png
+    figure_alt: Booking duration set to one day with the option to let visitors choose the number of days unticked
+    figure_caption: 'This tent has a fixed hire length of one day. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
   - type: markdown
     content: |
       ## Test the date range, not just the start date

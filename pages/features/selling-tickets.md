@@ -3,6 +3,7 @@ title: Selling Tickets - Chobble Tickets
 meta_title: Sell Event Tickets Online in the UK | Chobble Tickets
 meta_description: Sell event tickets online from your own site. Payments go to your Stripe, Square or SumUp account, tax is recorded, and Chobble takes no per-ticket fee.
 permalink: /features/selling-tickets/
+ticket_evidence_capture: listing-form
 eleventyNavigation:
   key: Selling Tickets
   parent: Features
@@ -28,7 +29,16 @@ blocks:
       Chobble never holds ticket money. Your payment provider charges its own processing fee, and the [no
       per-ticket fees page](/features/no-per-ticket-fees/) works through what
       that adds up to at 50, 500 and 5,000 tickets a year.
+  - type: split-image
+    content: |
+      ## Selling several events together
 
+      Tick a [group](/features/groups/) on the listing form to put the concert on the festival page. In this example a customer books one place and chooses a T-shirt size. The organiser sees that answer in the concert list download.
+    figure_src: /images/screenshots/listing-form.png
+    figure_alt: Summer Concert listing with the Summer Festival group ticked below the description, date and location
+    figure_caption: 'The organiser has added Summer Concert to the Summer Festival group. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/bookings/book-through-the-site.feature">(src)</a></small>'
+  - type: markdown
+    content: |
       ## Organisers selling tickets this way
 
       [Crumpsall Folk Club](https://tickets.crumpsallfolkclub.co.uk) in

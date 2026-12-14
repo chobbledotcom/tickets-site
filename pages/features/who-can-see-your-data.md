@@ -3,6 +3,7 @@ title: Who Can See Your Attendee Data - Chobble Tickets
 meta_title: Who Can See Your Attendee Data | Chobble Tickets
 meta_description: Which users and configured service providers may receive attendee data through Chobble Tickets, including payments, email, webhooks and hosting.
 permalink: /features/who-can-see-your-data/
+ticket_evidence_capture: attendee-record
 eleventyNavigation:
   key: Who Can See Your Data
   parent: Platform & Integrations
@@ -50,6 +51,14 @@ blocks:
       attendee records remain in the ticketing database and are readable only
       in a keyed administration session, including an optional recovery owner
       if one was enabled.
+  - type: split-image
+    content: |
+      ## Inside a customer record
+
+      The organiser can open a [customer record](/features/manual-attendees/) to see which listing the person booked. Here the organiser entered the booking by hand and left the phone and address fields blank.
+    figure_src: /images/screenshots/attendee-record.png
+    figure_alt: Customer record for Alice Hart showing her email address and a quantity of one for Pottery
+    figure_caption: 'The saved record links Alice Hart to one Pottery booking. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/attendees/adding-a-customer.feature">(src)</a></small>'
   - type: markdown
     content: |
       ## Chobble Tickets (self-hosted)

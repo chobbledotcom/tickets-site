@@ -3,6 +3,7 @@ title: Registration Deadlines - Chobble Tickets
 meta_title: Registration Deadlines - Chobble Tickets
 meta_description: Close bookings at a set date and time for each listing. Orders sent after the deadline are refused, even if the form was filled in before it.
 permalink: /features/registration-deadlines/
+ticket_evidence_capture: public-booking-page
 eleventyNavigation:
   key: Registration Deadlines
   parent: Selling Tickets
@@ -45,19 +46,23 @@ blocks:
       use two rolling limits instead of a single deadline. "Minimum days'
       notice" sets how far ahead a booking must be made, and "Maximum days
       ahead" sets how far into the future customers can book.
-
+  - type: split-image
+    content: |
       ## Tickets per order
 
-      "Max tickets per purchase" sets how many places one order can take. Set
-      it to 4 and the quantity picker stops at 4, or at the number of places
-      left if that is lower. It limits a single order, not a person, so the
-      same customer can place a second order.
+      Set the smallest and largest number of places you sell in one order. On this Pottery page, zero means no selection. The other choices run from three to ten.
 
+      A limit applies to one order, so the same customer can order again. When fewer than three places remain, this listing shows as sold out.
+    figure_src: /images/screenshots/public-booking-page.png
+    figure_alt: Pottery booking page with name and email fields and the quantity set to zero
+    figure_caption: 'The first quantity above zero on this page is three. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/a-listing-can-require-a-minimum-quantity.feature">(src)</a></small>'
+  - type: markdown
+    content: |
       ## Where this is tested
 
-      Each behaviour on this page, including the order sent after closing, is
-      a case in the [published booking-deadline
-      tests](https://github.com/chobbledotcom/tickets/blob/main/specs/bookings/when-booking-closes.feature).
+      The [published booking-deadline
+      tests](https://github.com/chobbledotcom/tickets/blob/main/specs/bookings/when-booking-closes.feature)
+      cover what happens when an order arrives after the deadline.
       Those tests are plain English scenarios, and
       [Chobble Coding Standards](https://coding-standards.chobble.com/techniques/testing/acceptance-specs/)
       explains how scenarios like these become runnable tests.

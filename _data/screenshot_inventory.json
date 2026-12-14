@@ -300,9 +300,104 @@
     "captureId": "record-put-right"
   },
   {
-    "key": "record-repaired",
+    "key": "attendee-form",
     "classification": "linked-evidence",
-    "captureId": "record-repaired"
+    "captureId": "attendee-form"
+  },
+  {
+    "key": "attendee-record",
+    "classification": "linked-evidence",
+    "captureId": "attendee-record"
+  },
+  {
+    "key": "day-pass-form",
+    "classification": "linked-evidence",
+    "captureId": "day-pass-form"
+  },
+  {
+    "key": "day-pass-page",
+    "classification": "linked-evidence",
+    "captureId": "day-pass-page"
+  },
+  {
+    "key": "donation-form",
+    "classification": "linked-evidence",
+    "captureId": "donation-form"
+  },
+  {
+    "key": "donation-page",
+    "classification": "linked-evidence",
+    "captureId": "donation-page"
+  },
+  {
+    "key": "hireable-item-form",
+    "classification": "linked-evidence",
+    "captureId": "hireable-item-form"
+  },
+  {
+    "key": "hireable-item-page",
+    "classification": "linked-evidence",
+    "captureId": "hireable-item-page"
+  },
+  {
+    "key": "listing-form",
+    "classification": "linked-evidence",
+    "captureId": "listing-form"
+  },
+  {
+    "key": "one-off-event-form",
+    "classification": "linked-evidence",
+    "captureId": "one-off-event-form"
+  },
+  {
+    "key": "one-off-event-page",
+    "classification": "linked-evidence",
+    "captureId": "one-off-event-page"
+  },
+  {
+    "key": "online-digital-form",
+    "classification": "linked-evidence",
+    "captureId": "online-digital-form"
+  },
+  {
+    "key": "online-digital-page",
+    "classification": "linked-evidence",
+    "captureId": "online-digital-page"
+  },
+  {
+    "key": "physical-product-form",
+    "classification": "linked-evidence",
+    "captureId": "physical-product-form"
+  },
+  {
+    "key": "physical-product-page",
+    "classification": "linked-evidence",
+    "captureId": "physical-product-page"
+  },
+  {
+    "key": "public-booking-page",
+    "classification": "linked-evidence",
+    "captureId": "public-booking-page"
+  },
+  {
+    "key": "subscription-form",
+    "classification": "linked-evidence",
+    "captureId": "subscription-form"
+  },
+  {
+    "key": "subscription-page",
+    "classification": "linked-evidence",
+    "captureId": "subscription-page"
+  },
+  {
+    "key": "weekly-event-form",
+    "classification": "linked-evidence",
+    "captureId": "weekly-event-form"
+  },
+  {
+    "key": "weekly-event-page",
+    "classification": "linked-evidence",
+    "captureId": "weekly-event-page"
   },
     {
       "key": "refunded-booking",

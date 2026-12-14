@@ -1,0 +1,33 @@
+:root {
+  --border-radius: 8px;
+  --color-accent: #9d4763;
+  --color-bg: #f6edf4;
+  --color-bg-secondary: #ffffff;
+  --color-link: #4f315c;
+  --color-secondary: #4f315c;
+  --color-secondary-accent: #f6edf4;
+  --color-shadow: #4f315c20;
+  --color-table: #4f315c;
+  --color-text: #202833;
+  --color-text-secondary: #515d67;
+  --font-family: Arial, Helvetica, sans-serif;
+}
+
+#listing-edit-form {
+  background: var(--color-bg-secondary);
+  border-top: 6px solid var(--color-accent);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 24px var(--color-shadow);
+  margin-inline: auto;
+  max-width: 38rem;
+  padding: 1.25rem;
+}
+
+:is(h1, h2, legend) {
+  color: var(--color-secondary);
+}
+
+#listing-edit-form .admin-form-section:not(:has([name="name"])),
+#listing-edit-form :is(.listing-advanced, .checkboxes:has(#customise-listing), button[type="submit"]) {
+  display: none;
+}

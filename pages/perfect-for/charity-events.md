@@ -3,6 +3,7 @@ title: Charity Events - Chobble Tickets
 meta_title: Ticketing for Charity Events - Chobble Tickets
 meta_description: Event ticketing for charities and community groups with a £25 annual managed-hosting rate and no Chobble per-ticket platform fee.
 permalink: /perfect-for/charity-events/
+ticket_evidence_capture: donation-form
 eleventyNavigation:
   key: Charity Events
   parent: Perfect For
@@ -37,6 +38,15 @@ blocks:
     figure_src: /images/screenshots/charity-family-fun-day-checkout.png
     figure_alt: A family fun day checkout with two adult tickets and two kids tickets selected
     figure_caption: One group checkout can offer several ticket types in the same booking.
+  - type: split-image
+    reverse: true
+    content: |
+      ## A donation alongside an event
+
+      A [donation listing](/perfect-for/fundraising/) gives the charity a separate page for gifts. With Allow pay more ticked, the item price becomes the smallest gift a supporter can make.
+    figure_src: /images/screenshots/donation-form.png
+    figure_alt: Gift settings showing a £5 item price, Allow pay more ticked and a maximum price of £100
+    figure_caption: 'The charity has set a range of £5 to £100 for each gift. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
   - type: features
     dark: true
     intro_content: "## Features for charities"

@@ -3,6 +3,7 @@ title: Sports Clubs - Chobble Tickets
 meta_title: Sports Club Ticketing & Membership Payments - Chobble Tickets
 meta_description: Match-day tickets, membership payments and training-session bookings for sports clubs, with £50 annual hosting and no Chobble per-ticket platform fee.
 permalink: /perfect-for/sports-clubs/
+ticket_evidence_capture: subscription-form
 eleventyNavigation:
   key: Sports Clubs
   parent: Perfect For
@@ -37,6 +38,15 @@ blocks:
     figure_src: /images/screenshots/sports-club-programme.png
     figure_alt: A sports club's home fixtures group page listing three match listings at £8 each
     figure_caption: A season's home fixtures sit in one group, with membership and training bookings kept alongside them.
+  - type: split-image
+    reverse: true
+    content: |
+      ## Setting the membership fee
+
+      The subscription form separates the joining payment from later payments. Here both boxes show £30 and the club has chosen to charge again each month.
+    figure_src: /images/screenshots/subscription-form.png
+    figure_alt: Club subscription settings showing £30 for the first payment, £30 for later payments and a monthly interval
+    figure_caption: 'This club charges £30 on joining and £30 each month after that. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
   - type: split-icon-links
     content: |
       ## Built for committees

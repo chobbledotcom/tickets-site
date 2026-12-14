@@ -1,0 +1,28 @@
+:root {
+  --border-radius: 8px;
+  --color-accent: #b5723f;
+  --color-bg: #faf0e7;
+  --color-bg-secondary: #ffffff;
+  --color-link: #783f31;
+  --color-secondary: #783f31;
+  --color-secondary-accent: #faf0e7;
+  --color-shadow: #783f3120;
+  --color-table: #783f31;
+  --color-text: #202833;
+  --color-text-secondary: #515d67;
+  --font-family: Arial, Helvetica, sans-serif;
+}
+
+.public-page {
+  background: var(--color-bg-secondary);
+  border-top: 6px solid var(--color-accent);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 24px var(--color-shadow);
+  margin-inline: auto;
+  max-width: 38rem;
+  padding: 1.25rem;
+}
+
+:is(h1, h2, legend) {
+  color: var(--color-secondary);
+}

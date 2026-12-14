@@ -305,11 +305,11 @@ describe("evidence manifest validation", () => {
         captures: [
           {
             ...value.captures[0],
-            assets: [{ ...value.captures[0].assets[0], profile: "desktop" }],
+            assets: [{ ...value.captures[0].assets[0], profile: "tablet" }],
           },
         ],
       }),
-      "mobile",
+      "mobile, desktop",
     ],
     [
       "asset path",

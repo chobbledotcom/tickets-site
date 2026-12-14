@@ -3,6 +3,7 @@ title: Camping Hire - Chobble Tickets
 meta_title: Bell Tent and Camping Equipment Hire Software | Chobble Tickets
 meta_description: Take multi-day bell tent and camping kit hire bookings, with add-ons, delivery and collection run sheets, deposits and encrypted customer details.
 permalink: /perfect-for/camping-hire/
+ticket_evidence_capture: hireable-item-page
 eleventyNavigation:
   key: Camping Hire
   parent: Perfect For
@@ -44,6 +45,14 @@ blocks:
       Publish a total price for each hire length. For example, a three-day hire from Friday to Sunday might cost £180. [Multi-day hire](/features/multi-day-hire/) counts calendar days, including both the first and last day. Describe any overnight stays separately so customers know when to expect collection.
 
       A paid booking uses a tent when payment confirmation arrives. If two payments reach the last tent for the same dates, the later one is refunded automatically. Checkout does not reserve it.
+  - type: split-image
+    content: |
+      ## What the hirer fills in
+
+      The tent hire form asks for a phone number and address as well as an email. In this example the hirer can choose one or two tents for the same date.
+    figure_src: /images/screenshots/hireable-item-page.png
+    figure_alt: Tent hire form with fields for a name, email, phone number, address, date and quantity
+    figure_caption: 'The Tent page asks for contact details and a hire date in one form. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
   - type: split-icon-links
     content: |
       ## Add the extras at checkout

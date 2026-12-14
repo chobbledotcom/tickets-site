@@ -39,6 +39,32 @@
       "socialHeading": "Export attendee lists",
       "socialKey": "attendee-csv-export"
     },
+    "attendee-form": {
+      "alt": "Add new customer form with fields for a name, email, phone number, address and special instructions above a row for Pottery",
+      "assetProfile": "desktop",
+      "caption": "The organiser can enter contact details and a quantity on the same form.",
+      "caseId": "add-customer.form-and-record",
+      "galleryCaption": "The form for adding a customer to the Pottery list.",
+      "legacyDestinationPath": "images/screenshots/attendee-form.png",
+      "page": "pages/features/encrypted.md",
+      "reviewed": "87f107790865f1c4c01496de6f85bb237b9c30f0cd9b3107e3eb8a62929f5f1b",
+      "socialBody": "You can enter a booking yourself. The customer then appears on the attendee list for the listing you chose.",
+      "socialHeading": "Adding a customer by hand",
+      "socialKey": "attendee-form"
+    },
+    "attendee-record": {
+      "alt": "Customer record for Alice Hart showing her email address and a quantity of one for Pottery",
+      "assetProfile": "desktop",
+      "caption": "The saved record links Alice Hart to one Pottery booking.",
+      "caseId": "add-customer.form-and-record",
+      "galleryCaption": "The name, email and booking on a customer record.",
+      "legacyDestinationPath": "images/screenshots/attendee-record.png",
+      "page": "pages/features/who-can-see-your-data.md",
+      "reviewed": "3a92a4fe19482015ae91b28b7ef04b15e289e2898130bea1e3de51d742de6963",
+      "socialBody": "When an organiser adds Alice Hart to Pottery, her name appears on the attendee list. Her record shows the booking alongside her contact details.",
+      "socialHeading": "What the organiser sees",
+      "socialKey": "attendee-record"
+    },
     "backup-restore": {
       "alt": "A screenshot of the restored Summer Concert attendee tab, showing Jane Doe and jane@example.com",
       "assetProfile": "mobile",
@@ -104,6 +130,58 @@
       "socialHeading": "Keep a record of each person",
       "socialKey": "manual-attendees"
     },
+    "day-pass-form": {
+      "alt": "Daily Scheduling settings with all seven days ticked, minimum notice of one day and a 90-day limit",
+      "assetProfile": "desktop",
+      "caption": "The day pass is available every day of the week, with one day of notice.",
+      "caseId": "guide-listing-type.day-pass",
+      "galleryCaption": "A day pass set up for all seven days.",
+      "legacyDestinationPath": "images/screenshots/day-pass-form.png",
+      "page": "pages/features/daily-events.md",
+      "reviewed": "1fd11c2f27fff544ae437fbb9a0deeb821245b1b72d12f3858e1bb8a5d85c872",
+      "socialBody": "Choose which days visitors can book. Here they can pick any day of the week, up to 90 days ahead.",
+      "socialHeading": "Choosing days for a pass",
+      "socialKey": "day-pass-form"
+    },
+    "day-pass-page": {
+      "alt": "Pass booking page asking for a name, email, visit date and quantity",
+      "assetProfile": "desktop",
+      "caption": "Visitors choose the day of their visit before selecting the number of passes.",
+      "caseId": "guide-listing-type.day-pass",
+      "galleryCaption": "The public booking form for a day pass.",
+      "legacyDestinationPath": "images/screenshots/day-pass-page.png",
+      "page": "pages/perfect-for/attractions-and-days-out.md",
+      "reviewed": "68c8b6067b701df4b93c0c403648943d1d35780912d94388c756b2c884ee567b",
+      "socialBody": "A day pass has its own booking page. The form asks for the visit date and how many passes the visitor wants.",
+      "socialHeading": "Day passes",
+      "socialKey": "day-pass-page"
+    },
+    "donation-form": {
+      "alt": "Gift settings showing a £5 item price, Allow pay more ticked and a maximum price of £100",
+      "assetProfile": "desktop",
+      "caption": "The charity has set a range of £5 to £100 for each gift.",
+      "caseId": "guide-listing-type.donation",
+      "galleryCaption": "A donation listing with a minimum and maximum gift.",
+      "legacyDestinationPath": "images/screenshots/donation-form.png",
+      "page": "pages/perfect-for/charity-events.md",
+      "reviewed": "0e8c111a382e60e50b04cccf746de7257870284af369cd178ec3dc4e87d11d21",
+      "socialBody": "Choose a starting amount and allow supporters to give more. The form also lets you set an upper limit for each gift.",
+      "socialHeading": "Setting a donation range",
+      "socialKey": "donation-form"
+    },
+    "donation-page": {
+      "alt": "Gift page with a quantity selector and a price field showing £5.00 as the minimum",
+      "assetProfile": "desktop",
+      "caption": "The Gift page starts at £5 and lets the donor enter a higher amount.",
+      "caseId": "guide-listing-type.donation",
+      "galleryCaption": "A donation form that accepts gifts of £5 or more.",
+      "legacyDestinationPath": "images/screenshots/donation-page.png",
+      "page": "pages/perfect-for/fundraising.md",
+      "reviewed": "b49be6c02563645eaf9f05a2c86d4fb6359a423a6e56ad430bf2574a970cf31a",
+      "socialBody": "A donation listing lets you set a minimum and accept more. Here the amount starts at £5.",
+      "socialHeading": "A starting amount for donations",
+      "socialKey": "donation-page"
+    },
     "editor-listings-without-takings": {
       "alt": "A screenshot of an editor's listings table, showing the Pottery listing's status, booked-place count and ticket count with no income, cost or profit columns",
       "assetProfile": "mobile",
@@ -142,6 +220,45 @@
       "socialBody": "Put several listings on one page and let a customer book them together. Each booking reaches the organiser with the answers it was given.",
       "socialHeading": "Sell several listings on one page",
       "socialKey": "groups"
+    },
+    "hireable-item-form": {
+      "alt": "Booking duration set to one day with the option to let visitors choose the number of days unticked",
+      "assetProfile": "desktop",
+      "caption": "This tent has a fixed hire length of one day.",
+      "caseId": "guide-listing-type.hireable-item",
+      "galleryCaption": "The hire length setting for a tent.",
+      "legacyDestinationPath": "images/screenshots/hireable-item-form.png",
+      "page": "guide-pages/day-based-hire-software.md",
+      "reviewed": "26e4704685f53cf59f8bb75dd97a1e2b7095dabcaa569aa81def9059dc700aa1",
+      "socialBody": "A hire listing can have a fixed duration. The form also has an option to let customers choose how many days to book.",
+      "socialHeading": "Fixed or variable hire lengths",
+      "socialKey": "hireable-item-form"
+    },
+    "hireable-item-page": {
+      "alt": "Tent hire form with fields for a name, email, phone number, address, date and quantity",
+      "assetProfile": "desktop",
+      "caption": "The Tent page asks for contact details and a hire date in one form.",
+      "caseId": "guide-listing-type.hireable-item",
+      "galleryCaption": "A tent hire booking with a date and quantity.",
+      "legacyDestinationPath": "images/screenshots/hireable-item-page.png",
+      "page": "pages/perfect-for/camping-hire.md",
+      "reviewed": "5bf8589c80904e85d4cec48bb4d776d18ea3f97ae4f57f124a6d8280a9e676a2",
+      "socialBody": "A hire listing gives the tent its own page. The form collects a phone number and address alongside the date and quantity.",
+      "socialHeading": "Taking tent bookings",
+      "socialKey": "hireable-item-page"
+    },
+    "listing-form": {
+      "alt": "Summer Concert listing with the Summer Festival group ticked below the description, date and location",
+      "assetProfile": "desktop",
+      "caption": "The organiser has added Summer Concert to the Summer Festival group.",
+      "caseId": "booking.group-page-journey",
+      "galleryCaption": "A concert listing linked to a festival group.",
+      "legacyDestinationPath": "images/screenshots/listing-form.png",
+      "page": "pages/features/selling-tickets.md",
+      "reviewed": "33394670383db5aeb319da87944084cf1e0e8b0f9b27699d9308503fc608743e",
+      "socialBody": "Add a concert to a festival group. A customer can book from the group page and the booking appears on the concert list.",
+      "socialHeading": "Selling from a group page",
+      "socialKey": "listing-form"
     },
     "listing-ledger": {
       "alt": "A screenshot of the income statement for a Workshop listing, showing a £50 balance and one line, a booking worth £50",
@@ -182,6 +299,58 @@
       "socialHeading": "Email one date of a course",
       "socialKey": "one-days-audience"
     },
+    "one-off-event-form": {
+      "alt": "Concert listing form with a name, description box, date, time and location field",
+      "assetProfile": "desktop",
+      "caption": "The editor sets one date and time for the whole concert.",
+      "caseId": "guide-listing-type.one-off-event",
+      "galleryCaption": "The basic details of a one-off event.",
+      "legacyDestinationPath": "images/screenshots/one-off-event-form.png",
+      "page": "pages/perfect-for/perfect-for.md",
+      "reviewed": "46f4bde9ad63b3e9236b95a92bce91e6a125b0ada27a936d2ed2d4782d9a1934",
+      "socialBody": "For a concert on one date, choose a one-off event. The form has space for a description and a location alongside the date and time.",
+      "socialHeading": "Setting up a one-off event",
+      "socialKey": "one-off-event-form"
+    },
+    "one-off-event-page": {
+      "alt": "Concert booking page showing Friday 12 July 2030 at 19:30 UTC above the name, email and quantity fields",
+      "assetProfile": "desktop",
+      "caption": "The concert date and time appear above the booking form.",
+      "caseId": "guide-listing-type.one-off-event",
+      "galleryCaption": "A concert with one date and a choice of ticket quantity.",
+      "legacyDestinationPath": "images/screenshots/one-off-event-page.png",
+      "page": "pages/perfect-for/music-concerts.md",
+      "reviewed": "966e5ed52c475dcd5b8ed3561063f940ec4e7098789658e7ff03b023ddbc1252",
+      "socialBody": "An editor sets the date and time for a one-off event. The concert page shows both before the buyer chooses how many tickets to book.",
+      "socialHeading": "One date for a gig",
+      "socialKey": "one-off-event-page"
+    },
+    "online-digital-form": {
+      "alt": "Digital product settings with Email ticked and Phone number, Address and Special instructions unticked",
+      "assetProfile": "desktop",
+      "caption": "For this ebook, the only contact option selected is email.",
+      "caseId": "guide-listing-type.online-digital",
+      "galleryCaption": "The contact options on a digital product form.",
+      "legacyDestinationPath": "images/screenshots/online-digital-form.png",
+      "page": "pages/features/admin-guide.md",
+      "reviewed": "647969e15ee77ddfc19ddec309c90e41eda0fb2486bb260d25c0470ddec2b7de",
+      "socialBody": "Choose a digital product to sell an ebook. Its form starts with email selected and no delivery address.",
+      "socialHeading": "Contact fields for a download",
+      "socialKey": "online-digital-form"
+    },
+    "online-digital-page": {
+      "alt": "Ebook order form asking for a name and email and showing £9 due",
+      "assetProfile": "desktop",
+      "caption": "This order for an ebook asks for no postal address.",
+      "caseId": "guide-listing-type.online-digital",
+      "galleryCaption": "A digital product order with two contact fields.",
+      "legacyDestinationPath": "images/screenshots/online-digital-page.png",
+      "page": "pages/features/no-spying.md",
+      "reviewed": "2ff064b89d941cad19f4d21d27cbcaefec4b87b2b430cfd367db19167819097d",
+      "socialBody": "A digital product can have its own order page. In this example the form asks for a name and email, with no phone number or address.",
+      "socialHeading": "Contact details for an ebook",
+      "socialKey": "online-digital-page"
+    },
     "page-anybody-can-read": {
       "alt": "A screenshot of a public site page called Directions, reached from the site's own navigation alongside Home and Listings",
       "assetProfile": "mobile",
@@ -221,6 +390,32 @@
       "socialHeading": "Choose a payment provider",
       "socialKey": "payment-provider-choice"
     },
+    "physical-product-form": {
+      "alt": "Product settings with Email and Address ticked and Phone number and Special instructions unticked",
+      "assetProfile": "desktop",
+      "caption": "The physical product form has both email and address selected.",
+      "caseId": "editors.adding-a-listing",
+      "galleryCaption": "Contact fields for a product that needs posting.",
+      "legacyDestinationPath": "images/screenshots/physical-product-form.png",
+      "page": "pages/perfect-for/performers-and-artists.md",
+      "reviewed": "5ab98d3f9a46147a857e482a553a585c78d29e6f39899792951dd5bcb2c6bbc9",
+      "socialBody": "For a physical product, the order form can collect a delivery address as well as an email.",
+      "socialHeading": "An address for merchandise",
+      "socialKey": "physical-product-form"
+    },
+    "physical-product-page": {
+      "alt": "Pottery order page with brown headings and fields for a name, email and address",
+      "assetProfile": "desktop",
+      "caption": "This Pottery order form asks for an address as well as a name and email.",
+      "caseId": "editors.adding-a-listing",
+      "galleryCaption": "A shop order form in the colours of a pottery studio.",
+      "legacyDestinationPath": "images/screenshots/physical-product-page.png",
+      "page": "pages/features/white-labelling.md",
+      "reviewed": "e1fcc0def586053374aef23098fe850ac1a8ad2fca88acc55e58ff0c36139c64",
+      "socialBody": "An editor can put a product on sale. Here the public page for Pottery asks the buyer for a delivery address.",
+      "socialHeading": "A page for a physical product",
+      "socialKey": "physical-product-page"
+    },
     "place-lost-while-paying": {
       "alt": "A screenshot of the note the site writes against a booking, saying it was kept at quantity 0 and its payment refunded because the event filled up while they were paying",
       "assetProfile": "mobile",
@@ -233,6 +428,19 @@
       "socialBody": "Capacity is used when payment is confirmed, not when checkout starts. Whoever confirms second is refunded once, and the organiser is told why.",
       "socialHeading": "A payment that loses the place is refunded",
       "socialKey": "place-lost-while-paying"
+    },
+    "public-booking-page": {
+      "alt": "Pottery booking page with name and email fields and the quantity set to zero",
+      "assetProfile": "desktop",
+      "caption": "The first quantity above zero on this page is three.",
+      "caseId": "minimum-quantity.choices-skip-below-the-minimum",
+      "galleryCaption": "A booking page for an order of three to ten places.",
+      "legacyDestinationPath": "images/screenshots/public-booking-page.png",
+      "page": "pages/features/registration-deadlines.md",
+      "reviewed": "7d77c014dbb9d8409fb06b367446726e21295ec0f6a1f33521140b25120af037",
+      "socialBody": "For a group booking, you can set a minimum as well as a maximum. This example offers zero or any number from three to ten.",
+      "socialHeading": "Minimum quantities",
+      "socialKey": "public-booking-page"
     },
     "qr-code-check-in": {
       "alt": "A screenshot of the manual check-in search on a listing's scanner page, showing Alice and her one place ready to check in",
@@ -259,19 +467,6 @@
       "socialBody": "The counts a record holds and the note kept against it are yours to correct, and nobody but the organiser reads the note.",
       "socialHeading": "Correct what a record says",
       "socialKey": "record-put-right"
-    },
-    "record-repaired": {
-      "alt": "A screenshot of a contact record that opened after its note could not be read, still showing 9 visits and 5 online bookings, with a note reading Repaired",
-      "assetProfile": "mobile",
-      "caption": "When the private note cannot be read, the record still opens and still shows the counts, and saving over it gives a working record back.",
-      "caseId": "contact-record.repairing-an-unreadable-record",
-      "galleryCaption": "A record that opened and kept its counts after its encrypted note could not be read.",
-      "legacyDestinationPath": "images/screenshots/record-repaired.png",
-      "page": "pages/features/encrypted.md",
-      "reviewed": "8e3f308c84f371131f5abc04036d9dfaf40c90bbcdb163e0133a2cbab87d4ce4",
-      "socialBody": "If an encrypted note cannot be read, the record still opens and still shows what was counted, and saving over it gives a working record back.",
-      "socialHeading": "Repair an unreadable note",
-      "socialKey": "record-repaired"
     },
     "refunded-booking": {
       "alt": "A screenshot of one booking's money after a refund, showing a £45 sale, its payment, the income removed and the £45 handed back",
@@ -325,6 +520,32 @@
       "socialHeading": "Book several days at once",
       "socialKey": "multi-day-hire"
     },
+    "subscription-form": {
+      "alt": "Club subscription settings showing £30 for the first payment, £30 for later payments and a monthly interval",
+      "assetProfile": "desktop",
+      "caption": "This club charges £30 on joining and £30 each month after that.",
+      "caseId": "guide-listing-type.subscription",
+      "galleryCaption": "A monthly club membership with the first and later prices set separately.",
+      "legacyDestinationPath": "images/screenshots/subscription-form.png",
+      "page": "pages/perfect-for/sports-clubs.md",
+      "reviewed": "ba18fdfb5c9daded6595419efa9e2d4bf1342392adc832de3b7c00b921dd90d2",
+      "socialBody": "Set the first payment and the amount Stripe charges each period. This club uses £30 for both and charges monthly.",
+      "socialHeading": "Club membership payments",
+      "socialKey": "subscription-form"
+    },
+    "subscription-page": {
+      "alt": "Club sign-up page showing a name field, an email field and a total of £30",
+      "assetProfile": "desktop",
+      "caption": "The £30 shown here is for the club membership.",
+      "caseId": "guide-listing-type.subscription",
+      "galleryCaption": "A club subscription with a £30 total.",
+      "legacyDestinationPath": "images/screenshots/subscription-page.png",
+      "page": "pages/features/prepay-hosting.md",
+      "reviewed": "03268fc45750472385ce68a85e0c675ccce5489b0b3b2bd75e9f20befe90b7f0",
+      "socialBody": "A club can sell a membership as a subscription. Its sign-up page shows the cost and asks for a name and email.",
+      "socialHeading": "Selling a subscription",
+      "socialKey": "subscription-page"
+    },
     "team-and-roles": {
       "alt": "A screenshot of the users table, showing jo as the owner and sam as an editor, both active",
       "assetProfile": "mobile",
@@ -350,6 +571,32 @@
       "socialBody": "Give each shift its own place limit, collect access needs and accept a booking with a £0 total.",
       "socialHeading": "Take volunteer sign-ups",
       "socialKey": "summer-fair-volunteer-form"
+    },
+    "weekly-event-form": {
+      "alt": "Daily Scheduling settings with Monday ticked, one day of notice and a limit of 90 days ahead",
+      "assetProfile": "desktop",
+      "caption": "Only Monday is ticked for this weekly class.",
+      "caseId": "guide-listing-type.weekly-event",
+      "galleryCaption": "A weekly class with bookings open one to 90 days ahead.",
+      "legacyDestinationPath": "images/screenshots/weekly-event-form.png",
+      "page": "pages/perfect-for/classes-and-courses.md",
+      "reviewed": "39419fa481f7c9764f58b08f43c3482ab907f48292f6713f54d4af3508b9c5cb",
+      "socialBody": "Choose the weekday for a recurring class. This workshop takes bookings at least one day and at most 90 days ahead.",
+      "socialHeading": "A class every Monday",
+      "socialKey": "weekly-event-form"
+    },
+    "weekly-event-page": {
+      "alt": "Workshop booking page with a date selector and a separate quantity selector",
+      "assetProfile": "desktop",
+      "caption": "The same Workshop page lets people choose a date and a number of places.",
+      "caseId": "guide-listing-type.weekly-event",
+      "galleryCaption": "A date choice for a weekly workshop.",
+      "legacyDestinationPath": "images/screenshots/weekly-event-page.png",
+      "page": "pages/perfect-for/workshops.md",
+      "reviewed": "6ddd898d6c7ea0ff2d2eb3e350f226fb2ea07752fd6db03977738067da340330",
+      "socialBody": "Set up a workshop as a weekly event. Each person chooses a date and a number of places on the same booking page.",
+      "socialHeading": "A weekly workshop",
+      "socialKey": "weekly-event-page"
     }
   },
   "schemaVersion": 2

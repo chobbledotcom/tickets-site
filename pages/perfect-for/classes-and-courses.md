@@ -3,6 +3,7 @@ title: Classes and Courses - Chobble Tickets
 meta_title: Class and Course Booking Software - Chobble Tickets
 meta_description: Class booking for recurring sessions and multi-week courses, with per-session capacity, registration deadlines and no Chobble per-booking fee.
 permalink: /perfect-for/classes-and-courses/
+ticket_evidence_capture: weekly-event-form
 eleventyNavigation:
   key: Classes & Courses
   parent: Perfect For
@@ -44,6 +45,14 @@ blocks:
         text: Bookings close automatically before each session.
       - icon: hugeicons:help-circle
         text: Collect experience level and allergies at checkout.
+  - type: split-image
+    content: |
+      ## How far ahead people can book
+
+      The workshop runs on Mondays. Setting the minimum notice to one day lets people book on Sunday but rules out bookings on the day of the class. The last date they can choose is at most 90 days away.
+    figure_src: /images/screenshots/weekly-event-form.png
+    figure_alt: Daily Scheduling settings with Monday ticked, one day of notice and a limit of 90 days ahead
+    figure_caption: 'Only Monday is ticked for this weekly class. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
   - type: split-icon-links
     content: |
       ## Courses, materials, and class lists

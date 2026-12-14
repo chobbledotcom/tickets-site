@@ -3,6 +3,7 @@ title: Performers and Artists - Chobble Tickets
 meta_title: Ticketing for Musicians, Comedians and Performers | Chobble Tickets
 meta_description: Sell your own gig, show and workshop tickets through your own payment account, on your own domain, for £25 a year with no Chobble per-ticket fee.
 permalink: /perfect-for/performers-and-artists/
+ticket_evidence_capture: physical-product-form
 eleventyNavigation:
   key: Performers and Artists
   parent: Perfect For
@@ -88,6 +89,14 @@ blocks:
         text: Pay what you want, above a minimum.
       - icon: hugeicons:package
         text: Sell merchandise with no ticket attached.
+  - type: split-image
+    content: |
+      ## Delivery details for a physical product
+
+      Choose a physical product for items you post, such as prints or records. The contact settings here ask the buyer for an address without asking for a phone number.
+    figure_src: /images/screenshots/physical-product-form.png
+    figure_alt: Product settings with Email and Address ticked and Phone number and Special instructions unticked
+    figure_caption: 'The physical product form has both email and address selected. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/access/what-an-editor-can-do.feature">(src)</a></small>'
   - type: split-icon-links
     content: |
       ## The people who booked are your contacts

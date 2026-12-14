@@ -3,6 +3,7 @@ title: Attractions and Days Out - Chobble Tickets
 meta_title: Farm Park & Museum Booking Software | Chobble Tickets
 meta_description: Booking system for farm parks, museums, and grottos. Dated entry with per-date capacity, QR check-ins at the gate, and a flat £50/year fee.
 permalink: /perfect-for/attractions-and-days-out/
+ticket_evidence_capture: day-pass-page
 eleventyNavigation:
   key: Attractions & Days Out
   parent: Perfect For
@@ -42,6 +43,14 @@ blocks:
         text: Each date has its own capacity.
       - icon: hugeicons:tag-01
         text: Promo codes and add-ons at checkout.
+  - type: split-image
+    content: |
+      ## How visitors book a day pass
+
+      The date and the number of passes are separate choices. The form also asks for a name and email, so the booking has a contact for the group.
+    figure_src: /images/screenshots/day-pass-page.png
+    figure_alt: Pass booking page asking for a name, email, visit date and quantity
+    figure_caption: 'Visitors choose the day of their visit before selecting the number of passes. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
   - type: split-icon-links
     content: |
       ## Check-in at the gate

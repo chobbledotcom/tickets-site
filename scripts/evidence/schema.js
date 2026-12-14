@@ -22,7 +22,7 @@ import {
 
 /**
  * @typedef {{width: number, height: number, deviceScaleFactor: number}} EvidenceViewport
- * @typedef {{profile: "mobile", path: string, sha256: string, width: number, height: number, mediaType: "image/png", viewport: EvidenceViewport}} EvidenceAsset
+ * @typedef {{profile: "mobile" | "desktop", path: string, sha256: string, width: number, height: number, mediaType: "image/png", viewport: EvidenceViewport}} EvidenceAsset
  * @typedef {{id: string, name: string, description: string}} EvidenceNamedPart
  * @typedef {{id: string, name: string}} EvidenceCase
  * @typedef {{keyword: "Given" | "When" | "Then" | "And" | "But", text: string}} EvidenceStep

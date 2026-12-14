@@ -1,0 +1,33 @@
+:root {
+  --border-radius: 8px;
+  --color-accent: #39799e;
+  --color-bg: #eaf1f8;
+  --color-bg-secondary: #ffffff;
+  --color-link: #293d62;
+  --color-secondary: #293d62;
+  --color-secondary-accent: #eaf1f8;
+  --color-shadow: #293d6220;
+  --color-table: #293d62;
+  --color-text: #202833;
+  --color-text-secondary: #515d67;
+  --font-family: Arial, Helvetica, sans-serif;
+}
+
+:is(#listing-edit-form, .public-page) {
+  background: var(--color-bg-secondary);
+  border-top: 6px solid var(--color-accent);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 24px var(--color-shadow);
+  margin-inline: auto;
+  max-width: 38rem;
+  padding: 1.25rem;
+}
+
+:is(h1, h2, legend) {
+  color: var(--color-secondary);
+}
+
+#listing-edit-form .admin-form-section:not(:has([name="unitPrice"])),
+#listing-edit-form :is(.listing-advanced, .checkboxes:has(#customise-listing), button[type="submit"]) {
+  display: none;
+}

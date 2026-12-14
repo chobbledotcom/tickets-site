@@ -65,8 +65,46 @@ runs:
           images/screenshots/qr-code-check-in__facebook.png
           images/screenshots/record-put-right.png
           images/screenshots/record-put-right__facebook.png
-          images/screenshots/record-repaired.png
-          images/screenshots/record-repaired__facebook.png
+          images/screenshots/attendee-form.png
+          images/screenshots/attendee-form__facebook.png
+          images/screenshots/attendee-record.png
+          images/screenshots/attendee-record__facebook.png
+          images/screenshots/day-pass-form.png
+          images/screenshots/day-pass-form__facebook.png
+          images/screenshots/day-pass-page.png
+          images/screenshots/day-pass-page__facebook.png
+          images/screenshots/donation-form.png
+          images/screenshots/donation-form__facebook.png
+          images/screenshots/donation-page.png
+          images/screenshots/donation-page__facebook.png
+          images/screenshots/hireable-item-form.png
+          images/screenshots/hireable-item-form__facebook.png
+          images/screenshots/hireable-item-page.png
+          images/screenshots/hireable-item-page__facebook.png
+          images/screenshots/listing-form.png
+          images/screenshots/listing-form__facebook.png
+          images/screenshots/one-off-event-form.png
+          images/screenshots/one-off-event-form__facebook.png
+          images/screenshots/one-off-event-page.png
+          images/screenshots/one-off-event-page__facebook.png
+          images/screenshots/online-digital-form.png
+          images/screenshots/online-digital-form__facebook.png
+          images/screenshots/online-digital-page.png
+          images/screenshots/online-digital-page__facebook.png
+          images/screenshots/physical-product-form.png
+          images/screenshots/physical-product-form__facebook.png
+          images/screenshots/physical-product-page.png
+          images/screenshots/physical-product-page__facebook.png
+          images/screenshots/public-booking-page.png
+          images/screenshots/public-booking-page__facebook.png
+          images/screenshots/subscription-form.png
+          images/screenshots/subscription-form__facebook.png
+          images/screenshots/subscription-page.png
+          images/screenshots/subscription-page__facebook.png
+          images/screenshots/weekly-event-form.png
+          images/screenshots/weekly-event-form__facebook.png
+          images/screenshots/weekly-event-page.png
+          images/screenshots/weekly-event-page__facebook.png
           images/screenshots/refunded-booking.png
           images/screenshots/refunded-booking__facebook.png
           images/screenshots/riverside-events-team.png
@@ -89,7 +127,26 @@ runs:
           pages/features/customising-your-site.md
           pages/features/csv-export.md
           pages/features/deposits-and-balance-payments.md
+          guide-pages/day-based-hire-software.md
+          pages/features/admin-guide.md
+          pages/features/daily-events.md
           pages/features/encrypted.md
+          pages/features/no-spying.md
+          pages/features/prepay-hosting.md
+          pages/features/registration-deadlines.md
+          pages/features/selling-tickets.md
+          pages/features/white-labelling.md
+          pages/features/who-can-see-your-data.md
+          pages/perfect-for/attractions-and-days-out.md
+          pages/perfect-for/camping-hire.md
+          pages/perfect-for/charity-events.md
+          pages/perfect-for/classes-and-courses.md
+          pages/perfect-for/fundraising.md
+          pages/perfect-for/music-concerts.md
+          pages/perfect-for/perfect-for.md
+          pages/perfect-for/performers-and-artists.md
+          pages/perfect-for/sports-clubs.md
+          pages/perfect-for/workshops.md
           pages/features/editors.md
           pages/features/groups.md
           pages/features/ledger.md

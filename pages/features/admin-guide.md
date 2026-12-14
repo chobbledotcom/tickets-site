@@ -3,6 +3,7 @@ title: Built-in Admin Guide - Chobble Tickets
 meta_title: Built-in Admin Guide - Chobble Tickets
 meta_description: Every Chobble Tickets site has a help guide inside its admin area, with over 280 questions and answers across 55 sections plus short guide videos.
 permalink: /features/admin-guide/
+ticket_evidence_capture: online-digital-form
 eleventyNavigation:
   key: Built-in Admin Guide
   parent: Managing Events
@@ -45,7 +46,16 @@ blocks:
       Selecting it plays a short walkthrough in a window on the page, matched
       to the listing type you picked, so staff can check a form without
       leaving it.
+  - type: split-image
+    content: |
+      ## An example from the digital product form
 
+      The contact options depend on the type of listing. The ebook form has email ticked. A [physical product](/perfect-for/performers-and-artists/) starts with an address ticked too.
+    figure_src: /images/screenshots/online-digital-form.png
+    figure_alt: Digital product settings with Email ticked and Phone number, Address and Special instructions unticked
+    figure_caption: 'For this ebook, the only contact option selected is email. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
+  - type: markdown
+    content: |
       ## Links from the page you are on
 
       Admin pages that have a matching guide section show a guide link at the

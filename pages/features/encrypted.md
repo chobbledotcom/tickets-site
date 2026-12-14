@@ -3,7 +3,7 @@ title: Encrypted - Chobble Tickets
 meta_title: Encrypted Ticketing - Chobble Tickets
 meta_description: Chobble Tickets encrypts attendee names, contact details, payment references, ticket tokens, and free-text answers for keyed admin sessions.
 permalink: /features/encrypted/
-ticket_evidence_capture: record-repaired
+ticket_evidence_capture: attendee-form
 eleventyNavigation:
   key: Encrypted
   parent: Platform & Integrations
@@ -83,6 +83,14 @@ blocks:
 
   - type: split-image
     content: |
+      ## Details you enter yourself
+
+      The form for [adding a customer](/features/manual-attendees/) separates personal details from the number of places. In this example the organiser adds Alice Hart to the Pottery list.
+    figure_src: /images/screenshots/attendee-form.png
+    figure_alt: Add new customer form with fields for a name, email, phone number, address and special instructions above a row for Pottery
+    figure_caption: 'The organiser can enter contact details and a quantity on the same form. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/attendees/adding-a-customer.feature">(src)</a></small>'
+  - type: markdown
+    content: |
       ## Keyed accounts and recovery
 
       Protected attendee fields are readable while a keyed administrator
@@ -118,12 +126,6 @@ blocks:
       [who can see your attendee data](/features/who-can-see-your-data/)
       for a list of every company that can access your attendees'
       information.
-      A record whose note cannot be read still opens, and still shows the
-      counts, which are kept in plain sight. Saving over it gives a working
-      note back without losing what was counted.
-    figure_src: /images/screenshots/record-repaired.png
-    figure_alt: A screenshot of a contact record that opened after its note could not be read, still showing 9 visits and 5 online bookings, with a note reading Repaired
-    figure_caption: 'When the private note cannot be read, the record still opens and still shows the counts, and saving over it gives a working record back. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/attendees/the-record-kept-about-someone.feature">(src)</a></small>'
   - type: markdown
     content: |
       ## References

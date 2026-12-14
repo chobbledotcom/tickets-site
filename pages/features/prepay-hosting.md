@@ -3,6 +3,7 @@ title: Prepay Hosting, Not Subscriptions - Chobble Tickets
 meta_title: Prepay Hosting, Not Subscriptions | Chobble Tickets
 meta_description: Chobble Tickets hosting is prepaid, not a subscription. If you stop paying, the site stays read-only for 24 months while you export your data.
 permalink: /features/prepay-hosting/
+ticket_evidence_capture: subscription-page
 eleventyNavigation:
   key: Prepay Hosting
   parent: Platform & Integrations
@@ -29,13 +30,16 @@ blocks:
       recurring payment that can fail, and no cancelled subscription to recover
       from.
 
-      This describes how Chobble charges for hosting. An organiser can still
-      sell their own customers a
-      [subscription listing](/features/purchasable-events/) that Stripe
-      charges again each period.
-
       When a term ends, the organiser decides whether to pay for the next one.
       The [pricing page](/pricing/) lists what each term includes.
+  - type: split-image
+    content: |
+      ## Subscriptions you sell
+
+      Prepayment applies to hosting. You can still sell a [subscription](/features/purchasable-events/) that Stripe charges to your customers each week, month or year. Here the club sign-up page shows £30 for membership.
+    figure_src: /images/screenshots/subscription-page.png
+    figure_alt: Club sign-up page showing a name field, an email field and a total of £30
+    figure_caption: 'The £30 shown here is for the club membership. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
   - type: markdown
     content: |
       ## Read-only mode after a term ends

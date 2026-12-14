@@ -3,6 +3,7 @@ title: Music Concerts - Chobble Tickets
 meta_title: Ticketing for Music Concerts - Chobble Tickets
 meta_description: Sell concert tickets through your own payment account with no Chobble per-ticket fee. Includes QR entry, ticket groups, discounts and email updates.
 permalink: /perfect-for/music-concerts/
+ticket_evidence_capture: one-off-event-page
 eleventyNavigation:
   key: Music Concerts
   parent: Perfect For
@@ -40,6 +41,14 @@ blocks:
         text: £50/year or £5/month flat fee.
       - icon: hugeicons:credit-card
         text: No commission on ticket sales.
+  - type: split-image
+    content: |
+      ## A booking link for one gig
+
+      Choose a one-off event when you have a single performance to sell. The buyer picks a ticket quantity without having to choose a date.
+    figure_src: /images/screenshots/one-off-event-page.png
+    figure_alt: Concert booking page showing Friday 12 July 2030 at 19:30 UTC above the name, email and quantity fields
+    figure_caption: 'The concert date and time appear above the booking form. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
   - type: markdown
     content: |
       ## A club already selling gigs this way

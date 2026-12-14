@@ -3,6 +3,7 @@ title: Fundraising & Donations - Chobble Tickets
 meta_title: Online Fundraising & Donation Collection - Chobble Tickets
 meta_description: Collect donations, sell raffle tickets, and run fundraising campaigns online with flat-rate pricing and no per-transaction platform fees.
 permalink: /perfect-for/fundraising/
+ticket_evidence_capture: donation-page
 eleventyNavigation:
   key: Fundraising
   parent: Perfect For
@@ -45,6 +46,14 @@ blocks:
         text: "Price: Pay what you want"
       - icon: hugeicons:credit-card
         text: "Min: £5 · Suggested: £25"
+  - type: split-image
+    content: |
+      ## Setting a minimum gift
+
+      For a one-off appeal, choose a [donation listing](/features/purchasable-events/). In this example a supporter can leave the amount at £5 or type in a larger gift.
+    figure_src: /images/screenshots/donation-page.png
+    figure_alt: Gift page with a quantity selector and a price field showing £5.00 as the minimum
+    figure_caption: 'The Gift page starts at £5 and lets the donor enter a higher amount. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
   - type: features
     dark: true
     intro_content: "## Built for fundraising"

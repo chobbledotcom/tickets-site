@@ -3,6 +3,7 @@ title: Ticketing Software for Events, Classes and Hire - Chobble Tickets
 meta_title: Ticketing Software for Events, Classes and Hire | Chobble Tickets
 meta_description: See how Chobble Tickets handles soft play, personal training, car and clothing hire, camping, school events, venue hire and other bookings.
 permalink: /perfect-for/
+ticket_evidence_capture: one-off-event-form
 eleventyNavigation:
   key: Perfect For
   order: 4
@@ -39,7 +40,16 @@ blocks:
       For hire businesses, the [guide to choosing hire
       software](/guide/choosing-hire-software/) compares pricing models and
       explains where Chobble Tickets fits.
+  - type: split-image
+    content: |
+      ## A single date or a choice of dates
 
+      For a [concert](/perfect-for/music-concerts/), enter the performance date on the listing. For a [weekly class](/perfect-for/classes-and-courses/), choose the days you teach and let each person pick a session.
+    figure_src: /images/screenshots/one-off-event-form.png
+    figure_alt: Concert listing form with a name, description box, date, time and location field
+    figure_caption: 'The editor sets one date and time for the whole concert. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
+  - type: markdown
+    content: |
       ## What it does not cover
 
       Chobble Tickets has no seating plans and no event marketplace, so it

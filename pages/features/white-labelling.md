@@ -3,6 +3,7 @@ title: White Labelling - Chobble Tickets
 meta_title: White Label Event Ticketing | Chobble Tickets
 meta_description: Chobble Tickets carries no provider branding. Booking pages, tickets and emails use the organiser's name, domain and email address.
 permalink: /features/white-labelling/
+ticket_evidence_capture: physical-product-page
 eleventyNavigation:
   key: White Labelling
   parent: Customising Your Site
@@ -38,6 +39,14 @@ blocks:
       the site. Owners who want to credit the software can optionally turn on
       a small credit link at the bottom of public pages, outgoing emails or
       both under Promote Chobble Tickets in settings.
+  - type: split-image
+    content: |
+      ## A shop page in your colours
+
+      The colours you choose also appear on [product pages](/features/purchasable-events/). In this example the studio uses a brown heading and matching button for orders of pottery.
+    figure_src: /images/screenshots/physical-product-page.png
+    figure_alt: Pottery order page with brown headings and fields for a name, email and address
+    figure_caption: 'This Pottery order form asks for an address as well as a name and email. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/access/what-an-editor-can-do.feature">(src)</a></small>'
   - type: markdown
     dark: true
     content: |

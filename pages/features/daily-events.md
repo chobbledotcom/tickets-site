@@ -3,6 +3,7 @@ title: Daily Events - Chobble Tickets
 meta_title: Daily & Recurring Event Capacity Calendar | Chobble Tickets
 meta_description: Per-date capacity with a calendar picker and configurable holiday and blackout dates for classes and recurring bookings.
 permalink: /features/daily-events/
+ticket_evidence_capture: day-pass-form
 eleventyNavigation:
   key: Daily Events
   parent: Managing Events
@@ -32,7 +33,16 @@ blocks:
       calendar picker, and the system tracks availability for each date
       independently. The same [overbooking checks](/features/overbooking-prevention/)
       apply to each date.
+  - type: split-image
+    content: |
+      ## A pass for any day of the week
 
+      This [day pass](/perfect-for/attractions-and-days-out/) offers all seven days. The minimum notice is one day, so the first date a visitor can choose is tomorrow.
+    figure_src: /images/screenshots/day-pass-form.png
+    figure_alt: Daily Scheduling settings with all seven days ticked, minimum notice of one day and a 90-day limit
+    figure_caption: 'The day pass is available every day of the week, with one day of notice. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
+  - type: markdown
+    content: |
       ## Example
 
       A stay and play session has 12 places a day and runs Monday to Friday.

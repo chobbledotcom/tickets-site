@@ -811,11 +811,178 @@ export const SOCIAL_IMAGE_FACTS = {
       ],
     },
   ],
-  "record-repaired": [
+  "attendee-form": [
     {
-      fact: "A record whose private note cannot be decrypted still opens and still shows its counts, which are stored unencrypted, and saving over it restores a readable note without losing the counts.",
+      fact: "You can enter a booking yourself. The customer then appears on the attendee list for the listing you chose.",
       sources: [
-        "../tickets/specs/attendees/the-record-kept-about-someone.feature:66-81",
+        "../tickets/specs/attendees/adding-a-customer.feature:17-21",
+      ],
+    },
+  ],
+  "attendee-record": [
+    {
+      fact: "When an organiser adds Alice Hart to Pottery, her name appears on the attendee list. Her record shows the booking alongside her contact details.",
+      sources: [
+        "../tickets/specs/attendees/adding-a-customer.feature:17-21",
+      ],
+    },
+  ],
+  "day-pass-form": [
+    {
+      fact: "The day pass starts with every weekday selected and bookings from one to 90 days ahead.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:29-33",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:46-60",
+      ],
+    },
+  ],
+  "day-pass-page": [
+    {
+      fact: "A day pass has its own booking page. The form asks for the visit date and how many passes the visitor wants.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:29-33",
+      ],
+    },
+  ],
+  "donation-form": [
+    {
+      fact: "A donation listing allows a higher payment and the pricing form has a maximum price for that choice.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:53-57",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:59-62",
+        "../tickets/src/ui/templates/fields/listing.ts:367-377",
+        "../tickets/src/ui/templates/fields/listing.ts:399-410",
+      ],
+    },
+  ],
+  "donation-page": [
+    {
+      fact: "A donation listing lets the donor pay more than the starting price.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:53-57",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:59-62",
+      ],
+    },
+  ],
+  "hireable-item-form": [
+    {
+      fact: "The hireable item starts with a one-day booking duration. The form includes a choice of lengths.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:41-45",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:46-56",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:62-67",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:227-236",
+      ],
+    },
+  ],
+  "hireable-item-page": [
+    {
+      fact: "A hire listing gives the tent its own page. The form collects a phone number and address alongside the date and quantity.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:41-45",
+      ],
+    },
+  ],
+  "listing-form": [
+    {
+      fact: "Add a concert to a festival group. A customer can book from the group page and the booking appears on the concert list.",
+      sources: [
+        "../tickets/specs/bookings/book-through-the-site.feature:16-22",
+      ],
+    },
+  ],
+  "one-off-event-form": [
+    {
+      fact: "For a concert on one date, choose a one-off event. The form has space for a description and a location alongside the date and time.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:17-27",
+      ],
+    },
+  ],
+  "one-off-event-page": [
+    {
+      fact: "An editor sets the date and time for a one-off event. The concert page shows both before the buyer chooses how many tickets to book.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:17-21",
+      ],
+    },
+  ],
+  "online-digital-form": [
+    {
+      fact: "The digital product form selects email. The physical product form also selects address.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:35-39",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:74-75",
+      ],
+    },
+  ],
+  "online-digital-page": [
+    {
+      fact: "A digital product can have its own order page. In this example the form asks for a name and email, with no phone number or address.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:35-39",
+      ],
+    },
+  ],
+  "physical-product-form": [
+    {
+      fact: "The physical product form selects email and address as contact fields.",
+      sources: [
+        "../tickets/specs/access/what-an-editor-can-do.feature:34-39",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:74-75",
+      ],
+    },
+  ],
+  "physical-product-page": [
+    {
+      fact: "An editor can save a physical product listing. Its form asks for an email and address.",
+      sources: [
+        "../tickets/specs/access/what-an-editor-can-do.feature:34-39",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:74-75",
+      ],
+    },
+  ],
+  "public-booking-page": [
+    {
+      fact: "For a group booking, you can set a minimum as well as a maximum. This example offers zero or any number from three to ten.",
+      sources: [
+        "../tickets/specs/catalogue/a-listing-can-require-a-minimum-quantity.feature:41-45",
+      ],
+    },
+  ],
+  "subscription-form": [
+    {
+      fact: "A subscription form has an initial price, a recurring price and a payment interval. The initial interval is monthly.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:47-51",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:76-82",
+        "../tickets/src/ui/templates/fields/listing.ts:367-398",
+      ],
+    },
+  ],
+  "subscription-page": [
+    {
+      fact: "A club can sell a membership as a subscription. Its sign-up page shows the cost and asks for a name and email.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:47-51",
+      ],
+    },
+  ],
+  "weekly-event-form": [
+    {
+      fact: "A weekly event starts with one bookable weekday, one day of notice and a 90-day booking window.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:23-27",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:46-56",
+        "../tickets/src/ui/templates/admin/listings/form-sections.tsx:83-85",
+      ],
+    },
+  ],
+  "weekly-event-page": [
+    {
+      fact: "Set up a workshop as a weekly event. Each person chooses a date and a number of places on the same booking page.",
+      sources: [
+        "../tickets/specs/catalogue/each-listing-type-has-a-guide.feature:23-27",
       ],
     },
   ],

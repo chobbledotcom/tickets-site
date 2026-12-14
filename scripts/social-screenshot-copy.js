@@ -219,9 +219,85 @@ export const SOCIAL_SCREENSHOT_COPY = {
     heading: "Correct what a record says",
     body: "The counts a record holds and the note kept against it are yours to correct, and nobody but the organiser reads the note.",
   },
-  "record-repaired": {
-    heading: "Repair an unreadable note",
-    body: "If an encrypted note cannot be read, the record still opens and still shows what was counted, and saving over it gives a working record back.",
+  "attendee-form": {
+    heading: "Adding a customer by hand",
+    body: "You can enter a booking yourself. The customer then appears on the attendee list for the listing you chose.",
+  },
+  "attendee-record": {
+    heading: "What the organiser sees",
+    body: "When an organiser adds Alice Hart to Pottery, her name appears on the attendee list. Her record shows the booking alongside her contact details.",
+  },
+  "day-pass-form": {
+    heading: "Choosing days for a pass",
+    body: "Choose which days visitors can book. Here they can pick any day of the week, up to 90 days ahead.",
+  },
+  "day-pass-page": {
+    heading: "Day passes",
+    body: "A day pass has its own booking page. The form asks for the visit date and how many passes the visitor wants.",
+  },
+  "donation-form": {
+    heading: "Setting a donation range",
+    body: "Choose a starting amount and allow supporters to give more. The form also lets you set an upper limit for each gift.",
+  },
+  "donation-page": {
+    heading: "A starting amount for donations",
+    body: "A donation listing lets you set a minimum and accept more. Here the amount starts at £5.",
+  },
+  "hireable-item-form": {
+    heading: "Fixed or variable hire lengths",
+    body: "A hire listing can have a fixed duration. The form also has an option to let customers choose how many days to book.",
+  },
+  "hireable-item-page": {
+    heading: "Taking tent bookings",
+    body: "A hire listing gives the tent its own page. The form collects a phone number and address alongside the date and quantity.",
+  },
+  "listing-form": {
+    heading: "Selling from a group page",
+    body: "Add a concert to a festival group. A customer can book from the group page and the booking appears on the concert list.",
+  },
+  "one-off-event-form": {
+    heading: "Setting up a one-off event",
+    body: "For a concert on one date, choose a one-off event. The form has space for a description and a location alongside the date and time.",
+  },
+  "one-off-event-page": {
+    heading: "One date for a gig",
+    body: "An editor sets the date and time for a one-off event. The concert page shows both before the buyer chooses how many tickets to book.",
+  },
+  "online-digital-form": {
+    heading: "Contact fields for a download",
+    body: "Choose a digital product to sell an ebook. Its form starts with email selected and no delivery address.",
+  },
+  "online-digital-page": {
+    heading: "Contact details for an ebook",
+    body: "A digital product can have its own order page. In this example the form asks for a name and email, with no phone number or address.",
+  },
+  "physical-product-form": {
+    heading: "An address for merchandise",
+    body: "For a physical product, the order form can collect a delivery address as well as an email.",
+  },
+  "physical-product-page": {
+    heading: "A page for a physical product",
+    body: "An editor can put a product on sale. Here the public page for Pottery asks the buyer for a delivery address.",
+  },
+  "public-booking-page": {
+    heading: "Minimum quantities",
+    body: "For a group booking, you can set a minimum as well as a maximum. This example offers zero or any number from three to ten.",
+  },
+  "subscription-form": {
+    heading: "Club membership payments",
+    body: "Set the first payment and the amount Stripe charges each period. This club uses £30 for both and charges monthly.",
+  },
+  "subscription-page": {
+    heading: "Selling a subscription",
+    body: "A club can sell a membership as a subscription. Its sign-up page shows the cost and asks for a name and email.",
+  },
+  "weekly-event-form": {
+    heading: "A class every Monday",
+    body: "Choose the weekday for a recurring class. This workshop takes bookings at least one day and at most 90 days ahead.",
+  },
+  "weekly-event-page": {
+    heading: "A weekly workshop",
+    body: "Set up a workshop as a weekly event. Each person chooses a date and a number of places on the same booking page.",
   },
   "refunded-booking": {
     heading: "Refund a booking",

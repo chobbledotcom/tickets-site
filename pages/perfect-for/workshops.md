@@ -3,6 +3,7 @@ title: Workshops - Chobble Tickets
 meta_title: Ticketing for Workshops - Chobble Tickets
 meta_description: Ticketing for workshops and classes with no Chobble per-ticket platform fee, attendee data encrypted at rest and no attendee account required.
 permalink: /perfect-for/workshops/
+ticket_evidence_capture: weekly-event-page
 eleventyNavigation:
   key: Workshops
   parent: Perfect For
@@ -43,6 +44,14 @@ blocks:
         text: "Platform fees elsewhere: ~£15 per session"
       - icon: hugeicons:money-receive-square
         text: "Chobble Tickets: £0 per session"
+  - type: split-image
+    content: |
+      ## One link for a weekly workshop
+
+      For a [weekly class](/perfect-for/classes-and-courses/), send out the link to the workshop rather than a link for each session. The date choice sits above the number of places.
+    figure_src: /images/screenshots/weekly-event-page.png
+    figure_alt: Workshop booking page with a date selector and a separate quantity selector
+    figure_caption: 'The same Workshop page lets people choose a date and a number of places. <small><a href="https://github.com/chobbledotcom/tickets/blob/main/specs/catalogue/each-listing-type-has-a-guide.feature">(src)</a></small>'
   - type: split-icon-links
     content: |
       ## Replace email booking lists

@@ -1,6 +1,6 @@
 {
   "app": {
-    "commit": "815bc0f12ae97572dcac7718e76296356fe78b5f",
+    "commit": "8ce2123339b5932f859e6a22df46f65476fd7af5",
     "repository": "chobbledotcom/tickets"
   },
   "captures": {
@@ -14,7 +14,7 @@
         "height": 1128,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "80a4a0456458b725b826c609a7cacf3157cf9d9947d29a05cb797eea3b6ab2ae",
+        "sha256": "a6df2abead3a32b16c71f208ba58e1c06d021fe8e30302397cc52fa173383cd9",
         "src": "/images/screenshots/promo-codes-and-add-ons-checkout.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -69,10 +69,10 @@
       },
       "id": "api-keys-list",
       "image": {
-        "height": 1190,
+        "height": 1220,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "6c190a547ce8edb72e2024ff6c9b34746f8a1b631482bd06e7f5f879e48e3217",
+        "sha256": "7b525ae4e8adc3e5ef955d141ee5d1c773ee2e729d17f28e8b5a70325b582f37",
         "src": "/images/screenshots/api-keys-list.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -126,7 +126,7 @@
         "height": 500,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "114b436b082810bb3580598b54eeca60dd66cdeba483c8e9fd179f57172508c4",
+        "sha256": "81cab06cc632f6bddc8bb942f42983394a49405e190dc0eb2285d9b81f1b4300",
         "src": "/images/screenshots/attendee-csv-export.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -170,6 +170,98 @@
         "uri": "specs/attendees/downloading-the-attendee-list.feature"
       }
     },
+    "attendee-form": {
+      "case": {
+        "id": "add-customer.form-and-record",
+        "name": "The organiser adds a customer"
+      },
+      "id": "attendee-form",
+      "image": {
+        "height": 1058,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "3a9020a2f445d397c3562fe6b91c7199bc10e9d192f955bb37f59d40a26a1e90",
+        "src": "/images/screenshots/attendee-form.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 516
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The Add Customer page offers a quantity for each listing. A quantity of\none or more books the listing. Saving opens the customer record, and the\nlisting's attendee list names the customer.",
+        "id": "attendees.a-customer-can-be-added-by-hand",
+        "name": "A customer can be added by hand"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "the site sells a Pottery"
+        },
+        {
+          "keyword": "When",
+          "text": "the organiser adds \"Alice Hart\" as a customer for the Pottery"
+        },
+        {
+          "keyword": "Then",
+          "text": "the Pottery attendee list shows \"Alice Hart\""
+        }
+      ],
+      "story": {
+        "description": "An organiser can add a customer from the Add Customer page. They choose\nwhat the customer is buying, enter the customer's details, and save. The\ncustomer then appears on the listing.",
+        "id": "attendees.adding-a-customer",
+        "name": "The organiser adds a customer by hand",
+        "uri": "specs/attendees/adding-a-customer.feature"
+      }
+    },
+    "attendee-record": {
+      "case": {
+        "id": "add-customer.form-and-record",
+        "name": "The organiser adds a customer"
+      },
+      "id": "attendee-record",
+      "image": {
+        "height": 1471,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "6d4ce41e0779c263d2c30236ce7a3fcec3294b567c32c6014e03486d97037c5d",
+        "src": "/images/screenshots/attendee-record.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 1087
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The Add Customer page offers a quantity for each listing. A quantity of\none or more books the listing. Saving opens the customer record, and the\nlisting's attendee list names the customer.",
+        "id": "attendees.a-customer-can-be-added-by-hand",
+        "name": "A customer can be added by hand"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "the site sells a Pottery"
+        },
+        {
+          "keyword": "When",
+          "text": "the organiser adds \"Alice Hart\" as a customer for the Pottery"
+        },
+        {
+          "keyword": "Then",
+          "text": "the Pottery attendee list shows \"Alice Hart\""
+        }
+      ],
+      "story": {
+        "description": "An organiser can add a customer from the Add Customer page. They choose\nwhat the customer is buying, enter the customer's details, and save. The\ncustomer then appears on the listing.",
+        "id": "attendees.adding-a-customer",
+        "name": "The organiser adds a customer by hand",
+        "uri": "specs/attendees/adding-a-customer.feature"
+      }
+    },
     "backup-restore": {
       "case": {
         "id": "backup.restore-brings-back-bookings",
@@ -177,17 +269,17 @@
       },
       "id": "backup-restore",
       "image": {
-        "height": 1963,
+        "height": 1799,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "36d2be1ccc1d6dc21c3a2a7e4d3bce601320b272197fcf5811a1ad9de2277c3f",
+        "sha256": "97e384502c570ea8dfd9e4b28f1cb6ea285df3613307add91543e26f98127f8b",
         "src": "/images/screenshots/backup-restore.png",
         "viewport": {
           "deviceScaleFactor": 2,
           "height": 844,
           "width": 390
         },
-        "width": 792
+        "width": 772
       },
       "presentation": "branded",
       "rule": {
@@ -234,7 +326,7 @@
         "height": 1206,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "311c466d3e0d383ea73ffe5f241f966ffb6807def09d5b46eb2354326f983d45",
+        "sha256": "e0ba32061814d46c37e31e9ef7f4c8bfe1222de01ab142f456ad1fa2b0a335e2",
         "src": "/images/screenshots/deposits-and-balance-payments.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -285,10 +377,10 @@
       },
       "id": "bundle-booking-page",
       "image": {
-        "height": 1244,
+        "height": 1352,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "06d9ee3ce9e0348ba0f7c20cbd721bc5edde490883413750950e734faca427a0",
+        "sha256": "9b742cc1f7b084cfb5990b7193309656b0273e5a70991feb22f9bad8585f005b",
         "src": "/images/screenshots/garden-party-package-checkout.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -343,10 +435,10 @@
       },
       "id": "checked-in-on-the-day",
       "image": {
-        "height": 742,
+        "height": 652,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "6fe67fb74bfc6a549c2ef799e2e17cafb8200262b5577e0153057b8811662184",
+        "sha256": "d6f214f3b027ba76b55db7237c1afab5aef716f26e4742b175292fc611d0e27f",
         "src": "/images/screenshots/activity-log-summer-arts-fair.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -389,10 +481,10 @@
       },
       "id": "contact-record",
       "image": {
-        "height": 1256,
+        "height": 1656,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "91eb13da1f2d75179253207e21ced4d67c5e774ddfd3483e9529220ec23cd57c",
+        "sha256": "e81aa4189e3fb434cbdcda4255ac551ff8fdae0ee4947b2366cf121e62164e94",
         "src": "/images/screenshots/manual-attendee-community-supper.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -444,6 +536,190 @@
         "uri": "specs/attendees/the-record-kept-about-someone.feature"
       }
     },
+    "day-pass-form": {
+      "case": {
+        "id": "guide-listing-type.day-pass",
+        "name": "The editor adds a day pass for its guide"
+      },
+      "id": "day-pass-form",
+      "image": {
+        "height": 464,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "36d4558f895c088ac825c90ba05411140d6401ea2720dc65849ebcf31cff8cab",
+        "src": "/images/screenshots/day-pass-form.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 692
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"day-pass\" listing called Pass for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Pass is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
+    "day-pass-page": {
+      "case": {
+        "id": "guide-listing-type.day-pass",
+        "name": "The editor adds a day pass for its guide"
+      },
+      "id": "day-pass-page",
+      "image": {
+        "height": 709,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "26609559e10404b8e81027529f73adeae24e5635058ef6c9bac8abac119f94cc",
+        "src": "/images/screenshots/day-pass-page.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 692
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"day-pass\" listing called Pass for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Pass is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
+    "donation-form": {
+      "case": {
+        "id": "guide-listing-type.donation",
+        "name": "The editor adds a donation for its guide"
+      },
+      "id": "donation-form",
+      "image": {
+        "height": 859,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "b7eb16010b668212bd483d8f1a4d2b9e6e29b9db87357e142a40a1578761c12c",
+        "src": "/images/screenshots/donation-form.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 690
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"donation\" listing called Gift for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Gift is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
+    "donation-page": {
+      "case": {
+        "id": "guide-listing-type.donation",
+        "name": "The editor adds a donation for its guide"
+      },
+      "id": "donation-page",
+      "image": {
+        "height": 645,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "df154e2573cbe6e25dc28224032b77138e18fbe56760c4b3db4f0305492c9e3f",
+        "src": "/images/screenshots/donation-page.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 690
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"donation\" listing called Gift for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Gift is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
     "editor-listings-without-takings": {
       "case": {
         "id": "editors.the-listings-show-no-money",
@@ -451,10 +727,10 @@
       },
       "id": "editor-listings-without-takings",
       "image": {
-        "height": 400,
+        "height": 494,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "a58163dc9be4bd6a97bfcb01306a763de438a8123476d69678a30ce7a1ed0a5d",
+        "sha256": "0556bb04c819667e7b7896f9bbd50774835fe23e825a708f6e63cd3707c4ab96",
         "src": "/images/screenshots/editor-listings-without-takings.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -501,17 +777,17 @@
       },
       "id": "free-headcount-no-money",
       "image": {
-        "height": 2083,
+        "height": 105,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "b3abdd4ac6a84e65d038e8a52c34f0889f9681b42df74db429eddccb75b33a61",
+        "sha256": "4388187ec97e03c6983131ab9d7e5fb7c2f2f9ae2218e1c631bf349083bd16fc",
         "src": "/images/screenshots/free-headcount-no-money.png",
         "viewport": {
           "deviceScaleFactor": 2,
           "height": 844,
           "width": 390
         },
-        "width": 784
+        "width": 766
       },
       "presentation": "branded",
       "rule": {
@@ -551,10 +827,10 @@
       },
       "id": "group-booking-arrives",
       "image": {
-        "height": 922,
+        "height": 832,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "524f0c38d15e79f03d6f165769e10ddc4cca22a438acc301f90790c742b850b6",
+        "sha256": "7d4d7cb202b25381253652b6e0d0f2244d825d1c38bb7b6dfe0da8fd742f7cbf",
         "src": "/images/screenshots/the-tempest-group-checkout.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -564,6 +840,152 @@
         "width": 844
       },
       "presentation": "branded",
+      "rule": {
+        "description": "The customer keeps a ticket, and the organiser sees the person, their\ncontact details, and the answer they chose.",
+        "id": "bookings.group-page-takes-a-booking",
+        "name": "A booking made on a group page reaches the organiser in full"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "the organiser has a Summer Concert listing in the Summer Festival group that asks for a t-shirt size"
+        },
+        {
+          "keyword": "When",
+          "text": "a customer books one Summer Concert place and picks the Medium size"
+        },
+        {
+          "keyword": "Then",
+          "text": "the customer can open a ticket for Summer Concert"
+        },
+        {
+          "keyword": "And",
+          "text": "the Summer Concert attendee list shows the customer, their email, and one place"
+        },
+        {
+          "keyword": "And",
+          "text": "the Summer Concert list download shows the customer picked Medium"
+        }
+      ],
+      "story": {
+        "description": "An organiser builds a listing, asks the customer a question, and shows the\nlisting on a group page. A customer books a place, keeps a ticket, and the\norganiser sees the booking and the answer.",
+        "id": "bookings.book-through-the-site",
+        "name": "A customer books a listing the organiser set up",
+        "uri": "specs/bookings/book-through-the-site.feature"
+      }
+    },
+    "hireable-item-form": {
+      "case": {
+        "id": "guide-listing-type.hireable-item",
+        "name": "The editor adds a hireable item for its guide"
+      },
+      "id": "hireable-item-form",
+      "image": {
+        "height": 438,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "a36d33e5a70d8acc16f1bd08f80f0a2a5dba919e0dd3870c1a45a2956aab94aa",
+        "src": "/images/screenshots/hireable-item-form.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 692
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"hireable-item\" listing called Tent for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Tent is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
+    "hireable-item-page": {
+      "case": {
+        "id": "guide-listing-type.hireable-item",
+        "name": "The editor adds a hireable item for its guide"
+      },
+      "id": "hireable-item-page",
+      "image": {
+        "height": 953,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "a73e1f72d1ef3c8bdaae0f51afc423ba6e1f7d578e757af1610f904811f665be",
+        "src": "/images/screenshots/hireable-item-page.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 692
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"hireable-item\" listing called Tent for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Tent is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
+    "listing-form": {
+      "case": {
+        "id": "booking.group-page-journey",
+        "name": "A customer books a place on a group page"
+      },
+      "id": "listing-form",
+      "image": {
+        "height": 885,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "42e828d27720ac234f1a04161bafaad5f5c73bd31c9a0c88c0afc6a32d0709f0",
+        "src": "/images/screenshots/listing-form.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 690
+      },
+      "presentation": "canonical",
       "rule": {
         "description": "The customer keeps a ticket, and the organiser sees the person, their\ncontact details, and the answer they chose.",
         "id": "bookings.group-page-takes-a-booking",
@@ -608,7 +1030,7 @@
         "height": 476,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "8a040fda43c19b960a4aee3924b3ab7374bdf156be8c8006ecce43a338408f16",
+        "sha256": "9d8846a88ba60b044cf0333c01aa739c0aabb49d9a6c9f61b2bf5578780c6b6b",
         "src": "/images/screenshots/summer-arts-fair-ledger.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -662,7 +1084,7 @@
         "height": 476,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "128ca299bb1eba00790df9d1f1114939532d62a097fc14b960fd348c680a1c72",
+        "sha256": "5010615a65eb56d08c0979026e33e197d8dfd42d90d9b29e2a3db9ab4e2b9e60",
         "src": "/images/screenshots/maintenance-cost-on-a-room.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -705,17 +1127,17 @@
       },
       "id": "one-days-audience",
       "image": {
-        "height": 1482,
+        "height": 1860,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "4291538b9e80b94230df53f1286f5c38f20f3bb7fdd9f0149d54087201dcfedf",
+        "sha256": "9ad5e991b1218a3d8ff403c5c1d7499145f9edb76b5be36bcc79876e01aecff4",
         "src": "/images/screenshots/one-days-audience.png",
         "viewport": {
           "deviceScaleFactor": 2,
           "height": 844,
           "width": 390
         },
-        "width": 782
+        "width": 769
       },
       "presentation": "branded",
       "rule": {
@@ -764,6 +1186,190 @@
         "uri": "specs/attendees/writing-to-the-people-who-booked.feature"
       }
     },
+    "one-off-event-form": {
+      "case": {
+        "id": "guide-listing-type.one-off-event",
+        "name": "The editor adds an event for its guide"
+      },
+      "id": "one-off-event-form",
+      "image": {
+        "height": 739,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "f43009cab38f703cb54697ee471162be9c3f990a3d1de4dec0950009f1c5f5ee",
+        "src": "/images/screenshots/one-off-event-form.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 690
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"one-off-event\" listing called Concert for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Concert is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
+    "one-off-event-page": {
+      "case": {
+        "id": "guide-listing-type.one-off-event",
+        "name": "The editor adds an event for its guide"
+      },
+      "id": "one-off-event-page",
+      "image": {
+        "height": 632,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "1502f6fa9810cda593d95e0de6e0ad495559d77a73648b24f8b55be5b93669d6",
+        "src": "/images/screenshots/one-off-event-page.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 690
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"one-off-event\" listing called Concert for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Concert is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
+    "online-digital-form": {
+      "case": {
+        "id": "guide-listing-type.online-digital",
+        "name": "The editor adds a digital product for its guide"
+      },
+      "id": "online-digital-form",
+      "image": {
+        "height": 780,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "d1bccd1c72eba5e58a8840637ee1b63ede0a31e142a4893e31caa7023c8065cb",
+        "src": "/images/screenshots/online-digital-form.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 690
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"online-digital\" listing called Ebook for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Ebook is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
+    "online-digital-page": {
+      "case": {
+        "id": "guide-listing-type.online-digital",
+        "name": "The editor adds a digital product for its guide"
+      },
+      "id": "online-digital-page",
+      "image": {
+        "height": 516,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "07e58e4ddceb5e90b40e6efe0a0fbaf6de1e990b3fe28b9bc018057b39a42667",
+        "src": "/images/screenshots/online-digital-page.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 690
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"online-digital\" listing called Ebook for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Ebook is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
     "page-anybody-can-read": {
       "case": {
         "id": "site-pages.written-and-readable",
@@ -774,7 +1380,7 @@
         "height": 772,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "9d33eea9fc5b64421e45b1203ed7ace529b9839e1cdcdc9317c96d28ec756dd5",
+        "sha256": "cf002137e5a15dd71bb8b9832345c7ef43357552d614d67216e9295aadd56bb0",
         "src": "/images/screenshots/oakfield-public-website.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -824,7 +1430,7 @@
         "height": 444,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "e92d898b41caf109808e9d6dac8ff773a4cee3c149934727648ded7623f43968",
+        "sha256": "2d102626e65ddc6ca2b54d98b4ecf0bc10807f310b291e3ed2bfaab2011c187a",
         "src": "/images/screenshots/summer-appeal-purchase.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -875,10 +1481,10 @@
       },
       "id": "payment-provider-choice",
       "image": {
-        "height": 2486,
+        "height": 3836,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "a24685093c7dc39bec77cd46b518ede7924b9a8fc6de474f502b924fbccbfcdc",
+        "sha256": "01b6278672daaf21974b33d9c17dd642f3a2fca1b4ebbccc349223bd64f9d7a9",
         "src": "/images/screenshots/payment-provider-choice.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -914,6 +1520,106 @@
         "uri": "specs/payments/payment-provider-choice.feature"
       }
     },
+    "physical-product-form": {
+      "case": {
+        "id": "editors.adding-a-listing",
+        "name": "The editor adds something to sell"
+      },
+      "id": "physical-product-form",
+      "image": {
+        "height": 780,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "04237e3a4579ae4442d0267b9ef201123044603b0b7f74f143126366730516fa",
+        "src": "/images/screenshots/physical-product-form.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 690
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "Making and changing listings is their job, so the pages for it are theirs\nto use and what they save really is saved. Saving leaves them on the thing\nthey just made, where they can carry on and where the site can tell them it\nworked.",
+        "id": "access.an-editor-writes-what-the-site-says",
+        "name": "An editor writes what the site says"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a listing called Pottery"
+        },
+        {
+          "keyword": "Then",
+          "text": "Pottery is one of the things the site sells"
+        },
+        {
+          "keyword": "And",
+          "text": "Sam is left on Pottery, with the site saying it saved"
+        }
+      ],
+      "story": {
+        "description": "An owner can let somebody help with what the site says without letting them\nnear the people who have booked. That helper is an editor: they write and\nchange listings, groups and site pages, and that is the whole of it. They\nare never shown a customer's details, what anything earned, or the settings\nthat run the site — and they hold no key that could open those details even\nif they found a way to the page.",
+        "id": "access.what-an-editor-can-do",
+        "name": "An owner gives someone the run of the listings, and nothing else",
+        "uri": "specs/access/what-an-editor-can-do.feature"
+      }
+    },
+    "physical-product-page": {
+      "case": {
+        "id": "editors.adding-a-listing",
+        "name": "The editor adds something to sell"
+      },
+      "id": "physical-product-page",
+      "image": {
+        "height": 661,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "99546c862ed144e09b00976abc0e300f439e860a61297bb3b4c79c4e64968ae8",
+        "src": "/images/screenshots/physical-product-page.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 690
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "Making and changing listings is their job, so the pages for it are theirs\nto use and what they save really is saved. Saving leaves them on the thing\nthey just made, where they can carry on and where the site can tell them it\nworked.",
+        "id": "access.an-editor-writes-what-the-site-says",
+        "name": "An editor writes what the site says"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a listing called Pottery"
+        },
+        {
+          "keyword": "Then",
+          "text": "Pottery is one of the things the site sells"
+        },
+        {
+          "keyword": "And",
+          "text": "Sam is left on Pottery, with the site saying it saved"
+        }
+      ],
+      "story": {
+        "description": "An owner can let somebody help with what the site says without letting them\nnear the people who have booked. That helper is an editor: they write and\nchange listings, groups and site pages, and that is the whole of it. They\nare never shown a customer's details, what anything earned, or the settings\nthat run the site — and they hold no key that could open those details even\nif they found a way to the page.",
+        "id": "access.what-an-editor-can-do",
+        "name": "An owner gives someone the run of the listings, and nothing else",
+        "uri": "specs/access/what-an-editor-can-do.feature"
+      }
+    },
     "place-lost-while-paying": {
       "case": {
         "id": "payment.place-lost",
@@ -924,7 +1630,7 @@
         "height": 536,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "5f2e65a3a6183fda3d4ac6abdff52f7ba709c162707d1231d930ede3cbf640a6",
+        "sha256": "d46cb024dbb2d206b9f9585d7a18873e6dc54ff99bd9cb105a2975b82e0e088d",
         "src": "/images/screenshots/place-lost-while-paying.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -968,6 +1674,52 @@
         "uri": "specs/payments/capacity-after-payment.feature"
       }
     },
+    "public-booking-page": {
+      "case": {
+        "id": "minimum-quantity.choices-skip-below-the-minimum",
+        "name": "The choices offered start at the minimum"
+      },
+      "id": "public-booking-page",
+      "image": {
+        "height": 582,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "d65931c8a94d77994454c40e6bf30c69e1ff7971f6d18bc0d524fea86de192b5",
+        "src": "/images/screenshots/public-booking-page.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 690
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The listing's own booking page offers a choice of none, and then every\nnumber from the minimum upward. Somebody who sends a smaller number\nanyway is turned away for that reason and leaves nothing behind. When\nfewer places remain than the minimum, nothing small enough can be bought,\nso the listing shows as sold out.",
+        "id": "catalogue.buyers-choose-none-or-at-least-the-minimum",
+        "name": "A buyer chooses none, or at least the minimum"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "the site sells a Pottery selling at least 3 and at most 10 per purchase"
+        },
+        {
+          "keyword": "When",
+          "text": "a visitor opens the Pottery's booking page"
+        },
+        {
+          "keyword": "Then",
+          "text": "the Pottery offers none, or any number from 3 to 10"
+        }
+      ],
+      "story": {
+        "description": "An owner who sells in fixed batches — tables of eight, bundles of three —\nsets the smallest number a customer can buy in one purchase. The listing's\npage then offers none, or at least that minimum, and a purchase smaller\nthan it buys nothing.",
+        "id": "catalogue.a-listing-can-require-a-minimum-quantity",
+        "name": "A listing can require a minimum quantity",
+        "uri": "specs/catalogue/a-listing-can-require-a-minimum-quantity.feature"
+      }
+    },
     "qr-code-check-in": {
       "case": {
         "id": "door.someone-still-to-arrive-can-be-picked",
@@ -975,10 +1727,10 @@
       },
       "id": "qr-code-check-in",
       "image": {
-        "height": 607,
+        "height": 401,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "5378179493ab41653412cf30bbaf4c3e4f661a37fb32f6bbc27f1e764dae9c75",
+        "sha256": "11b015ba40f5ba516a68659402b2976b00dbbeb9931b2df56fb37999c724895b",
         "src": "/images/screenshots/qr-code-check-in.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1017,10 +1769,10 @@
       },
       "id": "record-put-right",
       "image": {
-        "height": 1256,
+        "height": 1656,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "2435a0a12c0867303d497bd0e222c7fb9fff2e8315fa970fdb2856245316e02e",
+        "sha256": "08919dedf39787dbca8fa2fc2d1013b934b00034828089ffb938d89aecf81248",
         "src": "/images/screenshots/record-put-right.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1072,68 +1824,6 @@
         "uri": "specs/attendees/the-record-kept-about-someone.feature"
       }
     },
-    "record-repaired": {
-      "case": {
-        "id": "contact-record.repairing-an-unreadable-record",
-        "name": "The organiser opens a record whose note cannot be read"
-      },
-      "id": "record-repaired",
-      "image": {
-        "height": 1256,
-        "mediaType": "image/png",
-        "profile": "mobile",
-        "sha256": "c7cb17b0cccf7a79596565356e61239208a033380fe6a421770c29ca8874873c",
-        "src": "/images/screenshots/record-repaired.png",
-        "viewport": {
-          "deviceScaleFactor": 2,
-          "height": 844,
-          "width": 390
-        },
-        "width": 828
-      },
-      "presentation": "branded",
-      "rule": {
-        "description": "If the private note becomes unreadable, the page still opens and still shows\nthe counts, which are kept in plain sight. The organiser can save over it\nand get a working record back without losing what was counted.",
-        "id": "attendees.a-record-the-site-cannot-read-can-still-be-repaired",
-        "name": "A record the site cannot read can still be opened and repaired"
-      },
-      "steps": [
-        {
-          "keyword": "Given",
-          "text": "Sam's record cannot be read, but says 5 site bookings and 9 visits"
-        },
-        {
-          "keyword": "When",
-          "text": "the organiser opens Sam's record"
-        },
-        {
-          "keyword": "Then",
-          "text": "the record shows Sam booked 5 times through the site"
-        },
-        {
-          "keyword": "And",
-          "text": "the record shows Sam has visited 9 times"
-        },
-        {
-          "keyword": "When",
-          "text": "the organiser saves Sam's record again with the note \"Repaired\""
-        },
-        {
-          "keyword": "Then",
-          "text": "the note kept about Sam is \"Repaired\""
-        },
-        {
-          "keyword": "And",
-          "text": "Sam is still counted as having booked 5 times and visited 9"
-        }
-      ],
-      "story": {
-        "description": "The site keeps a little history for each person who deals with it: how many\ntimes they booked, how often they have been in touch, and a private note only\nthe organiser sees. It is filed under a one-way code made from their email, so\nthe address itself is never stored. The organiser can read that record and put\nit right whenever it is wrong.",
-        "id": "attendees.the-record-kept-about-someone",
-        "name": "An organiser reads and corrects the record kept about someone",
-        "uri": "specs/attendees/the-record-kept-about-someone.feature"
-      }
-    },
     "refunded-booking": {
       "case": {
         "id": "payment.refund-undoes-the-sale",
@@ -1144,7 +1834,7 @@
         "height": 1242,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "c9e29027061c6956ea447d720bdce833ce5e2b875816943102a1be020e2d5dc7",
+        "sha256": "debfe0ec4a9faae18c9dad0991cbfd412254dc7b146cb1bbfc23c55ed1e044ed",
         "src": "/images/screenshots/refunded-booking.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1195,10 +1885,10 @@
       },
       "id": "servicing-studio-floor-hold",
       "image": {
-        "height": 744,
+        "height": 1100,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "5d55153edfe7f05d3cb7c3353e6bb13952cab38749cf4c861273df19df3e2486",
+        "sha256": "3468f0e958cf0da1a5684928ab21dfd88482acfd3985daa36903dc022523e9b7",
         "src": "/images/screenshots/servicing-studio-floor-hold.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1248,7 +1938,7 @@
         "height": 806,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "45563875452f1b65024ed86ef0825178c6cc0dc642e1e8bb7c4b0c30cd2eff0e",
+        "sha256": "019970c5bba399198c657837fa6d722d63ac99e2003dd2000916d79fa7cb15b9",
         "src": "/images/screenshots/oakfield-homepage-editor.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1295,10 +1985,10 @@
       },
       "id": "stay-length-on-the-page",
       "image": {
-        "height": 1160,
+        "height": 2754,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "bcf572d7a51361d8bf13d206515cba112dbd34b60dc8e09fe1656034dd5c6c61",
+        "sha256": "845fa72b34263a0eb1b0230cf2d77851b69a0be7d5c774de3417ececab9b5687",
         "src": "/images/screenshots/multi-day-hire.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1334,6 +2024,98 @@
         "uri": "specs/bookings/changing-how-long-a-stay-lasts.feature"
       }
     },
+    "subscription-form": {
+      "case": {
+        "id": "guide-listing-type.subscription",
+        "name": "The editor adds a subscription for its guide"
+      },
+      "id": "subscription-form",
+      "image": {
+        "height": 859,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "e9b77d7c4492c1be30a7a20aea2c478085242ce5848b737e9e602f50e508b799",
+        "src": "/images/screenshots/subscription-form.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 692
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"subscription\" listing called Club for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Club is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
+    "subscription-page": {
+      "case": {
+        "id": "guide-listing-type.subscription",
+        "name": "The editor adds a subscription for its guide"
+      },
+      "id": "subscription-page",
+      "image": {
+        "height": 574,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "ff6d3d0cd437f971f3190990812336f5c04bde1bdde790795814dbc9456012b4",
+        "src": "/images/screenshots/subscription-page.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 692
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"subscription\" listing called Club for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Club is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
     "team-and-roles": {
       "case": {
         "id": "editors.joining-from-an-invite",
@@ -1344,7 +2126,7 @@
         "height": 594,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "c28eb08b9adaff2b76deb33be7268b219dcb0e10a2fb4b1ffeab63514a5b8cc2",
+        "sha256": "a05c1f4794bb26c8536eb8faffff84c185842c00a74b9b47283dcdebb9bc4c26",
         "src": "/images/screenshots/riverside-events-team.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1391,10 +2173,10 @@
       },
       "id": "volunteer-shift-form",
       "image": {
-        "height": 1722,
+        "height": 1880,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "4a9d28426f4713997a529ff3c759686eaae5f96146f28ea7d64e768577668b13",
+        "sha256": "1c518dd0cd56604a49122fc493752e94110866c7c180b174ab9e824af0d326ad",
         "src": "/images/screenshots/summer-fair-volunteer-form.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1432,6 +2214,98 @@
         "id": "bookings.volunteer-sign-up",
         "name": "A volunteer signs up for a free shift",
         "uri": "specs/bookings/volunteer-sign-up.feature"
+      }
+    },
+    "weekly-event-form": {
+      "case": {
+        "id": "guide-listing-type.weekly-event",
+        "name": "The editor adds a weekly class for its guide"
+      },
+      "id": "weekly-event-form",
+      "image": {
+        "height": 466,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "4f8aab9c4472f5828a2176b0dc206305ad360edb39a4a04e2564ffdee0bbd4b5",
+        "src": "/images/screenshots/weekly-event-form.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 694
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"weekly-event\" listing called Workshop for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Workshop is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
+      }
+    },
+    "weekly-event-page": {
+      "case": {
+        "id": "guide-listing-type.weekly-event",
+        "name": "The editor adds a weekly class for its guide"
+      },
+      "id": "weekly-event-page",
+      "image": {
+        "height": 711,
+        "mediaType": "image/png",
+        "profile": "desktop",
+        "sha256": "d55b3df24a07917a894b86f81993d5b4ff311047673600e389011957cccda253",
+        "src": "/images/screenshots/weekly-event-page.png",
+        "viewport": {
+          "deviceScaleFactor": 1,
+          "height": 720,
+          "width": 1280
+        },
+        "width": 694
+      },
+      "presentation": "canonical",
+      "rule": {
+        "description": "The editor chooses the type on the picker, fills the form the site offers,\nand saves. The saved listing then has its own public page. The guide names\na capture of each page.",
+        "id": "catalogue.each-listing-type-leaves-its-pages",
+        "name": "Each listing type leaves a form and a public page for its guide"
+      },
+      "steps": [
+        {
+          "keyword": "Given",
+          "text": "Sam is signed in as an editor"
+        },
+        {
+          "keyword": "When",
+          "text": "Sam adds a \"weekly-event\" listing called Workshop for its guide"
+        },
+        {
+          "keyword": "Then",
+          "text": "Workshop is one of the things the site sells"
+        }
+      ],
+      "story": {
+        "description": "A guide video uses the real form and public page of one listing type. The\neditor creates one listing of each type, so the guide has the form and the\npublic page to show.",
+        "id": "catalogue.each-listing-type-has-a-guide",
+        "name": "Each listing type has a guide",
+        "uri": "specs/catalogue/each-listing-type-has-a-guide.feature"
       }
     }
   },

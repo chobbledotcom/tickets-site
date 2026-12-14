@@ -1,7 +1,7 @@
 ---
 title: Chobble Tickets Screenshots
 meta_title: Chobble Tickets Screenshot Gallery
-meta_description: A gallery of screenshots from Chobble Tickets showing the dashboard, checkout flows, attendee tools, logistics and reporting on a phone.
+meta_description: Screenshots of Chobble Tickets on phones and computers, from setting up a listing to taking bookings, checking tickets and recording payments.
 permalink: /gallery/
 eleventyNavigation:
   key: Gallery
@@ -11,7 +11,7 @@ blocks:
     content: |-
       # Chobble Tickets in pictures
 
-      These screenshots show Chobble Tickets pages on a phone, from public booking pages to the tools organisers use behind them. To try the software rather than look at it, open one of the demo sites on the [examples page](/examples/).
+      These screenshots show the forms you fill in as an organiser and the pages your customers see on a phone or computer. You can try the booking pages on the [demo sites](/examples/).
   - type: markdown
     content: |
       ## Where the pictures come from
@@ -21,7 +21,7 @@ blocks:
       from a group page or an organiser downloading an attendee list. Each
       one is dressed in a made-up organiser's branding, so names like
       Oakfield or the Retreat are examples rather than customers. Where a
-      screenshot comes from a test case, its feature page links to that
+      screenshot comes from a test case, the page that shows it links to that
       test case.
 
       The test cases are written as plain English scenarios and run against
@@ -122,8 +122,6 @@ blocks:
         caption: The note left when a payment arrives after the last place has gone.
       - image: /images/screenshots/record-put-right__facebook.png
         caption: A contact record whose counts and private note the organiser has corrected.
-      - image: /images/screenshots/record-repaired__facebook.png
-        caption: A record that opened and kept its counts after its encrypted note could not be read.
       - image: /images/screenshots/refunded-booking__facebook.png
         caption: One booking's money after a refund, adding up to nothing owed.
       - image: /images/screenshots/activity-log-summer-arts-fair__facebook.png
@@ -140,6 +138,54 @@ blocks:
         caption: An editor's listing view, with no money columns.
       - image: /images/screenshots/order-widget-cart__facebook.png
         caption: The order widget — a cart placed over an existing website.
+  - type: markdown
+    content: |
+      ## From the listing form to the booking page
+
+      The next pictures pair the settings an organiser chooses with the page a customer sees. The last two show a booking the organiser enters by hand.
+  - type: gallery
+    aspect_ratio: "1200/630"
+    items:
+      - image: /images/screenshots/listing-form__facebook.png
+        caption: A concert listing linked to a festival group.
+      - image: /images/screenshots/one-off-event-form__facebook.png
+        caption: The basic details of a one-off event.
+      - image: /images/screenshots/one-off-event-page__facebook.png
+        caption: A concert with one date and a choice of ticket quantity.
+      - image: /images/screenshots/weekly-event-form__facebook.png
+        caption: A weekly class with bookings open one to 90 days ahead.
+      - image: /images/screenshots/weekly-event-page__facebook.png
+        caption: A date choice for a weekly workshop.
+      - image: /images/screenshots/day-pass-form__facebook.png
+        caption: A day pass set up for all seven days.
+      - image: /images/screenshots/day-pass-page__facebook.png
+        caption: The public booking form for a day pass.
+      - image: /images/screenshots/hireable-item-form__facebook.png
+        caption: The hire length setting for a tent.
+      - image: /images/screenshots/hireable-item-page__facebook.png
+        caption: A tent hire booking with a date and quantity.
+      - image: /images/screenshots/physical-product-form__facebook.png
+        caption: Contact fields for a product that needs posting.
+      - image: /images/screenshots/physical-product-page__facebook.png
+        caption: A shop order form in the colours of a pottery studio.
+      - image: /images/screenshots/online-digital-form__facebook.png
+        caption: The contact options on a digital product form.
+      - image: /images/screenshots/online-digital-page__facebook.png
+        caption: A digital product order with two contact fields.
+      - image: /images/screenshots/subscription-form__facebook.png
+        caption: A monthly club membership with the first and later prices set separately.
+      - image: /images/screenshots/subscription-page__facebook.png
+        caption: A club subscription with a £30 total.
+      - image: /images/screenshots/donation-form__facebook.png
+        caption: A donation listing with a minimum and maximum gift.
+      - image: /images/screenshots/donation-page__facebook.png
+        caption: A donation form that accepts gifts of £5 or more.
+      - image: /images/screenshots/public-booking-page__facebook.png
+        caption: A booking page for an order of three to ten places.
+      - image: /images/screenshots/attendee-form__facebook.png
+        caption: The form for adding a customer to the Pottery list.
+      - image: /images/screenshots/attendee-record__facebook.png
+        caption: The name, email and booking on a customer record.
   - type: cta
     button:
       text: Start for £5
