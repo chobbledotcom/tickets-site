@@ -1,6 +1,6 @@
 {
   "app": {
-    "commit": "8ce2123339b5932f859e6a22df46f65476fd7af5",
+    "commit": "d7f265c8f52683e0b1df820f03985cc433fb7e12",
     "repository": "chobbledotcom/tickets"
   },
   "captures": {
@@ -126,7 +126,7 @@
         "height": 500,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "4bf4b26a7bf4a36c16424b35aaecd6a641d11e2a77a9a270b943dfdff56dd9a4",
+        "sha256": "dfa2cddc38346e3360c891b9855cc24cbaa556161bd8fcd4898b543080d0f8cf",
         "src": "/images/screenshots/attendee-csv-export.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -730,7 +730,7 @@
         "height": 494,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "c8336735109dce8c9d0ddd76be3e1e6528187fd21e06ee5e950c4170bf6769ae",
+        "sha256": "4291f79354c3cda438764d30a8ff6b33ec74f60c910b1571e13191fbfa89ce1b",
         "src": "/images/screenshots/editor-listings-without-takings.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1084,7 +1084,7 @@
         "height": 476,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "3f714d4d9e20cdc0da3567f5f707602bf655026ad01f090156c9acde6d651c3f",
+        "sha256": "d5da880f6adaef3dda6fb1e792c9dd13a53a3c97f166ad769f63d3fc2a37d4e4",
         "src": "/images/screenshots/maintenance-cost-on-a-room.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1130,7 +1130,7 @@
         "height": 1860,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "df4ef4932b9ba3b7e061969409406c40ce3bf1bc292948cb0237688f3bbd0cee",
+        "sha256": "4c10888c2fb461c2ed05a0031470baefa5db4e726c305a7fa27655e626dadbb5",
         "src": "/images/screenshots/one-days-audience.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1885,10 +1885,10 @@
       },
       "id": "servicing-studio-floor-hold",
       "image": {
-        "height": 1100,
+        "height": 1534,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "184deda5b3e3f6ca4f7718e182ba23bbedcbfc2a6a394d49815ba362239f76ce",
+        "sha256": "ec566098017f3e4c3cabae5f19b5e0853ac9341b69a84256b776479ece085810",
         "src": "/images/screenshots/servicing-studio-floor-hold.png",
         "viewport": {
           "deviceScaleFactor": 2,
@@ -1988,7 +1988,7 @@
         "height": 2754,
         "mediaType": "image/png",
         "profile": "mobile",
-        "sha256": "0505cbb9f48217671e74e151e897affb0fbabaa64bc83b4bae84ef46f5c63f85",
+        "sha256": "b02d02c98c76c50c72e510a756e821b3f4971e39921b52852056d6a4f2a5dbe9",
         "src": "/images/screenshots/multi-day-hire.png",
         "viewport": {
           "deviceScaleFactor": 2,
