@@ -65,7 +65,13 @@ blocks:
       - image: /images/screenshots/summer-fair-volunteer-form__facebook.png
         caption: A volunteer sign-up page with three shifts of eight places and an access-needs question.
       - image: /images/screenshots/custom-questions-checkout__facebook.png
-        caption: Custom questions at checkout — bread experience and food allergies.
+        caption: Custom questions at checkout - bread experience and food allergies.
+      - image: /images/screenshots/custom-questions-admin-setup__facebook.png
+        caption: Adding a free-text question in admin set to ask once per item.
+      - image: /images/screenshots/custom-questions-per-item__facebook.png
+        caption: Per-item checkout questions collecting each pupil's name and custom T-shirt print in one order.
+      - image: /images/screenshots/custom-questions-admin-answers__facebook.png
+        caption: Admin booking record showing per-item pupil names and custom T-shirt prints beside each listing.
       - image: /images/screenshots/industry-catering-booking__facebook.png
         caption: A catering checkout with guest requirements and a paid crockery extra.
       - image: /images/screenshots/deposits-and-balance-payments__facebook.png

@@ -1,4 +1,5 @@
 import {
+  blurActiveElement,
   createListing,
   createQuestion,
   enableFeature,
@@ -82,10 +83,11 @@ main .order-summary-message {
         unit_price: "3.00",
       },
     });
-    const classQuestionId = await createQuestion(context, {
+    const pupilQuestionId = await createQuestion(context, {
+      answerLevel: "quantity",
       assignAll: true,
       displayType: "free_text",
-      text: "Class",
+      text: "Pupil name and class",
     });
     const allergyQuestionId = await createQuestion(context, {
       assignAll: true,
@@ -96,12 +98,22 @@ main .order-summary-message {
     await context.page.goto(await publicPathFor(context.page, listingId));
     await setFormValues(context.page, "main form", {
       name: "Amira Khan",
-      [`question_${classQuestionId}`]: "4B",
       [`question_${allergyQuestionId}`]: "No nuts",
     });
     await context.page
       .locator(`[name="quantity${listingId}"]`)
-      .selectOption("1");
-    await waitForOrderTotal(context.page, "£3");
+      .selectOption("2");
+    const firstPupil = context.page.locator(
+      `[name="question${pupilQuestionId}_line${listingId}_0_0_ticket0"]`,
+    );
+    const secondPupil = context.page.locator(
+      `[name="question${pupilQuestionId}_line${listingId}_0_0_ticket1"]`,
+    );
+    await firstPupil.waitFor({ state: "visible" });
+    await firstPupil.fill("Zara Khan (4B)");
+    await secondPupil.waitFor({ state: "visible" });
+    await secondPupil.fill("Tariq Khan (2A)");
+    await waitForOrderTotal(context.page, "£6");
+    await blurActiveElement(context.page);
   },
 };

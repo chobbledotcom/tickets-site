@@ -158,7 +158,7 @@ export const SOCIAL_IMAGE_FACTS = {
     {
       fact: "Checkout questions support radio, select and free-text answers.",
       sources: [
-        "../tickets/src/shared/db/question-types.ts:12-29",
+        "../tickets/src/shared/db/question-types.ts:16-36",
         "../tickets/src/ui/templates/components/question-controls.tsx:33-80",
       ],
     },
@@ -169,6 +169,41 @@ export const SOCIAL_IMAGE_FACTS = {
         "../tickets/src/features/admin/attendees-csv.ts:101-121",
         "../tickets/src/shared/webhook.ts:40-64",
         "../tickets/src/shared/webhook.ts:177-220",
+      ],
+    },
+  ],
+  "custom-questions-admin-answers": [
+    {
+      fact: "Per-listing and per-item free-text answers are decrypted for keyed admin sessions and displayed against each booking line and item on the customer detail page.",
+      sources: [
+        "../tickets/src/ui/templates/admin/attendee-detail.tsx:309-321",
+        "../tickets/src/shared/db/questions/line-answers.ts:108-115",
+      ],
+    },
+  ],
+  "custom-questions-admin-setup": [
+    {
+      fact: "Free-text questions can be created with answer level set to one per order, one per listing or one per item, while choice questions always ask once per order.",
+      sources: [
+        "../tickets/src/shared/db/question-types.ts:28-54",
+        "../tickets/src/features/admin/settings/questions/forms.ts:55-68",
+      ],
+    },
+  ],
+  "custom-questions-per-item": [
+    {
+      fact: "A free-text question set to one per item renders a separate required input for every ticket or item selected on its assigned listing.",
+      sources: [
+        "../tickets/src/ui/templates/public/reservations/line-questions.tsx:245-284",
+        "../tickets/specs/catalogue/asking-buyers-a-question.feature:81-95",
+      ],
+    },
+    {
+      fact: "Pending paid checkout orders and custom question answers are sealed under a per-checkout key wrapped with a token held by the payment provider, never stored unencrypted in the database.",
+      sources: [
+        "../tickets/src/shared/db/checkout-bundles.ts:1-54",
+        "../tickets/src/shared/db/sumup-checkouts.ts:1-58",
+        "../tickets/src/shared/crypto/token-seal.ts:35-64",
       ],
     },
   ],
@@ -343,10 +378,10 @@ export const SOCIAL_IMAGE_FACTS = {
   ],
   "industry-class-reunion": [
     {
-      fact: "A booking can buy several places, but those places remain one attendee record with one answer per question.",
+      fact: "Multiple-choice questions ask once per order, while free-text questions can ask once per order, once per listing or once per item.",
       sources: [
-        "../tickets/src/features/public/ticket-form.ts:141-158",
-        "../tickets/src/shared/db/questions/attendee-answers/save.ts:282-312",
+        "../tickets/src/shared/db/question-types.ts:28-54",
+        "../tickets/src/ui/templates/public/reservations/line-questions.tsx:245-284",
       ],
     },
     {
@@ -1016,10 +1051,11 @@ export const SOCIAL_IMAGE_FACTS = {
   ],
   "schools-and-ptas": [
     {
-      fact: "A booking can buy several places, but those places remain one attendee record with one answer per question.",
+      fact: "A booking can buy several places in one order, with free-text questions configurable to ask once per item so each pupil's details are collected separately.",
       sources: [
-        "../tickets/src/features/public/ticket-form.ts:141-158",
-        "../tickets/src/shared/db/questions/attendee-answers/save.ts:282-312",
+        "../tickets/src/shared/db/question-types.ts:28-54",
+        "../tickets/src/ui/templates/public/reservations/line-questions.tsx:245-284",
+        "../tickets/specs/catalogue/asking-buyers-a-question.feature:81-95",
       ],
     },
   ],

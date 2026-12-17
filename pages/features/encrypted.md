@@ -32,6 +32,26 @@ blocks:
       Access requires the additional key material held by a keyed
       administration session.
 
+      ## During paid checkout
+
+      Personal details and free-text answers (whether asked once per order,
+      once per listing or once per item) are not stored unencrypted while a
+      buyer is paying. Before sending the buyer to Stripe, Square or SumUp,
+      Chobble Tickets encrypts the pending order under a fresh per-checkout
+      AES-256-GCM key and wraps that key with a random token (or checkout
+      reference for SumUp).
+
+      Only that token goes to the payment provider, and Chobble Tickets does
+      not store the token itself in the database. Payment providers cannot read
+      custom answers or booking details, and a database dump (even with the
+      server's encryption key) cannot unlock a pending checkout.
+
+      When payment confirmation arrives, the provider returns the token.
+      Chobble Tickets opens the pending order long enough to re-encrypt the
+      buyer's personal fields and free-text answers under the organiser's
+      public key, then removes the personal details from the sealed checkout
+      row immediately.
+
       ## Three layers
 
       Chobble Tickets stores data in three layers:

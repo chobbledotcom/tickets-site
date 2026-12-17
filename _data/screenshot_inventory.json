@@ -95,6 +95,18 @@
     "key": "custom-questions",
     "classification": "legacy-product-screenshot"
   },
+  {
+    "key": "custom-questions-admin-answers",
+    "classification": "legacy-product-screenshot"
+  },
+  {
+    "key": "custom-questions-admin-setup",
+    "classification": "legacy-product-screenshot"
+  },
+  {
+    "key": "custom-questions-per-item",
+    "classification": "legacy-product-screenshot"
+  },
     {
       "key": "daily-events",
       "classification": "legacy-product-screenshot"

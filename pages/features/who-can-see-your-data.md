@@ -153,15 +153,24 @@ blocks:
       its checkout page.
 
       Full booking details (such as postal address, special instructions and
-      custom question answers) do not travel in Stripe or Square metadata.
-      Chobble Tickets seals the order in its own database and puts only a
-      signed bundle token and the first listing ID into provider metadata.
+      per-order, per-listing or per-item custom question answers) do not travel
+      in Stripe, Square or SumUp metadata. Before the buyer leaves for payment,
+      Chobble Tickets encrypts the pending order in its own database under a
+      fresh key wrapped with a random token (or checkout reference for SumUp)
+      and hands only that token and the first listing ID to the provider.
 
-      When payment finishes, Chobble Tickets removes the personal details from
-      the sealed checkout record straight away. Unpaid sealed checkouts are
-      deleted after 5 days for Stripe and kept for up to 183 days for Square,
-      matching the window in which a Square payment link can still accept
-      payment.
+      Chobble does not store the token in its database, so pending answers are
+      never held unencrypted at Chobble and cannot be opened from a database
+      dump alone. Because the answers stay in Chobble's sealed record instead
+      of provider metadata, large orders with many per-item answers cannot hit
+      payment-provider metadata size limits.
+
+      When payment finishes, the provider returns the token, Chobble Tickets
+      re-encrypts the personal data under the organiser's public key, and it
+      removes the personal details from the sealed checkout record straight
+      away. Unpaid sealed checkouts are deleted after 5 days for Stripe and
+      kept for up to 183 days for Square, matching the window in which a Square
+      payment link can still accept payment.
 
       If you run free events, no payment processor is involved. Combined
       with not collecting emails and leaving optional integrations disabled,

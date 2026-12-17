@@ -43,6 +43,18 @@ export const SOCIAL_SCREENSHOT_COPY = {
     heading: "Ask questions at checkout",
     body: "Collect multiple-choice or written answers and show them in admin attendee views and CSV exports.",
   },
+  "custom-questions-admin-answers": {
+    heading: "Read every item's answer in admin",
+    body: "Each pupil's name and custom T-shirt print appears beside its listing on the booking record, decrypted only in a signed-in admin session.",
+  },
+  "custom-questions-admin-setup": {
+    heading: "Choose how often a question asks",
+    body: "Set a free-text question to ask once per order, once per listing or once per item when you create it.",
+  },
+  "custom-questions-per-item": {
+    heading: "Ask once for each item",
+    body: "Collect a separate encrypted answer for every ticket or item in an order, such as each pupil's name or custom T-shirt print.",
+  },
   "daily-events": {
     heading: "Manage events by date",
     body: "Each date has its own capacity. The admin calendar shows bookings, remaining places and who is attending.",
@@ -309,7 +321,7 @@ export const SOCIAL_SCREENSHOT_COPY = {
   },
   "schools-and-ptas": {
     heading: "Ticketing for school events",
-    body: "Sell tickets for discos, fairs and fundraisers. Parents can buy several places in one booking.",
+    body: "Sell tickets for discos, fairs and trips. Parents can book several places in one order and enter each pupil's details.",
   },
   "servicing-events": {
     heading: "Hold capacity for servicing",

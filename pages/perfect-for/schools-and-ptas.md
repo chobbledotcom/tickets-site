@@ -59,18 +59,18 @@ blocks:
     content: |
       ## Collect the details needed for each event
 
-      [Custom questions](/features/custom-questions/) can ask for a child’s name, class, allergy information or collection arrangements, with free-text questions set to one per order, one per listing or one per item so a parent booking for several children enters each child’s details in one order. The answers appear with the booking and in CSV exports.
+      [Custom questions](/features/custom-questions/) can ask for a child’s name, class, allergy information or collection arrangements. Setting a free-text question to one per item adds a separate box for each ticket, so a parent booking for two children enters every pupil’s name on a school trip or disco in one order.
 
-      Each event has its own price, capacity, sale window and terms. Parents can book for more than one child in one order, and office staff can add cash sales as [manual attendees](/features/manual-attendees/) so the door list stays complete.
+      Each event has its own price, capacity, sale window and terms. Office staff can add cash sales as [manual attendees](/features/manual-attendees/) so the door list stays complete, and answers appear with the booking and in CSV exports.
 
       The same setup covers school discos, summer and Christmas fairs,
-      nativity and concert tickets, quiz nights, uniform sales and trip
-      payments.
+      nativity and concert tickets, quiz nights, uniform sales, custom leavers'
+      T-shirts and trip payments.
 
-      Personal data is [encrypted in the database](/features/encrypted/). Chobble does not use attendee details to advertise other events.
+      Pupils' names and allergy notes are [encrypted before payment](/features/encrypted/) using a key wrapped with a token sent to the payment provider, so those details are never leaked to Stripe, Square or SumUp and are never stored unencrypted at Chobble. Chobble does not use attendee details to advertise other events.
     figure_src: /images/screenshots/oakfield-primary-summer-disco-checkout.png
-    figure_alt: School disco checkout asking for a child's class and allergy information
-    figure_caption: A school can collect the class and allergy details it needs when a parent books.
+    figure_alt: Oakfield Primary Summer Disco checkout for Amira Khan booking two tickets for £6, with separate Pupil name and class boxes for Zara Khan (4B) and Tariq Khan (2A) and an Allergy details box reading No nuts
+    figure_caption: One parent books two disco tickets in a single £6 order and enters each child's name and class separately.
   - type: split-icon-links
     reverse: true
     content: |

@@ -206,14 +206,43 @@ export const enableFeature = async ({ page, submit }, feature) => {
   await submit(`form[action="/admin/features/${feature}"]`);
 };
 
-export const createQuestion = async (
+const assignQuestionListings = async (
   { page, submit },
-  { answers = [], assignAll = true, displayType, text },
+  questionId,
+  { assignAll, listingIds },
 ) => {
-  await page.goto("/admin/questions");
+  if (!assignAll && listingIds.length === 0) return;
+  const listingsForm = `form[action="/admin/questions/${questionId}/listings"]`;
+  if (assignAll) {
+    await page
+      .locator(`${listingsForm} [name="assignAll"]`)
+      .evaluate((input) => Reflect.set(input, "checked", true));
+  }
+  for (const listingId of listingIds) {
+    await page
+      .locator(`${listingsForm} [name="listingIds"][value="${listingId}"]`)
+      .evaluate((input) => Reflect.set(input, "checked", true));
+  }
+  await submit(listingsForm);
+};
+
+export const createQuestion = async (
+  context,
+  {
+    answerLevel,
+    answers = [],
+    assignAll = true,
+    displayType,
+    listingIds = [],
+    text,
+  },
+) => {
+  const { page, submit } = context;
+  await page.goto("/admin/questions/new");
   const createForm = 'form[action="/admin/questions"]';
   await setFormValues(page, createForm, {
     displayType,
+    ...(answerLevel ? { answerLevel } : {}),
     text,
   });
   await submit(createForm);
@@ -224,13 +253,7 @@ export const createQuestion = async (
     await setFormValues(page, answerForm, { text: answer });
     await submit(answerForm);
   }
-  if (assignAll) {
-    const listingsForm = `form[action="/admin/questions/${questionId}/listings"]`;
-    await page
-      .locator(`${listingsForm} [name="assignAll"]`)
-      .evaluate((input) => Reflect.set(input, "checked", true));
-    await submit(listingsForm);
-  }
+  await assignQuestionListings(context, questionId, { assignAll, listingIds });
   return questionId;
 };
 
@@ -253,7 +276,7 @@ export const createGroup = async (
       .locator(`[name="listingIds"][value="${listingId}"]`)
       .evaluate((input) => Reflect.set(input, "checked", true));
   }
-  await submit(`form[action="/admin/groups/${groupId}/add-listings"]`);
+  await submit(`form[action="/admin/groups/${groupId}/set-listings"]`);
   return groupId;
 };
 
