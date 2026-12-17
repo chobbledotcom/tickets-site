@@ -81,7 +81,7 @@ feature_table:
       - feature: "**Stripe Connect instant payouts**"
         detail: "receive payments directly to your Stripe account with faster payout times"
       - feature: "**Custom registration questions with more field types**"
-        detail: "add free-text, date, and other custom field types beyond multiple choice per ticket type (Chobble supports multiple-choice questions per order and free-text questions per order, listing or item)"
+        detail: "date pickers, checkboxes, per-ticket multiple-choice fields and other custom field types beyond Chobble Tickets' options (Chobble supports multiple-choice questions per order and encrypted free-text questions per order, listing or item)"
       - feature: "**Bulk messaging by ticket type**"
         detail: "send targeted emails and updates to attendees based on which ticket type they bought"
       - feature: "**Waitlists**"

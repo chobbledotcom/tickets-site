@@ -181,8 +181,8 @@ blocks:
       - **[Open source](/features/open-source/)** - inspect, modify, and
         contribute to the code under AGPLv3
       - **[Custom questions](/features/custom-questions/)** - add
-        multiple-choice and free-text questions to events and collect
-        structured answers at checkout
+        multiple-choice questions per order or encrypted free-text questions
+        per order, per listing or per item, and collect answers at checkout
       - **[Public & admin API](/features/public-api/)** - RESTful JSON
         API for building custom integrations, plus [authenticated admin
         API](/features/admin-api/) with full event CRUD and booking creation

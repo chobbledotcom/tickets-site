@@ -202,8 +202,9 @@ blocks:
       - **[Pay-what-you-want pricing](/features/stripe-and-square/)** -
         attendees choose their own price
       - **[Custom questions](/features/custom-questions/)** - collect
-        structured answers at checkout, such as meal choices or accessibility
-        needs
+        multiple-choice answers per order or encrypted free-text answers per
+        order, per listing or per item, such as meal choices, custom T-shirt
+        prints or accessibility needs
       - **[Apple & Google Wallet tickets](/features/apple-wallet/)** -
         attendees add their tickets to their phone wallet
       - **[Calendar and RSS feeds](/features/rss-and-calendar-feeds/)** -

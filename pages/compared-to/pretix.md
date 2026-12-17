@@ -387,7 +387,7 @@ blocks:
       | [Activity logs](/features/activity-logs/) | Yes | Yes |
       | [Attendee privacy controls](/features/privacy-controls/) | Retention rules, contact history removal, attendee data export | Data shredders, anonymisation, data export |
       | [White-label emails](/features/email-providers/) | Yes (own domain + templates) | Partial |
-      | Custom questions | Yes (multiple choice, free-text) | Yes (free-text, files, more) |
+      | Custom questions | Yes (multiple choice per order; encrypted free text per order, listing or item) | Yes (free text, files, more) |
       | Waitlists | No | Yes |
       | Invoicing and VAT rates | No | Yes |
       | [Custom domain](/features/custom-domain/) | Yes | Yes (by arrangement) |

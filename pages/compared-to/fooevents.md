@@ -187,11 +187,12 @@ blocks:
         products (Chobble now has its own promo codes and discount codes,
         but WooCommerce coupons specifically integrate with the wider
         WooCommerce shop)
-      - **Custom attendee fields** - the FooEvents Custom Attendee
-        Fields plugin adds free-text, dropdown, and other field types
-        to the registration form (included in the Bookings, Premium,
-        and POS bundles; Chobble supports multiple-choice and free-text
-        custom questions)
+      - **Extra attendee field types** - the FooEvents Custom Attendee
+        Fields plugin adds checkboxes, date pickers, per-attendee dropdowns
+        and other field types to the registration form (included in the
+        Bookings, Premium, and POS bundles; Chobble Tickets includes
+        multiple-choice questions per order and encrypted free-text questions
+        per order, per listing or per item on every site)
       - **Dedicated Check-ins mobile app** - the free FooEvents
         Check-ins app runs on iOS and Android with barcode and QR
         scanning (Chobble uses browser-based QR scanning)

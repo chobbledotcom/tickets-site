@@ -122,7 +122,7 @@ feature_table:
       - feature: "**[Promo codes, discounts, and add-ons](/features/promo-codes-and-add-ons/)**"
         detail: "create promo codes, discount codes, surcharges, and opt-in add-ons with stock limits and a live running total"
       - feature: "**[Custom questions with free-text answers](/features/custom-questions/)**"
-        detail: "add multiple-choice or free-text questions to events, and link answers to price changes for tiered pricing"
+        detail: "add multiple-choice questions (with optional price-linked answers) or encrypted free-text questions asked once per order, once per listing or once per item, without sending answers to payment providers"
       - feature: "**[Parent/child listings](/features/parent-child-listings/)**"
         detail: "require buyers to choose child listings (add-ons, options) when booking a parent"
       - feature: "**[Password-derived encryption](/features/encrypted/)**"

@@ -77,7 +77,7 @@ feature_table:
       - feature: "**Invite-only events**"
         detail: "restrict bookings by email address or domain"
       - feature: "**Custom registration questions with more field types**"
-        detail: "free text, date selection, and other field types beyond multiple choice (Chobble supports multiple-choice and free-text questions, including per-listing and per-item free text, though BookitBee may offer extra field types)"
+        detail: "date selection, checkboxes and other field types beyond Chobble Tickets' built-in options (Chobble supports multiple-choice questions per order and encrypted free-text questions per order, per listing or per item)"
       - feature: "**Facebook Pixel, Google Analytics, and Tag Manager**"
         detail: "built-in tracking and conversion attribution"
       - feature: "**Mailchimp and Slack integrations**"
