@@ -43,8 +43,9 @@ blocks:
 
       - A [GitHub](https://github.com) account.
       - A [Bunny.net](https://bunny.net) account.
-      - A terminal with `openssl` (built into macOS and Linux, and included in
-        Git Bash on Windows) to generate random encryption keys.
+      - A way to generate a random 32-byte base64 encryption key, using
+        `openssl` in a terminal (built into macOS and Linux, and included in
+        Git Bash on Windows) or a random base64 generator.
 
       ## Step 1: Sign up for Bunny.net and create your resources
 
@@ -61,11 +62,11 @@ blocks:
       key. The account key lets the workflow pause writes during an update,
       upload the compiled script and publish it.
 
-      1. Open the [Bunny dashboard](https://dash.bunny.net) and click your
-         account icon.
-      2. Select "Edit account details" (or open "Account" in the sidebar) and
-         open the "API" section.
-      3. Copy your API key and keep it ready for Step 4.
+      1. Open the [Bunny dashboard](https://dash.bunny.net) and open your
+         account menu.
+      2. Choose "Account Settings", then open "API" (or "API key") in the
+         account menu.
+      3. Copy your account API key and keep it ready for Step 4.
 
       ### Create a libSQL database
 
@@ -93,20 +94,20 @@ blocks:
 
       ### Create a standalone Bunny Edge Script
 
-      1. In the Bunny dashboard, go to Edge Platform > Scripting and click "Add
-         Script".
-      2. Choose "Standalone" as the script type, not Middleware. A standalone
-         script serves HTTP requests directly and creates a linked Pull Zone
-         with its own public HTTPS address.
-      3. Enter a name for your site (for example `my-tickets`), pick the default
-         starter template and create the script. You do not need to link GitHub
-         inside Bunny, because the fork's GitHub Actions workflows publish
-         through the Bunny API.
-      4. Note the numeric Script ID. It appears in the dashboard address bar
-         (`dash.bunny.net/scripts/<ID>`) and under Deployments > Settings.
-      5. Note the script's default HTTPS hostname from its overview or linked
-         Pull Zone (ending in `.b-cdn.net` or `.bunny.run`). You will need its
-         origin, such as `https://your-script.b-cdn.net`, in Step 4.
+      1. In the Bunny dashboard, open Scripting (under Edge Platform) and click
+         "Create Your First Script" or "Add Script".
+      2. Select "Deploy With Bunny.net". You do not need to link GitHub inside
+         Bunny, because the fork's GitHub Actions workflows publish through the
+         Bunny API.
+      3. Enter a name for your site (for example `my-tickets`), choose
+         "Standalone" as the script type rather than Middleware (a standalone
+         script serves HTTP requests directly and creates its own public HTTPS
+         address), pick the default standalone template and click "Add Script".
+      4. Note the numeric Script ID in the dashboard address bar
+         (`dash.bunny.net/scripts/<ID>`).
+      5. Note the script's default HTTPS hostname in the top right of the
+         script screen (ending in `.b-cdn.net` or `.bunny.run`). You will need
+         its origin, such as `https://your-script.b-cdn.net`, in Step 4.
 
       ## Step 2: Add the required Bunny script secrets
 
@@ -119,13 +120,18 @@ blocks:
       openssl rand -base64 32
       ```
 
+      If you prefer not to use a terminal, you can generate a 32-byte random
+      base64 key with [base64.is](https://base64.is/random-base64-generator)
+      on its default settings and copy one of the generated keys.
+
       Store a copy of this key in a password manager before continuing.
       `DB_ENCRYPTION_KEY` encrypts site settings, email keys and payment
       credentials, and restoring a database backup onto another host requires
       the exact same key.
 
-      In the Bunny dashboard, open your script, select Env Configuration >
-      Environment Secrets, and add these three required secrets:
+      In the Bunny dashboard, open your script, go to Environment (under Env
+      Configuration > Environment Secrets), and add these three required
+      secrets:
 
       | Secret | Required | Value |
       |---|---|---|
@@ -163,33 +169,17 @@ blocks:
   - type: markdown
     dark: true
     content: |
-      ## Step 3: Fork the GitHub repository and prepare workflows
+      ## Step 3: Fork the GitHub repository and enable Actions
 
       1. Open the [Chobble Tickets fork page](https://github.com/chobbledotcom/tickets/fork)
          on GitHub and click "Create fork" to copy the repository into your own
          account.
-      2. Leave GitHub Actions disabled for now (GitHub disables Actions on new
-         forks by default). Editing the workflow files before enabling Actions
-         avoids triggering failed runs before your secrets are in place.
-      3. Switch the workflow runner from Ubicloud to GitHub's standard Linux
-         runner. Chobble's upstream repository uses `runs-on: ubicloud-standard-4`,
-         which is a third-party runner that will stay queued indefinitely on a
-         fork without Ubicloud configured.
+      2. Open Settings > Actions > General in your fork, select "Allow all
+         actions and reusable workflows", and click "Save".
 
-      Edit these files on the `main` branch of your fork (either in GitHub's
-      web editor or after cloning locally) and replace
-      `runs-on: ubicloud-standard-4` with `runs-on: ubuntu-latest`:
-
-      - `.github/workflows/restore-deploy.yml` (used for the first deploy and
-        rollbacks)
-      - `.github/workflows/production-deploy.yml` (used for manual production
-        deploys)
-      - `.github/workflows/bunny-deploy.yml` (optional, if you want pushes to
-        `main` to deploy automatically)
-      - `.github/workflows/backup.yml` (optional, if you run out-of-band
-        database backups from GitHub Actions)
-
-      Commit that change to `main` in your fork before moving to Step 4.
+      No workflow file edits are needed on a fork. Every workflow falls back to
+      GitHub's standard `ubuntu-latest` Linux runner automatically when no
+      custom runner variable is set.
 
       ## Step 4: Add the minimal GitHub secrets
 
@@ -251,15 +241,15 @@ blocks:
 
       ### Enable Actions and disable unused upstream workflows
 
-      Open the "Actions" tab in your fork and click "I understand my workflows,
-      go ahead and enable them".
+      Open the "Actions" tab in your fork and, if GitHub prompts you, click
+      "I understand my workflows, go ahead and enable them".
 
-      Upstream workflows such as "Test", "Docs", "Model checks" and "Production
-      suite" target Ubicloud runners, and "Payment sandbox e2e" runs nightly
-      against sandbox secrets. Open any workflow you do not plan to run
-      (including "Deploy to Staging" if you skipped the `staging` environment),
-      click the three-dot menu in the top right and select "Disable workflow"
-      so it does not queue or fail on future pushes and schedules.
+      Upstream workflows such as "Payment sandbox e2e" and "Email sandbox e2e"
+      run on a schedule against sandbox secrets, and "Deploy to Staging" runs
+      on pushes to `main`. Open any workflow you do not plan to run (including
+      "Deploy to Staging" if you skipped the `staging` environment), click the
+      three-dot menu in the top right and select "Disable workflow" so it does
+      not fail on future pushes and schedules.
 
       ### Run the first deploy
 
